@@ -65,6 +65,18 @@ Top level: one `anchors:` mapping keyed by anchor code, and one global
 | `wikt` / `iso` | Provenance crosswalks to the code that motivated the entry (`wikt: la-med`, `iso: och`). |
 | `note` | Free prose. |
 
+Successive stages of one ladder **share their seam year**: the closing
+year of one band is the opening year of the next (`isl:old` [1100,
+1350] → `isl:mid` [1350, 1550]; `enm:m1` … `enm:m4`; `ang:o1` …
+`ang:o4`), so a ladder has no gaps and no off-by-one years its
+convention never stated. Bands are closed intervals of approximate
+conventional dates, so a claim dated exactly on a seam lies in both
+bands and is decided by neither: a consumer inferring stages from
+dates leaves it at the bare anchor, or decides it from its own
+evidence (composition against manuscript date, the text's linguistic
+profile), rather than reading into the band a precision its
+`band_note` disclaims.
+
 ### Variety fields
 
 `name`, `kind` (one of `register`, `sociolect`, `recension`, `dialect`),

@@ -2,6 +2,33 @@
 
 ## Unreleased
 
+- 2026-11-29, the oldest West Germanic stages and dialects, for the
+  Referenzkorpus Altdeutsch and the York-Toronto-Helsinki Parsed
+  Corpus of Old English Prose, whose texts sat on bare goh and ang
+  though each names its dialect and period. **Old High German:**
+  goh:late Late Old High German [950, 1070] (Spätalthochdeutsch,
+  Roelcke 1995; Notker Labeo to the Early Middle High German turn —
+  early and 'normal' OHG stay the bare anchor) and six dialect
+  varieties after Braune–Heidermanns and Sonderegger: goh/alem
+  Alemannic, goh/bair Bavarian, goh/ofrk East Franconian,
+  goh/rhfrk Rhine Franconian, goh/srhfrk South Rhine Franconian,
+  goh/mfrk Middle Franconian, each note naming its monuments (Tatian,
+  Otfrid, Isidor, Notker, Muspilli …); the Upper / Middle German
+  grouping stays prose. **Old English:** ang:o1 [450, 850], ang:o2
+  [850, 950], ang:o3 [950, 1050] and ang:o4 [1050, 1150] — the
+  Helsinki Corpus sub-periods, composition date as the claim, the
+  enm:m1–m4 shape — and the dialect varieties ang/wsax West Saxon,
+  ang/kent Kentish, ang/angl Anglian, ang/merc Mercian and ang/nhum
+  Northumbrian (Campbell 1959, Hogg 1992; the Helsinki codes WS, K,
+  A, AM, AN). Glottocodes and researched notes on goh, osx and odt;
+  the odt note now carries the Wachtendonck Psalms and their
+  classification as Old Low Franconian over a Middle Franconian
+  layer (van Helten 1902, Cowan 1957, Quak 1981). docs/schema.md
+  states the shared-seam convention for stage bands: a claim dated
+  exactly on a seam year lies in both closed bands and is decided by
+  neither. No codemap rows: the corpora's dialect and period labels
+  are collection vocabulary, not standard codes.
+
 - 2026-11-27, the Turkic wave for the Middle Turkic manuscript and
   Cuman sources: the Kipchak family node trk-kip (Wiktionary code,
   Glottolog kipc1239; parent trk, the Common Turkic intermediate kept
