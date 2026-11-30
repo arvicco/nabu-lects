@@ -2,6 +2,26 @@
 
 ## Unreleased
 
+- 2026-11-30, the Coptic dialects, for the Kyprianos ritual-texts
+  database and Coptic SCRIPTORIUM, whose documents name their dialect
+  but had only Sahidic and Bohairic to land on: cop/akh Akhmimic (A,
+  akhm1237), cop/lyc Lycopolitan (L, formerly A2 / Subakhmimic,
+  lyco1237), cop/oxy Mesokemic (M, Middle Egyptian / Oxyrhynchite,
+  oxyr1237) and cop/fay Fayyumic (F, fayy1237; minted at the group's
+  grain, V and W included). The classification follows Kasser's six
+  dialect groups and the Coptic Encyclopedia's dialect articles
+  (Kasser, Nagel, Schenke, 1991). Each note names its region, period
+  and principal witnesses: the Akhmimic Minor Prophets and Proverbs;
+  the Medinet Madi Manichaica, the London John and Nag Hammadi
+  I/X/XI; Codices Scheide and Glazier and the Mudil Psalter; F4/F5.
+  The cop anchor gains its glottocode (copt1239) and a note on the
+  classification. The thin cop/sah and cop/boh notes are rewritten to
+  the same standard (Shisha-Halevy's articles) with their glottocodes.
+  The varieties carry Wiktionary's etymology-only codes (cop-sah …
+  cop-oxy), mapped in codemap.yml the grc-att way. The minor idioms
+  (H, P, i, G, K, Old Coptic), the subdialect sigla and mixed-feature
+  texts stay bare cop.
+
 - 2026-11-29, the oldest West Germanic stages and dialects, for the
   Referenzkorpus Altdeutsch and the York-Toronto-Helsinki Parsed
   Corpus of Old English Prose, whose texts sat on bare goh and ang
