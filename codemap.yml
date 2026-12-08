@@ -113,6 +113,7 @@ map:
   # language — the same №11 logic, opposite spelling.
   ar:      ara
   is:      isl
+  fo:      fao  # the 639-1 spelling; the parsed Faroese corpus emits fao
   # The 2026-11-13 sitting's mirror wave: the wiktextract shelves emit
   # 639-1 spellings in their etymology/descendant lines by the tens of
   # thousands (la 27,147 · sa 15,634 · cu 4,654 · zh 2,405 · he 894 …

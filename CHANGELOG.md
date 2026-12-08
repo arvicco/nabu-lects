@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+- 2026-12-08, the Nordic wave for three new consumers: fao Faroese
+  [1298, open] (parent non, Glottolog faro1244; no stages — the
+  medieval fragments and the modern standard do not make one ladder;
+  codemap fo → fao, the is → isl shape; consumer: the Faroese Parsed
+  Historical Corpus); no:mid Middle Norwegian [1350, 1525]
+  (mellomnorsk, the Black Death to the Reformation, adjacent to
+  no:old; consumer: the Norwegian charters of the Swedish register
+  SDHK); and sv:late Late Modern Swedish [1732, 1900] (yngre
+  nysvenska, Dalin's Argus to the turn of the century, adjacent to
+  sv:early; consumer: Språkbanken's 18th-century texts). The no:old
+  and sv:early notes drop their "unminted until a consumer" clauses.
+
 - 2026-11-30, the Coptic dialects, for the Kyprianos ritual-texts
   database and Coptic SCRIPTORIUM, whose documents name their dialect
   but had only Sahidic and Bohairic to land on: cop/akh Akhmimic (A,

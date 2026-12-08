@@ -3350,6 +3350,36 @@ anchors:
     note: "parent is the ATTESTED runic stage, per the most-specific-ancestor
            rule (attested lect preferred over gmq:pro)"
 
+  fao:
+    name: Faroese
+    parent: non
+    glottocode: faro1244
+    band: [1298, null]
+    band_note: "the written record, approximate: opened by the
+                Seyðabrævið (the Sheep Letter of 1298, a Norwegian
+                royal ordinance for the islands whose Faroese copies
+                show the first local features); open — the national
+                language of the Faroe Islands"
+    note: "the West Norse language of the Faroe Islands, descended
+           from the Old Norse of the 9th-century settlement and
+           closest to Icelandic (the two are the Insular Scandinavian
+           pair). The medieval record is thin — the Sheep Letter and
+           the Húsavík letters (1403–1405) — and after the
+           Reformation Danish was the islands' only written
+           language for three centuries, Faroese living in the
+           ballads (kvæði). Writing resumes with Svabo's ballad
+           collections and dictionary (1770s–1780s) in phonetic
+           spelling, Lyngbye's printed Sigurd ballads (1822) and
+           Schrøter's Gospel of Matthew (1823); Hammershaimb's
+           etymological orthography of 1846 is the standard still
+           in use, and Dahl's New Testament (1937) and Bible (1961)
+           its church norm. No stages: the medieval fragments and
+           the modern standard are too unlike in kind and too far
+           apart for one ladder, and no consumer holds the former.
+           Consumer: the Faroese Parsed Historical Corpus (Matthew
+           1823 in Schrøter's pre-standard spelling; Acts and John
+           from the 1937 New Testament)"
+
   nrn:
     name: Norn
     parent: non
@@ -3423,11 +3453,35 @@ anchors:
                      1541 set a conservative norm (the letters å ä ö,
                      full case and verbal plural endings on the
                      page long after speech had lost them) that the
-                     1703 Charles XII Bible still follows. Post-1732
-                     Swedish stays bare sv — no consumer holds it.
-                     Consumer: the Universal Dependencies treebank of
-                     the 1526 New Testament (735 sentences),
-                     previously on bare sv"}
+                     1703 Charles XII Bible still follows. Consumers:
+                     the Universal Dependencies treebank of the 1526
+                     New Testament (735 sentences), previously on
+                     bare sv; Språkbanken's äldre nysvenska texts
+                     (the Vasa letters, the Stockholm town books,
+                     chronicles and laws)"}
+      late: {name: Late Modern Swedish, band: [1732, 1900], ord: 30,
+             band_note: "yngre nysvenska by Swedish philological
+                         convention: opened by Dalin's Then Swänska
+                         Argus (1732–1734), whose plain periodical
+                         prose is the conventional break with the
+                         chancery style, and closed about 1900, where
+                         nusvenska is counted from (Strindberg's
+                         prose of the 1880s and the spelling reform
+                         of 1906 are the two usual markers — the
+                         round year sits between them); adjacent to
+                         sv:early with no gap",
+             note: "the Swedish of the Age of Liberty, the Gustavian
+                    era and the 19th century: the law code of 1734
+                    (Sveriges Rikes Lag), the Swedish Academy (1786)
+                    and Leopold's spelling treatise of 1801 settle
+                    orthography; the written verbal plural
+                    (vi gingo) and much of the older case and gender
+                    marking persist on the page while speech has
+                    dropped them. Swedish after 1900 stays bare sv —
+                    no consumer holds it. Consumer: Språkbanken's
+                    yngre nysvenska texts (Dalin, the 1734 law and
+                    its preparatory works, Bellman — 27 texts),
+                    previously on bare sv"}
 
   "no":
     name: Norwegian
@@ -3446,9 +3500,29 @@ anchors:
       old: {name: Old Norwegian, band: [1050, 1350], ord: 10,
             band_note: "conventional Norwegian philology (gammelnorsk),
                         approximate — the Christianization-era scribal
-                        emergence to the Black Death; mellomnorsk
-                        [1350, 1525] is the next rung, deliberately
-                        unminted until a consumer can materialize it"}
+                        emergence to the Black Death; adjacent to
+                        no:mid with no gap"}
+      mid: {name: Middle Norwegian, band: [1350, 1525], ord: 20,
+            band_note: "conventional Norwegian philology
+                        (mellomnorsk), approximate — from the Black
+                        Death (1349–1350), which broke the scribal
+                        tradition, to the Reformation era, after
+                        which Danish is the written language of
+                        Norway (the union's chancery from 1536)",
+            note: "the transitional written Norwegian of the late
+                   Middle Ages, known almost wholly from charters
+                   (the Diplomatarium Norvegicum is its corpus): the
+                   Old Norwegian case system and verbal person
+                   agreement dissolve, vowels in endings reduce, and
+                   Swedish and then Danish chancery forms enter the
+                   writing as the Kalmar Union shifts the scribes'
+                   models — so that the latest charters are Danish
+                   with Norwegian traces rather than the reverse.
+                   Written Norwegian after 1525 is that Danish norm
+                   and stays outside this anchor (the anchor note's
+                   descent caveat). Consumer: the Norwegian part of
+                   the Swedish charter register SDHK (47 charters
+                   dated 1350–1501), previously on bare no"}
 
   da:
     name: Danish
