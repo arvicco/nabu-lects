@@ -3488,10 +3488,9 @@ anchors:
     parent: non
     note: "ISO 639-1 no / 639-2/3 nor is the MACROLANGUAGE covering the
            two modern written standards, Bokmål (nb/nob) and Nynorsk
-           (nn/nno) — standards, not stages; both deliberately unminted
-           until a consumer holds modern Norwegian text. When one does,
-           the descent question is a trap the single-parent tree cannot
-           dodge: Bokmål continues the DANISH written norm of the union
+           (nn/nno) — standards, not stages, minted as the child anchors
+           nb and nn. The descent question is a trap the single-parent
+           tree cannot dodge: Bokmål continues the DANISH written norm of the union
            centuries over a Norwegian substrate, Nynorsk was built on
            the dialects continuing Middle Norwegian — prose here, never
            edges, per the contact doctrine. Parent is the undivided Old
@@ -3524,6 +3523,95 @@ anchors:
                    the Swedish charter register SDHK (47 charters
                    dated 1350–1501), previously on bare no"}
 
+  nb:
+    name: Norwegian Bokmål
+    parent: "no"
+    glottocode: norw1259
+    band: [1814, null]
+    band_note: "opened by the dissolution of the union with Denmark
+                (1814), after which the Danish written norm of Norway
+                has a history of its own; open — a living standard.
+                Texts written in Norway before 1814 are Danish (da),
+                per the no note"
+    note: "the written standard that continues the DANISH norm of the
+           union centuries over a Norwegian substrate (ISO 639-1 nb /
+           639-3 nob; Glottolog norw1259). Classification: North
+           Germanic; filed under the Norwegian macro-anchor as one of
+           its two standards — its descent from written Danish is
+           contact history told here in prose, never an edge (the no
+           note; the contact doctrine). Its ladder is a ladder of
+           orthographic reforms, each a dated public act: the Danish
+           norm kept after 1814 and Norwegianized in vocabulary and
+           idiom (Wergeland; Knud Knudsen's programme of fornorsking
+           from the 1840s; the Scandinavian spelling meeting of 1869);
+           the reform of 1907, the first official Norwegian
+           orthography of this standard (p, t, k for Danish b, d, g
+           after vowels, Norwegian plurals and preterites), from which
+           it is Riksmål; the reforms of 1917 and 1938, which bring in
+           å, the feminine gender and forms shared with Nynorsk; the
+           name Bokmål by act of the Storting in 1929. Attestation:
+           continuous print from 1814. Corpus held: Henrik Ibsens
+           skrifter (plays, poems and letters 1844–1905) and the
+           Bokselskap editions; the Norwegian-authored novels of
+           1870–1899 in the Danish–Norwegian novel corpus are
+           candidates"
+    stages:
+      dano: {name: Dano-Norwegian, band: [1814, 1907], ord: 10,
+             band_note: "from the end of the Danish union to the
+                         spelling reform of 1907; conventional
+                         (dansk-norsk)",
+             note: "Danish orthography and grammar carrying Norwegian
+                    vocabulary, idiom and, increasingly, spellings led
+                    by Norwegian pronunciation — the language of
+                    Wergeland, Welhaven, Collett, Bjørnson, Ibsen, Lie,
+                    Kielland and Skram. Inside the band the spelling
+                    itself moves: aa and capitalised nouns give way to
+                    å and lower-case nouns in the writers who followed
+                    the 1869 meeting (Ibsen from Digte, 1871). The
+                    edition tag da-no (Henrik Ibsens skrifter) names
+                    this stage"}
+      riks: {name: Riksmål, band: [1907, 1938], ord: 20,
+             band_note: "from the reform of 1907 to the reform of
+                         1938; adjacent to nb:dano with no gap. The
+                         official name is Bokmål from 1929; the open
+                         end after 1938 is the bare anchor",
+             note: "the first officially Norwegian orthography of the
+                    standard and its 1917 revision — Hamsun's and
+                    Undset's written language"}
+  nn:
+    name: Norwegian Nynorsk
+    parent: "no"
+    glottocode: norw1262
+    band: [1853, null]
+    band_note: "opened by Ivar Aasen's Prøver af Landsmaalet i Norge
+                (1853), the first texts in the norm his grammar (1848,
+                1864) and dictionary (1850, 1873) built; open — a
+                living standard"
+    note: "the written standard Ivar Aasen constructed from the rural
+           dialects, chiefly western and inland, that continue Middle
+           Norwegian, deliberately apart from the Danish norm (ISO
+           639-1 nn / 639-3 nno; Glottolog norw1262). Classification:
+           North Germanic, West Scandinavian in its dialect base;
+           filed under the Norwegian macro-anchor as one of its two
+           standards. Descent: from the spoken dialects, with Old
+           Norse as Aasen's guide in choosing among their forms — a
+           codification, so no edge to no:mid is claimed. First
+           writers: Aasen himself, A. O. Vinje (the weekly Dølen from
+           1858), Arne Garborg; given equal official standing with
+           the Dano-Norwegian standard in 1885; first official
+           orthography 1901. Attestation: print from 1853. Corpus
+           held: the landsmål and nynorsk editions of Bokselskap
+           (Garborg's Haugtussa, Aukrust, Duun)"
+    stages:
+      land: {name: Landsmål, band: [1853, 1929], ord: 10,
+             band_note: "from Aasen's first printed specimens to the
+                         Storting's renaming of the standard in 1929;
+                         the modern standard after 1929 is the bare
+                         anchor",
+             note: "the standard under its first name, in Aasen's norm
+                    and the 1901 and 1917 orthographies — Vinje,
+                    Garborg, Sivle, Aukrust, the early Duun and
+                    Vesaas"}
   da:
     name: Danish
     parent: non

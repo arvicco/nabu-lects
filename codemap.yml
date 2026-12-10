@@ -87,6 +87,9 @@ map:
                 # legacy MARC records also put gre on ancient editions — a consumer that
                 # knows the item is premodern reads grc at parse time (the nb-no rule)
   nor:     "no" # the macrolanguage alias, claiming nothing historical (quoted: YAML 1.1 reads bare no as false)
+  nob:     nb   # ISO 639-3 Bokmål
+  nno:     nn   # ISO 639-3 Nynorsk
+  da-no:   "nb:dano" # Henrik Ibsens skrifter's own tag for Ibsen's Dano-Norwegian
   dan:     da
   # The Pacific wing (2026-11-02): the 639-2/3 spellings of the newly
   # anchored two-letter codes. haw, rar, rap, rtm, kos and pon carry no
