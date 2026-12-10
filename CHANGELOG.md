@@ -2,6 +2,24 @@
 
 ## Unreleased
 
+- 2026-12-10, the two Norwegian written standards, for the first
+  consumers holding Norwegian text later than the Reformation: nb
+  Norwegian Bokmål [1814, open] (Glottolog norw1259) with the stages
+  nb:dano Dano-Norwegian [1814, 1907] and nb:riks Riksmål [1907, 1938],
+  and nn Norwegian Nynorsk [1853, open] (norw1262) with nn:land
+  Landsmål [1853, 1929]. Both are child anchors of the Norwegian
+  macro-anchor; the bands are the dated public acts of each standard
+  (the separation of 1814, the reforms of 1907 and 1938; Aasen's
+  specimens of 1853, the renaming of 1929). Bokmål's descent from the
+  Danish written norm stays prose in the notes, never an edge. Codemap:
+  nob → nb, nno → nn, and da-no → nb:dano (the tag Henrik Ibsens
+  skrifter gives Ibsen's language). Consumers: Henrik Ibsens skrifter
+  and the Bokselskap editions. The no note drops its "unminted until a
+  consumer" clause. The alternative considered — Dano-Norwegian as a
+  variety of Danish (da/no) — was not taken: it would file Ibsen under
+  Danish and leave the Riksmål and Bokmål texts that continue the same
+  written tradition on a different anchor.
+
 - 2026-12-08, the Nordic wave for three new consumers: fao Faroese
   [1298, open] (parent non, Glottolog faro1244; no stages — the
   medieval fragments and the modern standard do not make one ladder;
