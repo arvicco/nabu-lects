@@ -19,6 +19,12 @@
   stages), codemap glv → gv; consumer: the Manx texts collection
   (some 440 works before 1930).
 
+- 2026-12-11, for the birchbark letters: orv/novg Old Novgorodian, a
+  dialect variety of Old East Slavic (Zaliznyak's древненовгородский
+  диалект; no Glottolog languoid below oldr1238; no rule assigns it
+  yet), and krl Karelian (kare1335; parent urj-fin), whose first
+  witness is birchbark letter 292, the oldest written Finnic.
+
 - 2026-12-10, the two Norwegian written standards, for the first
   consumers holding Norwegian text later than the Reformation: nb
   Norwegian Bokmål [1814, open] (Glottolog norw1259) with the stages

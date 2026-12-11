@@ -2683,6 +2683,25 @@ anchors:
       early: {name: Early Old East Slavic, ord: 10, note: "the birchbark era"}
       mid:   {name: Middle Russian span,   ord: 20}
       ruth:  {name: Ruthenian (prosta mova), ord: 30}
+    varieties:
+      novg: {name: Old Novgorodian, kind: dialect,
+             note: "the North-Western Old East Slavic of the Novgorod land
+                    (древненовгородский диалект), described by Andrei
+                    Zaliznyak (Древненовгородский диалект, 1995; 2nd ed.
+                    2004) from the birchbark letters of the 11th–15th c.;
+                    Pskov is its close neighbour. Hallmarks: the
+                    nominative singular masculine in -е (Иване), no
+                    second palatalization of velars (кѣле for цѣлъ), the
+                    merger of ц and ч (цоканье), its own reflexes of
+                    *tj/*dj and *tl/*dl. A regional dialect running
+                    through the early and middle stages — hence a
+                    variety, not a stage. Glottolog has no languoid below
+                    Old Russian (oldr1238). Corpus: the birchbark letters
+                    found at Novgorod, Staraya Russa and Torzhok (about
+                    1,200 of the 1,254 letters of the gramoty.ru edition;
+                    also held as the UD Birchbark treebank and in PROIEL).
+                    No rule assigns it yet: the standard-register letters
+                    among them need a per-letter reading"}
 
   ru:
     name: Russian
@@ -5951,6 +5970,19 @@ anchors:
                    almanacs and Lizelius' first Finnish newspaper (1775–76).
                    Corpus: VKS — every text inside the band"}
 
+
+  krl:
+    name: Karelian
+    parent: urj-fin
+    glottocode: kare1335
+    note: "ISO 639-3 krl. North Finnic, the closest relative of Finnish,
+           spoken in Russian Karelia and the Tver region. Its first
+           witness is also the oldest written Finnic of any kind:
+           Novgorod birchbark letter 292, a charm against lightning of
+           the mid-13th century, in Cyrillic. A continuous written
+           tradition begins only in the 19th century (Gospel
+           translations from 1804). No stage is minted. Corpus: the one
+           birchbark letter (birchbark)"
   et:
     name: Estonian
     parent: urj-fin
