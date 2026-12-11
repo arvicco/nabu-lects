@@ -2,6 +2,23 @@
 
 ## Unreleased
 
+- 2026-12-11, the first Mayan nodes and Manx, for three consumers.
+  Mayan: the family myn (Glottolog maya1287) with the reconstructed
+  stage myn:pro Proto-Mayan; emy Epigraphic Mayan [-300, 1600]
+  (epig1241; parent myn); myn-chl Ch'olti' [1600, 1700] (chol1283;
+  the Wiktionary code, parent emy — the stage after the inscriptions'
+  language); kek Q'eqchi' (kekc1242; parent myn). No Mayan branch
+  (Huastecan, Yucatecan, Cholan-Tzeltalan, Kanjobalan-Chujean,
+  Quichean-Mamean) has an ISO 639-5 or Wiktionary code, so none is
+  minted — the classification is the prose of the myn note, the
+  Oto-Manguean shape — and the other modern languages stay unminted
+  until a consumer holds their text. Consumers: Kaufman's Preliminary
+  Mayan Etymological Dictionary (3,034 cognate sets, 609 headed by a
+  proto-Mayan reconstruction) and the WOLD Q'eqchi' vocabulary, whose
+  kek was bare. Manx: gv (manx1243; parent mga beside ga and gd; no
+  stages), codemap glv → gv; consumer: the Manx texts collection
+  (some 440 works before 1930).
+
 - 2026-12-10, the two Norwegian written standards, for the first
   consumers holding Norwegian text later than the Reformation: nb
   Norwegian Bokmål [1814, open] (Glottolog norw1259) with the stages
