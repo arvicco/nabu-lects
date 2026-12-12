@@ -2,6 +2,29 @@
 
 ## Unreleased
 
+- 2026-12-12, nodes for a wave of Wiktionary-derived dictionaries.
+  Uto-Aztecan: the family azc (Glottolog utoa1244) with azc:pro
+  Proto-Uto-Aztecan; the Nahuan family azc-nah (azte1234; parent azc)
+  with azc-nah:pro Proto-Nahuan; nci Classical Nahuatl [1521, 1700]
+  (clas1250; parent azc-nah). Southern Uto-Aztecan, Corachol-Aztecan
+  and Central Nahuatl carry no ISO 639-5 or Wiktionary code and stay
+  prose (the myn shape). Brythonic: the family cel-bry (bryt1239;
+  parent cel) with cel-bry:pro Proto-Brythonic; owl, oco and obt
+  re-wired from cel:pro to cel-bry:pro. Insular Celtic (cel-ins) is
+  contested against Gallo-Brittonic and the Goidelic line already
+  hangs on cel:pro, so it stays prose; Western and Southwestern
+  Brythonic likewise. Slovak: sk (slov1269; parent zlw) with the
+  stage sk:old Old Slovak [1000, 1787]. Sanskrit: the register
+  san/bhs Buddhist Hybrid Sanskrit. Codemap: zlw-osk → sk:old;
+  zle-ort, zle-mbe, zle-muk → orv:ruth; slk, slo → sk; vsn, sa-rig,
+  sa-bra → san:ved; sa-epi → san:epi; cls → san:cla; sa-bhs →
+  san/bhs; nah → azc-nah; and the reconstruction rows cel-bry-pro,
+  urj-fin-pro, smi-pro, azc-pro, azc-nah-pro, plus myn-pro and
+  sqj-pro, whose stages were minted without them. Consumers: the
+  Wiktionary dictionaries of Classical Nahuatl, Proto-Brythonic, Old
+  Slovak, Old Ruthenian, Proto-Finnic and Proto-Samic, and Edgerton's
+  Buddhist Hybrid Sanskrit dictionary.
+
 - 2026-12-11, the first Mayan nodes and Manx, for three consumers.
   Mayan: the family myn (Glottolog maya1287) with the reconstructed
   stage myn:pro Proto-Mayan; emy Epigraphic Mayan [-300, 1600]
