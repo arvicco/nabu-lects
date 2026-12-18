@@ -2,6 +2,36 @@
 
 ## Unreleased
 
+- 2026-12-18, the Palaeohispanic languages, Burmese, and a wave of
+  code aliases. Palaeohispanic: xib Iberian (Glottolog iber1250) and
+  txr Tartessian (tart1237), both unclassified and parentless; xce
+  Celtiberian (celt1247; parent cel, beside the Gaulish anchors); xls
+  Lusitanian (lusi1235; parent ine — Indo-European of disputed
+  branch); xaq Aquitanian under the new family euq Vasconic (ISO
+  639-5), which carries euq:pro Proto-Basque; eu Basque, parentless
+  until now, takes the edge euq:pro. Aquitanian is an early form of
+  Basque or a sister of its ancestor, so the family node carries the
+  relation and no edge runs between the two. Continental Celtic (a
+  geographical term) and Hispano-Celtic (cel-his, one member with
+  text) stay prose. Consumers: the LatinNow release holds 137
+  Iberian, 101 Celtiberian, 7 Tartessian and 4 Lusitanian
+  inscriptions in transliteration; nothing is held under xaq, which
+  is minted ahead of its material. Burmese: my (nucl1310; parent
+  obr), with the families tbq-lob Lolo-Burmese (lolo1265; parent tbq;
+  stage tbq-lob:pro) and tbq-brm Burmish (burm1266; parent tbq-lob);
+  obr Old Burmese is re-wired from tbq to tbq-brm and gains its
+  Glottocode (oldb1235). Burmo-Qiangic is contested and stays prose.
+  Consumers: 989 etymology lines under my and 371 under mya; no
+  Burmese text is held. Codemap aliases: swh → sw; per → fa; mao →
+  mi; may → ms; bo, tib → bod; chi → zho; mya, bur → my; and the
+  reconstruction rows tbq-lob-pro and euq-pro. Script-suffix rows,
+  each byte-checked against the held text: jav-Java → jv~java,
+  lat-Grek → lat~grek, mal-Latn → ml~latn, sin-Latn → si~latn,
+  fra-Latn → fr~latn. grc-Cprt is left out — the text held under it
+  is a transliteration, not Cypriot-syllabary characters — and so are
+  the und- tags. The orv/novg note now records that a consumer rule
+  assigns the variety by findspot.
+
 - 2026-12-12, nodes for a wave of Wiktionary-derived dictionaries.
   Uto-Aztecan: the family azc (Glottolog utoa1244) with azc:pro
   Proto-Uto-Aztecan; the Nahuan family azc-nah (azte1234; parent azc)
