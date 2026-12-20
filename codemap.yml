@@ -148,6 +148,11 @@ map:
   chi:     zho  # the 639-2/B bibliographic spelling (zho is the /T twin; zh is above)
   mya:     my   # 639-2/T and 639-3 Burmese onto the two-letter anchor
   bur:     my   # the 639-2/B bibliographic spelling (mya is the /T twin)
+  # 2026-12-20: Standard Malay's individual-language code beside its
+  # macrolanguage (the swh shape), and the 639-1 spelling of the new
+  # Tigrinya anchor (the ar → ara mirror).
+  zsm:     ms   # ISO 639-3 Standard Malay (msa and may, the macrolanguage, are above; the WOLD vocabulary emits zsm)
+  ti:      tir  # the 639-1 spelling of Tigrinya (the Beta maṣāḥǝft manuscript catalogue emits ti)
   # Old Hungarian: an ISO 639-3 period code of an anchored language
   # (the oty/omr shape)
   ohu:     hu:old
