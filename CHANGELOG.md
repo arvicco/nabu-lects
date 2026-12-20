@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+- 2026-12-20, Tigrinya, Tigre, and Standard Malay's code. tir
+  Tigrinya (Glottolog tigr1271) and tig Tigre (tigr1270), both parent
+  sem beside gez and amh: North Ethio-Semitic carries no ISO 639-5
+  code and is not a Glottolog node, so it stays prose, and neither
+  language descends from Geʿez. No bands and no stages. Codemap: zsm →
+  ms (ISO 639-3 Standard Malay onto the macrolanguage anchor, the swh
+  shape) and ti → tir (the 639-1 spelling). Consumers: the Beta
+  maṣāḥǝft manuscript catalogue, whose records quote additions and
+  notes in Tigrinya and Tigre (116 quoted units, skipped until now for
+  want of a node), and 511 cognate-reflex lines coded zsm.
+
 - 2026-12-18, the Palaeohispanic languages, Burmese, and a wave of
   code aliases. Palaeohispanic: xib Iberian (Glottolog iber1250) and
   txr Tartessian (tart1237), both unclassified and parentless; xce

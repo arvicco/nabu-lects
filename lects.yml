@@ -1747,6 +1747,49 @@ anchors:
            Amharic manuscripts) + betamasaheft-works (22 docs) +
            wold-gawwada donor lines (censused 2026-11-13)"
 
+  # North Ethio-Semitic (Hetzron 1972: Geʿez, Tigre, Tigrinya) carries no
+  # ISO 639-5 code and Glottolog does not recognize it as a node (its
+  # Ethiosemitic holds Geʿez and Tigrinya directly, Tigre under
+  # Tigre-Dahalik), so the pair hangs on sem like gez and amh.
+  tir:
+    name: Tigrinya
+    parent: sem
+    glottocode: tigr1271
+    note: "Ethio-Semitic (South Semitic), the North branch beside
+           Geʿez and Tigre in Hetzron's classification; NOT a
+           descendant of Geʿez — the two are sisters, and Geʿez
+           served as the written and liturgical language of the
+           Tigrinya-speaking highlands. Spoken in highland Eritrea
+           and the Tigray region of Ethiopia; written in the
+           Ethiopic (Gǝʿǝz) script. A written literature of its own
+           is essentially modern (from the 19th c.); earlier written
+           Tigrinya is sparse, and the registry sets no band rather
+           than guess an opening date. Stages unminted: no consumer
+           dates its material. Consumer: betamasaheft-manuscripts
+           (additions and notes quoted in Tigrinya inside the
+           catalogue's Geʿez manuscript records; with Tigre, 116
+           quoted units skipped for want of a node, censused
+           2026-12-20)"
+
+  tig:
+    name: Tigre
+    parent: sem
+    glottocode: tigr1270
+    note: "Ethio-Semitic (South Semitic), North branch beside Geʿez
+           and Tigrinya (Hetzron); Glottolog groups it with Dahalik
+           (dlk) as Tigre-Dahalik, a subgroup the registry leaves
+           prose until a consumer holds Dahalik. NOT a descendant of
+           Geʿez. Spoken in the lowlands and coast of Eritrea and
+           across the border in eastern Sudan; written in the
+           Ethiopic script, with little written use before the 20th
+           century — the classic text collection is Enno Littmann's
+           record of Tigre oral literature (Princeton Expedition to
+           Abyssinia). No band, no stages. Consumer:
+           betamasaheft-manuscripts (Tigre quotations in the
+           catalogue's manuscript records — additions and notes; with
+           Tigrinya, 116 quoted units skipped for want of a node,
+           censused 2026-12-20)"
+
   # ── Egyptian ───────────────────────────────────────────────────────────────
 
   egy:
