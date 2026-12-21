@@ -2,6 +2,35 @@
 
 ## Unreleased
 
+- 2026-12-21, ties from ISO 639-3 historical codes to held nodes, Old
+  Serbian, and Malay's Glottocode. A consumer measuring its holdings
+  against ISO 639-3's 215 historical languages read several of them as
+  absent although their text is held under a broader code. Hittite:
+  the stages hit:old Old Hittite (iso oht), hit:mid Middle Hittite
+  (htx) and hit:neo New Hittite (nei — ISO's 'Neo-Hittite', the
+  Hittitological stage, not the Iron Age Luwian states), minted
+  without bands because the handbooks draw the seams differently and
+  no held source dates its texts by stage; the anchor note's
+  'deliberately stage-less' clause is retired. Aramaic: arc:old Old
+  Aramaic (oar), band [null, -700] from ISO's reference name, the start
+  left open; Deir ʿAlla stays unclaimed. Middle Persian: the variety
+  pal/man Manichaean Middle Persian (xmn, kind sociolect — one
+  language, a community's own script and spelling). Codemap: oht →
+  hit:old, htx → hit:mid, nei → hit:neo, oar → arc:old, xmn → pal/man,
+  and omn → lab (ISO's Minoan onto the Linear A anchor, which already
+  names the language and carries Glottolog's Minoan). Consumers: 462,661
+  held Hittite passages (TLHdig, the Hittite glossed corpus, CDLI); the
+  Old Aramaic royal inscriptions and weights in Oracc and the Corpus
+  Inscriptionum Semiticarum, held on bare arc; TITUS's edition of
+  Boyce's Manichaean Reader (209 Middle Persian texts, 1,425 passages,
+  held on bare pal); the Linear A corpus SigLA (787 inscriptions).
+  Serbian: sr:old Old Serbian, the vernacular-based language of the
+  medieval charters beside Serbian-recension Church Slavonic, minted
+  without a band; consumer: the Universal Dependencies Old Serbian
+  treebank (the eight oldest charters, late 12th to early 13th c.).
+  Malay: the ms Glottocode corrected from mala1479, which Glottolog
+  now names Central Malay (zlm), to stan1306 Standard Malay (zsm).
+
 - 2026-12-20, Tigrinya, Tigre, and Standard Malay's code. tir
   Tigrinya (Glottolog tigr1271) and tig Tigre (tigr1270), both parent
   sem beside gez and amh: North Ethio-Semitic carries no ISO 639-5
