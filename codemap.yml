@@ -200,6 +200,15 @@ map:
   xss:     zko        # Assan, retired 2023-01-20 (change request 2022-010), 'Merge into [zko] Kott'
   # Wiktionary's etymology-only code for Sakhalin Ainu onto the variety.
   ain-sak: ain/sak
+  # 2026-12-23, the ladder audit: codes for newly staged periods of held
+  # languages. ISO 639-3 codes Old Ossetic twice (oos, and xln Alanic —
+  # the omn/lab shape); Wiktionary nests oos and its halves under xln.
+  oos:     os:old     # Old Ossetic (historical)
+  xln:     os:old     # Alanic (historical; Wiktionary's full language)
+  oos-ear: os:old     # Wiktionary's Early Old Ossetic
+  oos-lat: os:old     # Wiktionary's Late Old Ossetic
+  cop-old: cop:old    # Wiktionary's etymology-only Old Coptic
+  roa-oca: ca:old     # Wiktionary's Old Catalan
 
   # 639-2 Syriac, read as the classical literary language: historical text
   # collections use syr in its pre-2007 scope (syc was split out of syr in

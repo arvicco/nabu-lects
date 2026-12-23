@@ -532,8 +532,10 @@ anchors:
            Guitard Isarn, c. 1080–1095), the Homilies d'Organyà (late
            12th c.) as the first literary prose; the medieval flowering
            (Ramon Llull, the four great chronicles, Ausiàs March, Tirant
-           lo Blanc) is Old Catalan, deliberately unminted (Wiktionary
-           roa-oca) until a consumer holds medieval text. Modern dialect
+           lo Blanc) is Old Catalan, the stage ca:old — deliberately
+           unminted here until 2026-12-23 for want of a consumer holding
+           medieval text, minted on the rule that a held language's
+           whole historic ladder is minted ahead of need. Modern dialect
            division (Wheeler, Yates & Dols 1999, Catalan: A Comprehensive
            Grammar): Eastern — central, balearic, northern (Rossellonès),
            Alguerese — and Western — north-western, Valencian; varieties
@@ -543,6 +545,29 @@ anchors:
            Textual Informatitzat de la Llengua Catalana (Institut
            d'Estudis Catalans), 967 printed works 1832–1957, claimed bare
            (censused 2026-10-27)"
+    stages:
+      old: {name: Old Catalan, band: [1080, 1500], ord: 10, wikt: roa-oca,
+            band_note: "medieval Catalan by the usual convention of the
+                        histories of the language (Nadal & Prats, Història
+                        de la llengua catalana I, 1982, to the 15th c.):
+                        from the first texts written almost wholly in
+                        Catalan (the Greuges de Guitard Isarn, c.
+                        1080–1095) to the close of the 15th c., when the
+                        Valencian Golden Age ends and the Castilianized
+                        early-modern period opens; approximate",
+            note: "the language of the Homilies d'Organyà (late 12th c.),
+                   the Usatges translations, Ramon Llull's prose and
+                   verse (late 13th c.), the four great chronicles
+                   (Jaume I, Desclot, Muntaner, Pere el Cerimoniós),
+                   the royal Chancery's normative prose (from the late
+                   14th c.), Ausiàs March and Joanot Martorell's Tirant
+                   lo Blanc (printed 1490). Old Catalan shared many
+                   features with Old Occitan and diverged from it
+                   between the 11th and 14th c. Wiktionary roa-oca (a
+                   full language under Occitano-Romance, roa-ocr),
+                   Glottolog oldc1251 (a dialect-level node under
+                   Catalan); no ISO 639-3 code. Minted ahead of any
+                   consumer"}
 
   it:
     name: Italian
@@ -1351,6 +1376,37 @@ anchors:
     band: [null, 900]
     band_note: "ISO 639-2/MARC reference name (to 900)"
     parent: pgl
+    note: "Glottolog files the whole early Irish ladder as dialect-level
+           period nodes under Early Irish (oldi1245, ISO sga): Early
+           Goidelic (to the 4th c.), Primitive Irish (4th–6th c., pgl),
+           Archaic Irish (7th c.), Old Irish (8th–9th c.), Middle Irish
+           (10th–12th c., mga) and Hiberno-Scottish Gaelic (ghc). The
+           registry chains the ISO-coded rungs as anchors and carries
+           Archaic Irish as the first stage of sga (minted 2026-12-23,
+           on the rule that a held language's whole historic ladder is
+           minted ahead of need); classical Old Irish of the Würzburg,
+           Milan and St Gall glosses is the bare anchor"
+    stages:
+      arch: {name: Archaic Irish, band: [600, 700], ord: 10,
+             band_note: "the 7th c., the convention of McCone (Towards a
+                         Relative Chronology of Ancient and Medieval
+                         Celtic Sound Change, 1996) and Stifter
+                         (Sengoidelc, 2006): from the end of Primitive
+                         Irish (apocope and syncope complete, c. 600) to
+                         the classical Old Irish of the 8th-c. glosses;
+                         approximate — Glottolog's 'Archaic Irish (7th
+                         century)' states the same span",
+             note: "Archaic (Early) Old Irish: the language after the
+                    loss of final syllables and syncope, before the
+                    classical Old Irish norm. Attested in the late
+                    ogham inscriptions, the oldest layers of the law
+                    tracts and of the alliterative legal and
+                    genealogical verse (rosc), the Cambrai Homily (late
+                    7th or early 8th c.) and archaic forms preserved in
+                    later manuscripts, which make most of the evidence
+                    a matter of linguistic dating. Glottolog arch1247; no
+                    ISO 639-3 code, no Wiktionary code. Minted ahead of
+                    any consumer"}
 
   mga:
     name: Middle Irish
@@ -1537,6 +1593,30 @@ anchors:
     stages:
       old: {name: Old Chinese,    band: [-1250, -100], ord: 10, iso: och,
             band_note: "conventional, approximate"}
+      lhan: {name: Late Han Chinese, band: [25, 220], ord: 15,
+             band_note: "the Eastern (Later) Han dynasty, 25–220 CE: the
+                         period of Coblin's Handbook of Eastern Han Sound
+                         Glosses (1983) and of Schuessler's Later Han
+                         Chinese (LHan; Minimal Old Chinese and Later Han
+                         Chinese, 2009)",
+             note: "Later (Eastern) Han Chinese: the language of the
+                    Eastern Han as the period's own records reconstruct
+                    it — the sound glosses of the commentators (Zheng
+                    Xuan, Gao You, Fu Qian, Ying Shao), the Shuowen
+                    jiezi (100 CE) and Liu Xi's Shiming, and the Chinese
+                    transcriptions of the first Buddhist translations
+                    (An Shigao, Lokakṣema, from the mid-2nd c.): the
+                    rung between Old Chinese and the Middle Chinese of
+                    the Qieyun. Glottolog late1251 'Late Han Chinese', a
+                    dialect-level node under Old Chinese (oldc1244,
+                    och), which reads Later Han as the close of the Old
+                    Chinese period; the registry gives it its own rung
+                    because Han-era writing (the histories, Wang
+                    Chong's Lunheng, the Han commentaries) dates in the
+                    gap between zho:old and zho:mid. No ISO 639-3 code,
+                    no Wiktionary code. Minted ahead of any consumer, on
+                    the rule that a held language's whole historic
+                    ladder is minted"}
       mid: {name: Middle Chinese, band: [400, 1000],   ord: 20, iso: ltc,
             band_note: "conventional, approximate"}
       oman: {name: Old Mandarin, band: [1200, 1455], ord: 30,
@@ -1928,6 +2008,31 @@ anchors:
     name: Egyptian
     parent: afa
     stages:
+      arc:  {name: Archaic Egyptian, band: [-3200, -2600], ord: 5,
+             band_note: "the conventional six-stage division of Egyptian
+                         (Allen, The Ancient Egyptian Language: An
+                         Historical Study, 2013): Archaic Egyptian
+                         before c. 2600 BCE, from the first hieroglyphic
+                         labels and seal impressions of Naqada III /
+                         Dynasty 0 (c. 3200) through the Early Dynastic
+                         Period (Dynasties 1–2) to the opening of
+                         egy:old; approximate",
+             note: "Early (Archaic, Pre-Old) Egyptian: the language of
+                    the earliest hieroglyphic record — the bone and
+                    ivory labels of tomb U-j at Abydos, royal names on
+                    seal impressions and stone vessels, the short
+                    captions of the Early Dynastic palettes and the
+                    first registers of the royal annals — before
+                    connected text begins in the Old Kingdom. Attested
+                    in names, titles and short phrases, so its grammar
+                    is known in outline only; some authors reserve the
+                    term for the transitional proto-writing of the late
+                    fourth millennium. Glottolog arch1248 (Archaic
+                    Egyptian, a dialect-level period node under
+                    Egyptian (Ancient), egyp1246, beside Old, Middle,
+                    Late and Demotic Egyptian). No ISO 639-3 code and
+                    no Wiktionary code. Minted ahead of any consumer so
+                    the Egyptian ladder is whole"}
       old:  {name: Old Egyptian,    band: [-2600, -2000], ord: 10,
              band_note: "approximate Egyptological convention"}
       mid:  {name: Middle Egyptian, band: [-2000, -1350], ord: 20,
@@ -1978,8 +2083,12 @@ anchors:
            unminted: the minor and poorly attested idioms — H
            (Hermopolitan / Ashmuninic, a single unpublished witness in
            Kasser's account), P (Proto-Theban), i (Proto-Lycopolitan),
-           G, K, Old Coptic — and every mixed-feature text ('Sahidic
-           with Fayyumic features'), which stays bare cop. The
+           G, K — and every mixed-feature text ('Sahidic with Fayyumic
+           features'), which stays bare cop. Old Coptic, listed here
+           among them until 2026-12-23, is minted as the stage cop:old:
+           it is the first PERIOD of written Coptic (1st to 4th c.)
+           rather than a regional idiom, and the registry now mints the
+           whole historic ladder of every language it stages. The
            variety tags are Wiktionary's etymology-only dialect codes
            (cop-sah, cop-boh, cop-akh, cop-lyc, cop-fay, cop-oxy) minus
            the prefix. Consumers: coptic-scriptorium (dialect per
@@ -1989,6 +2098,34 @@ anchors:
            10, Lycopolitan 2, Mesokemic 1, beside 118 mixed-feature or
            alternative labels — censused 2026-11-30, Coptic-coded
            documents)"
+    stages:
+      old: {name: Old Coptic, band: [100, 400], ord: 10, wikt: cop-old,
+            band_note: "Orlandi's account of the first phase of written
+                        Coptic (Orlandi 1986, Coptic Literature, pp.
+                        52–53): from the earliest known text, of the 1st
+                        c. CE, into the 4th c., before the standardized
+                        alphabet and the great literary dialects;
+                        approximate — pagan magical texts in Egyptian in
+                        Greek letters continue beside Coptic literature
+                        proper, and the 'Pre-Old Coptic' (Graeco-Egyptian)
+                        experiments of the Hellenistic period fall before
+                        the band",
+            note: "the pre-standard Coptic texts: pagan writings of a
+                   magical or divinatory kind (a horoscope, the Old
+                   Coptic passages and glosses of the Paris and the
+                   London-Leiden magical papyri), written in Greek
+                   letters with a varying and often larger set of
+                   Demotic-derived signs than standard Coptic kept, with
+                   no fixed dialect and few Greek loanwords (Gignac,
+                   'Old Coptic', Coptic Encyclopedia 8, 1991; Wilfong
+                   2001). Some authors divide early and
+                   late Old Coptic (Fournet 2020). A chronological stage,
+                   so a dialect variety does not compose with it in the
+                   ordinary case. Glottolog oldc1247 (a dialect-level
+                   node under Coptic beside the regional groups);
+                   Wiktionary cop-old (etymology-only, under cop). No
+                   ISO 639-3 code. Minted ahead of any consumer so the
+                   Coptic ladder is whole"}
     varieties:
       sah: {name: Sahidic, kind: dialect, wikt: cop-sah,
             note: "siglum S, Glottolog sahi1241: the Coptic of Upper
@@ -3652,9 +3789,11 @@ anchors:
            Doerfer's Altosmanisch): Old Anatolian Turkish, 13th–15th
            c. (staged below — Wiktionary codes it trk-oat, ota's
            ancestor); Middle Ottoman, 16th–18th c.; New Ottoman,
-           19th c. to 1928 — the later two unminted, no consuming
-           code or source tagging them, so post-1500 text stays bare
-           ota"
+           19th c. to 1928 — the later two unminted until 2026-12-23
+           for want of a consuming code, now staged below on the rule
+           that a held language's whole historic ladder is minted
+           ahead of need. No code tags them, so undated post-1500 text
+           stays bare ota and a consumer reaches the stages by date"
     stages:
       old: {name: Old Anatolian Turkish, band: [1200, 1500], ord: 10,
             wikt: trk-oat,
@@ -3676,6 +3815,40 @@ anchors:
                    Oghuz trk-eog) lands here — a stage of the
                    continuing Anatolian Oghuz lineage, the ohu → hu:old
                    shape"}
+      mid: {name: Middle Ottoman, band: [1500, 1839], ord: 20,
+            band_note: "Orta Osmanlı Türkçesi, the 16th c. to the
+                        Tanzimat: Kerslake's Middle Ottoman (in Johanson
+                        & Csató, The Turkic Languages, 1998) runs
+                        through the 18th c.; the Turkish handbooks'
+                        Classical Ottoman (Klasik Osmanlıca) runs to the
+                        Tanzimat edict (1839), the seam the band takes;
+                        approximate",
+            note: "Classical Ottoman: the Persianized written norm of
+                   the empire at its height — the divan poetry of
+                   Bâkî, Fuzûlî and Nef'î, the chancery's inşâ prose,
+                   Evliya Çelebi's Seyahatnâme and Kâtib Çelebi's
+                   encyclopaedic works, Nâbî and Nedîm — beside the
+                   plainer Turkish of the folk and dervish poets.
+                   Printing in
+                   Ottoman begins with İbrahim Müteferrika's press
+                   (1729). No ISO 639-3 code, no Glottocode, no
+                   Wiktionary code. Minted ahead of any consumer"}
+      new: {name: New Ottoman, band: [1839, 1928], ord: 30,
+            band_note: "Yeni Osmanlı Türkçesi, from the Tanzimat (1839)
+                        and the rise of the press (Takvim-i Vekâyi 1831,
+                        the private newspapers from the 1860s) to the
+                        Latin-script law of 1928 that closes the
+                        anchor; approximate — Kerslake opens New Ottoman
+                        with the 19th c.",
+            note: "the written language reshaped by journalism,
+                   translation and Western-oriented literature: the
+                   Tanzimat writers (Şinasi, Namık Kemal, Ziya Paşa),
+                   the simplification debates and the 'Yeni Lisan'
+                   movement of 1911, and the language of the late
+                   empire's administration and of the early Republic
+                   before the alphabet reform. No ISO 639-3 code, no
+                   Glottocode, no Wiktionary code. Minted ahead of any
+                   consumer"}
 
   # ── Kipchak (Northwest Turkic): the family node, its Ponto-Caspian
   # subgroup, and the historical and Hebrew-script members ────────────────
@@ -4835,8 +5008,9 @@ anchors:
                         Krishnamurti 2003, The Dravidian Languages): Old
                         Telugu from the first full Telugu inscription —
                         the Renāṭi Cōḷa Erragudipāḍu/Kalamalla record
-                        (~575) — to ~1100; Middle Telugu 1100–1600 and
-                        Modern Telugu thereafter are not minted. Overlaps
+                        (~575) — to ~1100; Middle Telugu 1100–1600 is
+                        te:mid, Modern Telugu thereafter the bare anchor's
+                        open end. Overlaps
                         te:cls (from 1000) by design: cls is a register
                         stage, old the epigraphic period language",
             note: "the pre-Nannaya inscriptional language — Renāṭi Cōḷa and
@@ -4873,6 +5047,29 @@ anchors:
                    pre-1800 poets (Nannaya, Tikkana, Errāpragaḍa, Śrīnātha,
                    Pōtana, Pālkuriki Sōmanātha, Molla, Kūcimañci Timmana …)
                    in their 1891–1930 Madras prints, ~533 pages"}
+      mid: {name: Middle Telugu, band: [1100, 1600], ord: 15,
+            band_note: "Krishnamurti's periodization (Krishnamurti 1998,
+                        'Telugu', in Steever ed., The Dravidian Languages;
+                        Krishnamurti 2003): Middle Telugu from ~1100 to
+                        ~1600, between te:old and Modern Telugu;
+                        approximate. Overlaps te:cls by design, as te:old
+                        does: cls is the register, mid the period
+                        language",
+            note: "the period language of the Kākatīya, Reḍḍi and
+                   Vijayanagara centuries as the inscriptions and the
+                   less Sanskritized writing show it — the Kākatīya and
+                   Vijayanagara stone and copper-plate record, the
+                   dvipada poetry of Pālkuriki Sōmanātha (13th c.) and
+                   the padam of Annamācārya (15th c.) — whose spoken developments the kāvya
+                   norm of te:cls holds back; Krishnamurti dates the
+                   period's sound and grammatical changes from the
+                   dated inscriptions. Minted on the rule that a staged
+                   language carries its whole historic ladder
+                   (2026-12-23), until then named in te:old's band note
+                   as unminted. No ISO 639-3 code, no Glottocode, no
+                   Wiktionary code. A dated text claims te:mid as the
+                   period language or te:cls as the register, never
+                   both by default"}
 
   kn:
     name: Kannada
@@ -4951,18 +5148,53 @@ anchors:
     note: "ISO 639-1 (639-3 oss aliases here). The Eastern Iranian language
            of North and South Ossetia, the sole living descendant of the
            Scytho-Sarmatian–Alanic line (Glottolog: Iranian > Sogdic-Ossetic
-           > Ossetic). Parents ira DIRECTLY: its medieval ancestor Alanic
-           (Wiktionary xln — the Zelenchuk inscription, 10th–12th c.; the
-           Alanic phrases in Tzetzes' Theogony, 12th c.; 45 etymon edges in
-           the kaikki Ossetian extract) stays PROSE — no xln node is minted,
-           no consumer holds an Alanic text; the Eastern Iranian / Sogdic-
-           Ossetic intermediates stay prose likewise. Two literary
+           > Ossetic). Parents ira DIRECTLY; the Eastern Iranian / Sogdic-
+           Ossetic intermediates stay prose. Its medieval ancestor, Alanic
+           or Old Ossetic, is the stage os:old (minted 2026-12-23; until
+           then prose here, 'no consumer holds an Alanic text', now
+           minted on the rule that a held language's whole historic
+           ladder is minted ahead of need): a stage rather than an
+           anchor because Glottolog's Ossetic (osse1245) holds exactly
+           Old Ossetic and Modern Ossetic (osse1243, this anchor's
+           crosswalk), with the Jassic of medieval Hungary already among
+           Digor's dialects — one lineage, the ohu → hu:old shape. Two literary
            varieties: Iron (iron1242, ISO oss — the standard) and Digor
            (digo1242), both in the kaikki extract (Digor forms labelled),
            deliberately unminted until a consumer separates them. Written
            from the 18th c. (the 1798 catechism, Cyrillic-based; Sjögren's
            1844 grammar, Kosta Khetagurov's verse). Consumers: kaikki
            Ossetian (913 records) and 59 descendant reflexes"
+    stages:
+      old: {name: Old Ossetic (Alanic), band: [100, 1300], ord: 10, iso: oos,
+            band_note: "the Alanic period as dated in the descriptive
+                        literature (Dodykhudoeva, 'The socio-linguistic
+                        situation and state of research of the Ossetic
+                        language'): from the Alans' appearance on the
+                        steppe in the 1st c. CE to the Mongol conquest of
+                        Alania in the 13th c.; approximate — the written
+                        record falls in its last centuries",
+            note: "the language of the medieval Alans, continuing the
+                   Sarmatian dialects of Scytho-Sarmatian (Bielmeier's
+                   'Sarmatisch-Alanisch-Jassisch-Altossetisch', the
+                   label Glottolog gives the node) and ancestral to
+                   Iron and Digor. Attestation: the Zelenchuk gravestone
+                   inscription in Greek letters (10th c.; Zgusta, The
+                   Old Ossetic Inscription from the River Zelenčuk,
+                   1987), the Alanic greeting formulas in the epilogue
+                   of Tzetzes' Theogony (12th c.), marginal glosses in
+                   Greek liturgical books, and personal names in Greek
+                   and Latin sources; the Jassic
+                   glossary of 1422 is a later Alanic dialect of
+                   Hungary (Glottolog files Jassic, ysc, under Digor).
+                   ISO 639-3 codes the period twice: oos Old Ossetic and
+                   xln Alanic, both historical; Glottolog oldo1234 (Old
+                   Ossetic, iso oos); Wiktionary keeps xln Alanic as the
+                   full language (under Sarmatian, xsc-sar) with oos Old
+                   Ossetic and its Early and Late halves (oos-ear,
+                   oos-lat) as etymology-only varieties of it. Both ISO
+                   codes and the Wiktionary sub-codes land here through
+                   the codemap. Consumers: the 45 etymon edges of the
+                   kaikki Ossetian extract that cite xln"}
 
   inc-dar:
     name: Dardic
@@ -5044,7 +5276,10 @@ anchors:
            Marathi inscriptions (mar-Latn) in the consuming library's
            South Indian epigraphy, from the Maratha-period volumes (bare
            anchor), and GRETIL's Jñāneśvarī (mr:old). Middle Marathi
-           (1350–1800) stays unminted — no consumer"
+           (1350–1800), unminted here until 2026-12-23 for want of a
+           consumer, is the stage mr:mid: the registry now mints a held
+           language's whole historic ladder ahead of need. Modern
+           Marathi, from c. 1800, is the bare anchor's open end"
     stages:
       old: {name: Old Marathi, band: [1000, 1350], ord: 10, iso: omr,
             band_note: "the Yādava-era language, approximate: from the first
@@ -5065,6 +5300,30 @@ anchors:
                    and the Wiktionary descent trees, whose omr nodes (930
                    held rows across the Prakrit and Indic shelves) ride the
                    codemap omr row"}
+      mid: {name: Middle Marathi, band: [1350, 1800], ord: 20,
+            band_note: "the three-stage division of Marathi used in the
+                        histories of the language (Old Marathi to c.
+                        1350, Middle Marathi c. 1350–1800, Modern
+                        Marathi after; the seams of this registry's own
+                        mr:old band and of Glottolog's Old-Modern
+                        Marathi split): from the fall of the Yādava
+                        kingdom and the Deccan Sultanate conquest to
+                        the beginning of Marathi print and grammar
+                        under the Serampore mission (Carey's grammar
+                        1805, New Testament 1811); approximate",
+            note: "Madhyayugīn Marāṭhī: the written language of the
+                   Bahmanī and Deccan Sultanate centuries (1350–1600s),
+                   when Marathi became the language of revenue and
+                   village administration and took a large Persian
+                   vocabulary, and of the Maratha state and the Peshwas:
+                   Eknāth's Bhāgavata (16th c.), Tukārām's abhaṅga and
+                   Rāmdās's Dāsbodh (17th c.), the paṇḍit poets
+                   (Mukteśvar, Vāman Paṇḍit, Moropant), the bakhar
+                   chronicles and the vast Modi-script record of deeds
+                   and correspondence. Glottolog's Old-Modern Marathi
+                   node (under Marathi-Konkani) splits only Old Marathi
+                   (oldm1244) and Modern Marathi; no ISO 639-3 code,
+                   no Wiktionary code. Minted ahead of any consumer"}
 
   si:
     name: Sinhala
@@ -5278,9 +5537,38 @@ anchors:
            the lontar palm-leaf tradition carries Balinese and Kawi
            literature in Balinese script to the present. Corpus:
            ban-wikisource (542 Balinese-script manuscripts / 18,374
-           page passages + 5 romanized Leiden copies); Old Balinese
-           stays unminted — the manuscript corpus is the living
-           literary language, declared coarse"
+           page passages + 5 romanized Leiden copies), claimed on the
+           bare anchor — the manuscript corpus is the living literary
+           language. Old Balinese, which this note left unminted for
+           want of a consumer, is minted as ban:old (2026-12-23): the
+           registry now mints the whole historic ladder of a held
+           language ahead of need"
+    stages:
+      old: {name: Old Balinese, band: [882, 1050], ord: 10,
+            band_note: "the dated inscriptional record as compiled by
+                        Goris (Prasasti Bali, 1954): from the Sukawana
+                        A I edict (Śaka 804, 882 CE) to the last records
+                        in Balinese of c. 1050 (Trunyan C, 1049), after
+                        which Old Javanese is the language of the
+                        court's charters (Granoka, 'Telaah diakronik
+                        bahasa Bali', Linguistik Indonesia 41, 2022)",
+            note: "the language of the royal edicts of Bali's
+                   Warmadewa-era kings, issued to village communities on
+                   copper plates — Sukawana A I (882), Bebetin A I (896),
+                   Trunyan, Sembiran and the others in Goris's corpus —
+                   written in the early Kawi (Old Balinese) script, with
+                   a Sanskrit share that falls from some 29% of the
+                   vocabulary in the first edict to under 10% by the
+                   mid-11th c. Old Javanese then replaces it in the
+                   charters, while Balinese continues in speech and
+                   resurfaces in writing in the lontar tradition. Some
+                   3,000 Old Balinese words are recorded (Goris's word
+                   list; the Old Balinese–Indonesian dictionary of
+                   Granoka et al., 1985); about a fifth have no modern
+                   equivalent, and the absence of the modern speech
+                   levels is the clearest difference from Balinese.
+                   No ISO 639-3 code, no Glottocode, no Wiktionary
+                   code. Minted ahead of any consumer"}
 
   sas:
     name: Sasak
@@ -9043,10 +9331,31 @@ anchors:
            Stauros text, lectionaries and liturgical fragments;
            Griffith 1913 is the foundational edition, Browne's
            grammar and dictionary the standard references. Direct
-           ancestor of modern Nobiin (not minted — no consumer
-           claims it). Consumers: the Old Nubian UD treebank (124
+           ancestor of modern Nobiin (fia, minted 2026-12-23 as this
+           node's modern rung). Consumers: the Old Nubian UD treebank (124
            CoNLL-U sentences, the first machine-readable Old Nubian)
            and africa-pd object-language metadata (Griffith 1913)"
+
+  fia:
+    name: Nobiin
+    parent: onw
+    glottocode: nobi1240
+    note: "ISO 639-3 fia (individual, living); Glottolog nobi1240,
+           with the dialects Fiyadikka and Mahas; Wiktionary fia (under
+           nub, ancestors onw). The Nile Nubian language of the river
+           valley from Aswan in Egypt to the Third Cataract in Sudan,
+           spoken by the Fadicca (Fiyadikka) and Mahas; its northern
+           speech area was largely flooded by Lake Nasser and its
+           speakers resettled in the 1960s. Descent: parent onw, the
+           descent the Old Nubian node's own note states (Old Nubian
+           the direct ancestor of Nobiin; Browne; Bechhaus-Gerst, The
+           (Hi)story of Nobiin, 2011) and Wiktionary's ancestors field
+           records. Glottolog draws the two as sisters under Nobiin
+           Nubian (nobi1239) — the flat reading, kept as prose here.
+           Written today in Latin, Arabic and a revived Old Nubian
+           (Coptic-based) alphabet. Minted 2026-12-23 as the modern
+           rung of the Old Nubian ladder, on the rule that a held
+           language's whole historic ladder is minted ahead of need"
 
   ha:
     name: Hausa

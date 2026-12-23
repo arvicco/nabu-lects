@@ -2,6 +2,42 @@
 
 ## Unreleased
 
+- 2026-12-23, the missing rungs of staged ladders. A held language that
+  the registry stages now carries its whole historic ladder, each rung
+  with its band, its periodization and its crosswalks, ahead of any
+  consumer; an audit of the ladders against Glottolog's period nodes
+  and the registry's own notes named the gaps. Codes and Glottocodes
+  read on iso639-3.sil.org, glottolog.org and Wiktionary's language
+  modules on 2026-12-23. Stages: egy:arc Archaic Egyptian [-3200,
+  -2600] (Allen 2013; Glottolog arch1248); cop:old Old Coptic [100,
+  400] (Orlandi 1986; Glottolog oldc1247, wikt cop-old), struck from
+  the cop note's unminted list; ban:old Old Balinese [882, 1050], the
+  inscriptions of Goris's Prasasti Bali; te:mid Middle Telugu [1100,
+  1600] (Krishnamurti); sga:arch Archaic Irish [600, 700] (McCone
+  1996, Stifter 2006; Glottolog arch1247), with a note on sga naming
+  Glottolog's Early Irish ladder; mr:mid Middle Marathi [1350, 1800];
+  ca:old Old Catalan [1080, 1500] (wikt roa-oca, Glottolog oldc1251);
+  os:old Old Ossetic (Alanic) [100, 1300], iso oos, Glottolog
+  oldo1234 — Glottolog's Ossetic holds exactly Old and Modern
+  Ossetic, so the period is a stage of os, not an anchor; zho:lhan
+  Late Han Chinese [25, 220] (Coblin 1983, Schuessler 2009; Glottolog
+  late1251); ota:mid Middle Ottoman [1500, 1839] and ota:new New
+  Ottoman [1839, 1928] (Kerslake; the Tanzimat seam). Anchor: fia
+  Nobiin (nobi1240) from onw, the descent Old Nubian's note and
+  Wiktionary state; Glottolog's sister reading is recorded in the
+  note. The notes of ban, te, mr, ca, os, ota and onw that called
+  these rungs deliberately unminted are rewritten. Codemap: oos, xln,
+  oos-ear, oos-lat → os:old; cop-old → cop:old; roa-oca → ca:old.
+  Already minted the same day: ghc Classical Gaelic, nwx Middle Newar,
+  fi:emod Early Modern Finnish. Not minted, as not periods of the
+  language: Old East and Old West Norse (dialect divisions of non),
+  Runiform Old Turkic (Glottolog's node for what otk already is),
+  Ancient Gaulish (Glottolog's split of xtg from a modern revival),
+  Early Goidelic (the unattested pre-ogham reach of Goidelic) and Old
+  Sabellic (Glottolog's group of Sabine, South Picene and
+  Pre-Samnite, sisters of Oscan and Umbrian; its qhr is a local-use
+  code, not an ISO 639-3 language).
+
 - 2026-12-23, the Uralic family at branch grain, and the historic
   ladders of Finnish, Estonian and Hungarian. Text, dictionary and
   treebank collections for some thirty Uralic languages with no node
