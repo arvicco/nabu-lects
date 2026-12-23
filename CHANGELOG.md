@@ -2,6 +2,62 @@
 
 ## Unreleased
 
+- 2026-12-23, language isolates and small families, the Ryukyuan,
+  Khitan and Jurchen nodes, and the historical ladders of Gaelic,
+  Newar, Croatian and Manchu. Codes verified that day on the SIL code
+  tables, glottolog.org and Wiktionary's language and family modules.
+  Isolates and small families (an isolate is a parentless anchor):
+  Yeniseian members ket Ket, yug Yugh, zko Kott (now with Assan),
+  xrn Arin, xpm Pumpokol under qfa-yen; the family qfa-yuk Yukaghir
+  (yuka1259) with yux Kolyma and ykg Tundra Yukaghir; niv Nivkh
+  (crosswalk nivk1234, the node over ISO niv's whole scope); ain Ainu
+  (ainu1252) with the variety ain/sak Sakhalin Ainu; ckt Chukchi under
+  qfa-chk; bsk Burushaski; kgg Kusunda; tjm Timucua; tsz Purépecha;
+  the family sai-ara Araucanian with arn Mapudungun; hai Haida (the
+  macrolanguage, the gn shape) with hdn Northern and hax Southern
+  Haida; kut Ktunaxa (Kutenai; ISO's reference name since 2026-04-15);
+  aqp Atakapa; tun Tunica; ctm Chitimacha. Yugh's code stays yug, as
+  the Yeniseian note already wrote it: ISO 639-3 retired yuu into yug
+  in 2014. Ryukyuan: the families jpx-ryu Ryukyuan (with jpx-ryu:pro
+  Proto-Ryukyuan) and jpx-nry Northern Ryukyuan, and ryu Okinawan
+  with the stage ryu:old Old Okinawan [1500, 1700], the language of
+  the Omoro Sōshi. Khitan: zkt [920, 1200] under the new family
+  qfa-xgs Serbi-Mongolic (Glottolog's Mongolic-Khitan), which also
+  takes xgn Mongolic, a root until now. Jurchen: juc [1119, 1526] under
+  the new family tuw-jrc Jurchenic (Manchu-Jurchen); mnc Manchu moves
+  from tuw to tuw-jrc, gains its Glottocode (manc1252) and the stages
+  mnc:old Old Manchu [1599, 1632] (the undotted script) and mnc:cls
+  Classical Manchu [1632, 1912]; its band opens at 1599. Gaelic: ghc
+  Classical Gaelic (Early Modern Irish; ISO's Hiberno-Scottish Gaelic)
+  [1200, 1700] between mga and the modern languages; ga and gd are
+  re-wired from mga to ghc, gv stays on mga. Newar: nwx Middle Newar
+  [1500, 1769] between nwc and new, the ISO and Wiktionary chain; nwc
+  narrows to [1100, 1500] (Old or Early Classical Newar), new is
+  re-wired to nwx and gains its Glottocode (newa1246). Croatian: the
+  stage hr:old Old Croatian (no band) and the variety hr/kaj, the
+  Kajkavian literary language (ISO kjv). Middle Persian: the variety
+  pal/pazand, Pazand, Middle Persian in Avestan letters (spelled out
+  because paz is ISO's Pankararú; no codemap row). Bantu: bnt:pro
+  Proto-Bantu. Codemap: kjv → hr/kaj, yuu → yug, xss → zko, ain-sak →
+  ain/sak, bnt-pro → bnt:pro, jpx-ryu-pro → jpx-ryu:pro. Proto-Semitic,
+  Proto-Afroasiatic, Proto-Austroasiatic and an Algonquian family node
+  are left for a consumer that holds their data. Consumers: the held
+  Gaelic books (three Scottish prints of 1631–1659 and Bedell's Irish
+  Bible, 43,410 passages on gla and iri, which a consumer reassigns to
+  ghc by date); the Diachronic Annotated Corpus of Newar (four texts of
+  the 12th–19th c., 977 passages on nwc, assigned to nwc and nwx by
+  their dates); the Pazand blocks of the CAB Linguistic Corpus (held
+  on pal); the Khitan small-script texts and the Omoro Sōshi on
+  multilingual Wikisource; the Jurchen glossary of the Huayi yiyu;
+  two transcriptions of the Old Manchu archives; glossed texts of
+  Kolyma Yukaghir and Nivkh; Lexibank sets for Ainu and Kusunda;
+  Wiktionary shelves for Ket, Tundra Yukaghir, Ainu, Mapudungun, Nivkh
+  and Proto-Bantu and Proto-Ryukyuan; and the first records of these
+  languages in public-domain scans (Castrén's Ket and Kott, Jochelson's
+  Yukaghir, Batchelor's and Dobrotvorsky's Ainu, Leitner's
+  Burushaski, Pareja's Timucua, Gilberti's Purépecha, Valdivia's
+  Mapudungun, Swanton's Haida and Gulf texts, Boas's Kutenai).
+
 - 2026-12-21, ties from ISO 639-3 historical codes to held nodes, Old
   Serbian, and Malay's Glottocode. A consumer measuring its holdings
   against ISO 639-3's 215 historical languages read several of them as

@@ -1358,23 +1358,72 @@ anchors:
     band_note: "ISO 639-2/MARC reference name (900–1200)"
     parent: sga
 
+  ghc:
+    name: Classical Gaelic (Early Modern Irish)
+    parent: mga
+    glottocode: hibe1235
+    band: [1200, 1700]
+    band_note: "the bardic period by the usual convention, approximate:
+                from the formation of the professional poets' standard
+                around 1200 to its end in the 17th c. — McManus
+                ('An Nua-Ghaeilge Chlasaiceach', in Stair na Gaeilge,
+                1994) closes it about 1650 in Ireland; in Scotland the
+                MacMhuirich poets and the Gaelic printers kept it to
+                about 1700, which the band follows"
+    note: "ISO 639-3 ghc, reference name Hiberno-Scottish Gaelic (type
+           historical): the standard literary language that Ireland and
+           Gaelic Scotland wrote in common between Middle Irish and the
+           modern vernaculars — Classical Modern Irish, Common Classical
+           Gaelic, Early Modern Irish in the Irish periodization (Old
+           Irish → Middle Irish → Early Modern → Modern). It was the
+           norm of the hereditary bardic schools, codified in their
+           grammatical tracts (the Irish Grammatical Tracts and the
+           Bardic Syntactical Tracts, ed. Bergin and McKenna) and
+           written in syllabic verse (dán díreach) from Muireadhach
+           Albanach Ó Dálaigh and Donnchadh Mór Ó Dálaigh (13th c.) to
+           the last Ó hEódhasa and MacMhuirich poets. Prose: the
+           translation literature and the annals; from the 16th c. the
+           Gaelic print: Carswell's Foirm na n-Urrnuidheadh (Edinburgh
+           1567), Ó Cearnaigh's Irish catechism (Dublin 1571), Ó
+           Domhnaill's New Testament (1602), the Scottish catechisms and
+           psalters of the 1630s–1650s, and Bedell's Old Testament
+           (translated in the 1630s, printed London 1685). The spoken
+           languages had already diverged under the written norm: the
+           Book of the Dean of Lismore (c. 1512–1542) writes Scottish
+           verse in a Scots-based spelling. Descent: parent mga; Irish
+           (ga) and Scottish Gaelic (gd) continue it as their written
+           lineage; Manx (gv) does not — its writing begins outside
+           the norm (Phillips, c. 1610), so its edge stays on mga.
+           Glottolog files hibe1235 as a dialect-level node under
+           Early Irish (oldi1245) beside Old and Middle Irish; Wiktionary
+           has no code for it. Minted 2026-12-23 (previously recorded on
+           gd and deliberately unminted). Consumers: four held Gaelic
+           books of early-modern print — three Scottish prints of
+           1631–1659 coded gla (10,198 passages) and Bedell's Irish
+           Bible coded iri (33,212 passages): 43,410 passages that the
+           codemap's gla → gd and iri → ga defaults place on the modern
+           anchors, and that a consumer reassigns to ghc by date"
+
   ga:
     name: Irish
-    parent: mga
+    parent: ghc
+    note: "parent re-wired 2026-12-23 from mga to the newly minted ghc,
+           Early Modern Irish, the written lineage Modern Irish
+           continues (the most-specific-ancestor rule); the Irish
+           ladder now reads pgl → sga → mga → ghc → ga"
   gd:
     name: Scottish Gaelic
-    parent: mga
+    parent: ghc
     glottocode: scot1245
     note: "the Goidelic language of Scotland, continuing Middle Irish
-           through the Classical Gaelic literary norm (c. 1200–1700)
+           through the Classical Gaelic literary norm (ghc, c. 1200–1700)
            that Ireland and Scotland wrote in common — the vernacular
            divergence shows from the Book of the Dean of Lismore
            (c. 1512) and Carswell's 1567 liturgy, the first Gaelic
-           print. Parent mga as for Irish (ga), the shared
-           most-specific attested ancestor; Classical Gaelic itself
-           (ISO ghc) is recorded here and deliberately unminted — no
-           consumer separates it. Consumer: 10,198 held passages of
-           early-modern Gaelic printing (eebo-tcp)"
+           print. Parent re-wired 2026-12-23 from mga to ghc, minted
+           that day; the shared written lineage of Irish (ga) and
+           Scottish Gaelic runs through it. Consumer: 10,198 held
+           passages of early-modern Gaelic printing (eebo-tcp)"
 
   gv:
     name: Manx
@@ -1524,17 +1573,77 @@ anchors:
 
   nwc:
     name: Classical Newari
-    band: [1100, 1900]
-    band_note: "the attested manuscript/inscription span (DACON's four
-                texts run 12th–19th century); conventional, approximate"
+    band: [1100, 1500]
+    band_note: "Old (Early Classical) Newar in the periodization of Tamot
+                and Otter (2021): the language before the 16th c., from
+                the first dated document written wholly in Newar (the
+                Uku Bāhāḥ palm leaf, 1114 CE, NS 234); the seam with
+                nwx at 1500 is approximate — Tamot draws it by political
+                events. Narrowed 2026-12-23 from [1100, 1900], the
+                attested span of the whole classical tradition, when nwx
+                was minted beside it"
     parent: sit
     note: "Sino-Tibetan (Newaric); the literary language of the Kathmandu
-           valley's manuscript tradition, ancestor of Newar (new); DACON's
-           annotated texts are the held corpus"
+           valley's manuscript tradition. ISO 639-2/3 nwc, reference
+           name Classical Newari, with Old Newari and Classical Nepal
+           Bhasa as its other names (type historical); Wiktionary
+           'Classical Newar' (sit-new). No Glottolog languoid (its Newar
+           family newa1247 holds the modern varieties only). Newar is
+           first attested in personal and place names of the Licchavi
+           inscriptions (5th–9th c.); the language itself is written
+           from the 12th c. on palm leaf, then in deeds, colophons,
+           chronicles and inscriptions of the Malla kingdoms. The
+           registry reads its ladder from the ISO and Wiktionary codes,
+           which make Middle Newar (nwx) the next language and Newar
+           (new) the last (Wiktionary: new's ancestor nwx, nwx's
+           ancestor nwc): nwc is the OLD rung — the Early Classical
+           Newar of Tamot and Otter, before the 16th c. — and nwx the
+           Late Classical Newar of the 16th–18th c. Corpus: DACON (the
+           Diachronic Annotated Corpus of Newar, O'Neill and Meelen;
+           four texts, 977 passages, held under nwc as the corpus's
+           own frame for its 12th–19th c. span): the Uku Bāhāḥ
+           manuscript (12th c.) and the Gopālarājavaṃśāvalī chronicle
+           (13th–14th c.) fall in this band; the Vetāla tales (17th c.)
+           in nwx's; the Maṇicūḍa (19th c.) after nwx's close"
+
+  nwx:
+    name: Middle Newar
+    parent: nwc
+    band: [1500, 1769]
+    band_note: "Late Classical Newar in the periodization of Tamot and
+                Otter (2021): the language of the 16th–18th c.,
+                closed at the Gorkha conquest of the valley (1768–69),
+                when Newar lost its place as the language of the court;
+                approximate. ISO 639-3 states no dates for nwx"
+    note: "ISO 639-3 nwx, reference name Middle Newar (type historical;
+           no change history — one of the original 639-3 historical
+           codes); Wiktionary 'Middle Newar' (sit-new; ancestor nwc,
+           and the ancestor of new). No Glottolog languoid. The written
+           language of the three Malla kingdoms of the Kathmandu valley
+           (Kathmandu, Patan, Bhaktapur) at the height of the Newar
+           literary tradition: court drama in Newar (the Bhaktapur
+           nāṭaka of Jagatprakāśa Malla and his successors), devotional
+           songs, chronicles, deeds and inscriptions, and prose
+           translations and retellings of Sanskrit narrative (the
+           Vetālapañcaviṃśati among them). The equation with ISO's
+           Middle Newar is the registry's reading: ISO names nwc Old
+           Newari beside Classical Newari, and the ISO and Wiktionary
+           codes chain nwc → nwx → new, so the middle rung is Tamot's
+           Late Classical Newar (Turin 2000; Otter 2021). Consumer:
+           DACON's Vetāla text (17th c.), held under nwc"
 
   new:
     name: Newar
-    parent: nwc
+    parent: nwx
+    glottocode: newa1246
+    note: "ISO 639-2/3 new (reference name Newari, with Nepal Bhasa and
+           Newar), Glottolog newa1246 (Kathmandu Valley Newari); the
+           modern language of the Kathmandu valley. Parent re-wired
+           2026-12-23 from nwc to the newly minted nwx, the ISO and
+           Wiktionary ladder nwc → nwx → new. Modern Newar is reckoned
+           from the Gorkha conquest (1768–69); the written revival
+           comes in the 20th c. with the Nepal Bhasa renaissance.
+           Held: 28 passages"
 
   # ── Afro-Asiatic ───────────────────────────────────────────────────────────
 
@@ -2491,6 +2600,28 @@ anchors:
                    Manichaean Parthian texts belong to xpr. Corpus:
                    TITUS's edition of Boyce's Reader, the Middle
                    Persian part (209 texts, 1,425 passages)"}
+      pazand: {name: Pazand, kind: register,
+            note: "Pāzand: Zoroastrian Middle Persian written in the
+                   Avestan alphabet, a phonetic transcription of Book
+                   Pahlavi texts that drops the Aramaic heterograms and
+                   the ambiguities of the Pahlavi script — made for
+                   recitation and teaching by the Zoroastrian priesthood
+                   of Iran and India, in the later manuscript tradition.
+                   Its language is late and often coloured by
+                   New Persian forms and by misreadings of the Pahlavi
+                   originals, so it is a written form of pal, not a
+                   stage: the Pazand versions of the Šikand-gumānīg
+                   wizār (Nēryōsang's Pazand and Sanskrit, c. 1200),
+                   the Mēnōg ī xrad and the Pazand prayers and
+                   āfrīnagān. The tag is spelled out because the
+                   three-letter abbreviation paz is ISO 639-3 Pankararú;
+                   no ISO 639-3 or Wiktionary code names Pazand. Codemap:
+                   no row — the code that carries Pazand in collections
+                   (paz) belongs to another language, so the fold is a
+                   per-collection override. Consumer: the CAB Linguistic
+                   Corpus (Corpus Avesticum Berolinense, Cantera), whose
+                   four Pazand blocks are held under pal with upstream's
+                   code paz kept"}
 
   xpr:
     name: Parthian
@@ -3057,11 +3188,66 @@ anchors:
            tablet ~1100). The modern standard settled on Neo-Štokavian
            Ijekavian in the 19th-c. Illyrian movement; Kačić Miošić's
            Razgovor ugodni naroda slovinskoga (1756) is its popular
-           forerunner. No stages minted: an Old Croatian rung would need
-           a periodization that ranges across three dialect bases, and
-           the consumer's era bands (medieval, 15th–18th c.) date the
-           texts without one. Corpus: hr-wikisource's premodern century
-           cone (1,401 pages)"
+           forerunner. Corpus: hr-wikisource's premodern century cone
+           (1,401 pages). 2026-12-23: the medieval rung is minted as a
+           stage without a band (the sr:old shape), and the Kajkavian
+           literary language as a variety; an earlier note left the
+           ladder unminted because an Old Croatian periodization ranges
+           across three dialect bases — that is why the stage carries
+           no band, and why the Čakavian and Štokavian literary
+           traditions stay prose until a consumer separates them"
+    stages:
+      old: {name: Old Croatian, ord: 10,
+            note: "starohrvatski: the vernacular written language of the
+                   medieval Croatian lands beside the glagolitic Church
+                   Slavonic of the Croatian recension (chu:csl/cro),
+                   with which it mixes by genre (the hybrid
+                   Croatian–Church Slavonic of the glagolitic
+                   breviaries and missals). Its witnesses are legal and
+                   documentary, mostly Čakavian-based and in glagolitic
+                   or Croatian Cyrillic: the Povlja charter (1250), the
+                   Vinodol Code (1288, in a 16th-c. copy), the Istrian
+                   Land Demarcation (dated 1275/1325, in later copies),
+                   the Statute of Vrbnik and the town statutes, and the
+                   Kajkavian and Štokavian charters of the north and of
+                   Dubrovnik. Minted without a band: Croatian
+                   historical linguistics (Damjanović; Moguš, A History
+                   of the Croatian Language, 1995) closes the medieval
+                   period variously, at the turn of the 16th c. with the
+                   first vernacular literature (Marulić's Judita, 1501)
+                   or with the Ottoman wars, and the three dialect bases
+                   do not change stage together. No ISO 639-3 or
+                   Wiktionary code. Consumer: hr-wikisource's medieval
+                   pages, which a consumer dates into it"}
+    varieties:
+      kaj: {name: Kajkavian literary language, kind: dialect, iso: kjv,
+            note: "kajkavski književni jezik: the written language of
+                   northern (civil) Croatia — Zagreb, Varaždin, the
+                   Zagorje and Turopolje — on a Kajkavian dialect base,
+                   from Ivanuš Pergošić's translation of Werbőczy's
+                   Tripartitum (Decretum, Nedelišće 1574) and Antun
+                   Vramec's Kronika (Ljubljana 1578) through the
+                   baroque prose and lexicography of Juraj Habdelić,
+                   Ivan Belostenec (Gazophylacium, 1740) and Andrija
+                   Jambrešić, to the 1830s, when the Illyrian movement
+                   moved the north to the Štokavian standard (Gaj's
+                   Danica switched in 1836). A regional literary
+                   language rather than a stage in time: it ran beside
+                   the Čakavian and Štokavian literatures of the same
+                   centuries, so it is a variety of hr — the reading of
+                   Croatian philology, which counts it one of the three
+                   historical literary languages of the Croats. Other
+                   readings: ISO 639-3 codes it apart as kjv, 'Kaikavian
+                   Literary Language' (type historical; change request
+                   2014-056, adopted 2015-01-12); Glottolog's Kajkavian
+                   (kajk1237) is a language of its own beside
+                   Serbian-Croatian-Bosnian and Čakavian under Western
+                   South Slavic; Wiktionary has kjv as an
+                   etymology-only 'Kajkavian Serbo-Croatian' under sh.
+                   kind: dialect for the dialect base the variety is
+                   written on. Consumer: the Kajkavian works among the
+                   held Croatian texts (coded hrv), which a consumer
+                   reassigns work by work"}
 
   # The West Slavic pair (2026-10-10): Polish and Czech with their
   # historical ladders, on the Wiktionary codes verified that day
@@ -3227,6 +3413,88 @@ anchors:
     orthos:
       kyu: {name: Kyūjitai (pre-reform character forms), script: jpan,
             note: "pre-1946 printings"}
+
+  # ── Ryukyuan (2026-12-23): the family, its northern branch and
+  # Okinawan with its Old Okinawan stage. Codes verified that day against
+  # Wiktionary Module:families/data (jpx-ryu parent jpx; jpx-nry and
+  # jpx-sry parent jpx-ryu), Module:languages/data/exceptional
+  # (jpx-ryu-pro), the SIL code tables (ryu Central Okinawan) and
+  # Glottolog (ryuk1243 > nort3255 > okin1244 > cent2126). Southern
+  # Ryukyuan (jpx-sry) and the other modern languages stay unminted until
+  # a consumer holds them ─────────────────────────────────────────────────
+
+  jpx-ryu:
+    name: Ryukyuan
+    kind: family
+    parent: jpx
+    glottocode: ryuk1243
+    note: "Wiktionary family code (Module:families: jpx-ryu, parent
+           jpx); no ISO 639-5 code. The Japonic languages of the Ryukyu
+           Islands from Amami to Yonaguni, mutually unintelligible with
+           Japanese and with each other across the main divide: Northern
+           Ryukyuan (Amami, Okinawa) and Southern Ryukyuan (Miyako,
+           Yaeyama, Yonaguni), Glottolog's split. The branch separated
+           from mainland Japonic before Old Japanese as attested (it
+           keeps distinctions the Nara texts have merged), so its edge
+           runs to the family, not to ojp; the island settlement that
+           carried it south is commonly dated to the 10th–12th c.
+           (Pellard 2015). Consumers: the Proto-Ryukyuan descendants in
+           held Wiktionary reconstruction pages, and a queued
+           Proto-Ryukyuan shelf (437 words)"
+    stages:
+      pro: {name: Proto-Ryukyuan, mode: reconstructed, ord: 5,
+            wikt: jpx-ryu-pro,
+            note: "the comparative reconstruction behind the modern
+                   Ryukyuan languages and Old Okinawan (Thorpe 1983;
+                   Pellard's work since 2009)"}
+
+  jpx-nry:
+    name: Northern Ryukyuan
+    kind: family
+    parent: jpx-ryu
+    glottocode: nort3255
+    note: "Wiktionary family code (jpx-nry, parent jpx-ryu); Glottolog
+           nort3255 holds Amami (Kikai, Amami-Ōshima, Tokunoshima,
+           Okinoerabu, Yoron) and Okinawa (Kunigami, Central Okinawan).
+           Glottolog's Okinawa node (okin1244) carries no standard code
+           and stays prose. Wiktionary's reconstruction pages list
+           Northern Ryukyuan descendants under the placeholder language
+           code und, so a consumer that names codes from those pages
+           must not take this branch name for und"
+
+  ryu:
+    name: Okinawan
+    parent: jpx-nry
+    glottocode: cent2126
+    note: "ISO 639-3 ryu, reference name Central Okinawan (Glottolog
+           cent2126; Wiktionary 'Okinawan', family jpx-nry): the
+           language of Shuri, Naha and the south of Okinawa Island,
+           the prestige language of the Ryukyu Kingdom (1429–1879).
+           Written from the late 15th and 16th c. in hiragana with
+           Chinese characters, on the royal steles (the Tamaudun stele,
+           1501) and in the Omoro Sōshi; recorded from outside in the
+           Chinese envoys' word lists of the 16th c. (Liuqiu guan
+           yiyu). The later written record — the court's ryūka verse
+           and the kumi odori dramas of the 18th c. — and the spoken
+           language of the 19th and 20th c. carry no settled stage name
+           and stay on the bare anchor. Modern Okinawan is endangered
+           (UNESCO)"
+    stages:
+      old: {name: Old Okinawan, band: [1500, 1700], ord: 10,
+            band_note: "the record of the Omoro Sōshi (its 22 books
+                        compiled 1531, 1613 and 1623) and of the
+                        hiragana steles from 1501, approximate; the
+                        older Omoro songs it collects reach back before
+                        its compilation",
+            note: "the language of the Omoro Sōshi, the royal anthology
+                   of 1,554 omoro songs of the Ryukyu Kingdom, and of the
+                   16th-c. inscriptions — the oldest Ryukyuan text, in
+                   a kana spelling borrowed from mainland Japanese that
+                   underwrites the Okinawan vowel shifts (Serafim and
+                   Shinzato, The Language of the Old-Okinawan Omoro
+                   Sōshi, 2021). No ISO 639-3 or Wiktionary code.
+                   Consumer: the Omoro Sōshi on multilingual Wikisource
+                   (all 22 books; queued)"}
 
   # ── The Turkic ladder (ISO 639-5 family + the literary-continuum
   # chain: Old Turkic → Old Uyghur / Karakhanid → Khwarezmian → Chagatai;
@@ -3531,9 +3799,53 @@ anchors:
 
   # ── Mongolic and Tungusic (ISO 639-5 families, one anchor each) ───────────
 
+  qfa-xgs:
+    name: Serbi-Mongolic
+    kind: family
+    glottocode: mong1349
+    note: "Wiktionary family code (Module:families: qfa-xgs, root,
+           holding xgn Mongolic and qfa-xgx Para-Mongolic); no ISO 639-5
+           code. Janhunen's term for Mongolic together with the
+           extinct Para-Mongolic languages of the Xianbei succession,
+           of which Khitan alone is attested in its own script;
+           Glottolog's 'Mongolic-Khitan' (mong1349) is the same clade
+           with Khitan and Mongolic as its two members. Para-Mongolic
+           (qfa-xgx) has no member here beyond Khitan and stays prose.
+           Larger groupings (Altaic, Transeurasian) stay claims, no
+           edge. Minted 2026-12-23 with zkt; xgn re-wired from a root
+           to this node"
+
+  zkt:
+    name: Khitan
+    parent: qfa-xgs
+    glottocode: kita1247
+    band: [920, 1200]
+    band_note: "the written record, approximate: from the large script
+                (920) and the small script (c. 925) created under the
+                Liao founder Abaoji to the last Khitan-script texts of
+                the Jin dynasty, which abolished the script in 1191"
+    note: "ISO 639-3 zkt, reference name Kitan (type historical);
+           Wiktionary 'Khitan' (qfa-xgx, Para-Mongolic); Glottolog
+           kita1247 under Mongolic-Khitan. The language of the Khitan
+           (Qidan) people and of the Liao empire (907–1125) of north
+           China and Manchuria, written in two scripts of its own: the
+           large script (ISO 15924 Kitl), largely logographic, and the
+           small script (Kits, in Unicode since 13.0), partly
+           phonographic. Neither is fully deciphered; readings rest on
+           the bilingual Chinese–Khitan inscriptions (the Langjun
+           inscription of 1134 among them) and on Kane's and Kara's
+           work. The corpus is chiefly funerary epitaphs of the Liao
+           nobility (some forty small-script and a smaller number of
+           large-script texts), with mirror and seal legends. The
+           language is not Mongolic proper but a sister of the
+           Mongolic family (Janhunen; Vovin), hence the edge to the
+           Serbi-Mongolic node. Consumer: the Khitan small-script texts
+           on multilingual Wikisource (eight texts, queued)"
+
   xgn:
     name: Mongolic
     kind: family
+    parent: qfa-xgs
     stages:
       pro: {name: Proto-Mongolic, mode: reconstructed, ord: 5, wikt: xgn-pro,
             note: "Corpus: starling-monget (2,174 etymologies, EDAL's
@@ -3542,7 +3854,8 @@ anchors:
            were minted 2026-11-02 for their dictionary and scan-shelf
            consumers; an open Classical Mongolian running-text corpus is
            still not found (censused 2026-09-28, re-confirmed
-           2026-11-02)"
+           2026-11-02). Parent qfa-xgs (Serbi-Mongolic) since
+           2026-12-23, the node that also holds Khitan (zkt)"
 
   xng:
     name: Middle Mongol
@@ -3617,18 +3930,98 @@ anchors:
     note: "ISO 639-5 (code glossed 'Tungus languages'). Family node;
            the modern members stay unminted until consumers arrive"
 
+  tuw-jrc:
+    name: Jurchenic (Manchu-Jurchen)
+    kind: family
+    parent: tuw
+    glottocode: manc1250
+    note: "Wiktionary family code (Module:families: tuw-jrc 'Jurchenic',
+           alias Manchuric, parent tuw); no ISO 639-5 code. Glottolog's
+           Manchu-Jurchen (manc1250) holds Jurchen beside Manchu-Xibe
+           (manc1251: Manchu and Xibe). The southern Tungusic branch of
+           the Jurchen peoples of Manchuria. Minted 2026-12-23 with juc;
+           mnc re-wired from tuw to this node (the most-specific
+           ancestor on record)"
+
+  juc:
+    name: Jurchen
+    parent: tuw-jrc
+    glottocode: jurc1239
+    band: [1119, 1526]
+    band_note: "the written record, approximate: from the Jurchen large
+                script promulgated under the Jin dynasty (1119; a small
+                script followed in 1138) to the last datable texts of
+                the Ming period — the Yongning Temple stele at Tyr on the
+                Amur (1413) and the Jurchen letters and glossary of the
+                Ming Bureau of Translators (the latest of the 16th c.)"
+    note: "ISO 639-3 juc (type historical, change request 2022-007);
+           Wiktionary 'Jurchen' (tuw-jrc; Wiktionary gives it as the
+           ancestor of Manchu); Glottolog jurc1239 under Manchu-Jurchen.
+           The language of the Jurchen founders of the Jin dynasty
+           (1115–1234), written in a script of its own modelled on
+           Chinese and Khitan characters (ISO 15924 Jurc; not yet in
+           Unicode). Attested in a small number of inscriptions (the
+           Da Jin deshengtuo stele of 1185 among them), in fragments,
+           and in the Ming Nüzhen yiyu: the Jurchen–Chinese glossary
+           and memorials of the Bureau of Translators (Huayi yiyu
+           series), whose Chinese-character transcriptions are the main
+           key to its sound (Kiyose 1977; Kane, The Sino-Jurchen
+           Vocabulary of the Bureau of Interpreters, 1989). Manchu continues a Jurchen dialect of the
+           Ming period rather than the Jin literary language, so the
+           two hang side by side on tuw-jrc and no edge runs from one
+           to the other (Glottolog's reading; Wiktionary's ancestor
+           link is the looser one). Consumer: the Jurchen glossary
+           (女真館譯語) of the queued Huayi yiyu pages on Chinese
+           Wikisource, Jurchen words in Chinese-character
+           transcription"
+
   mnc:
     name: Manchu
-    parent: tuw
-    band: [1600, 1950]
-    band_note: "the Old Manchu records (Fe Dangse era) through the
-                Qing chancery tradition's end, approximate"
+    parent: tuw-jrc
+    glottocode: manc1252
+    band: [1599, 1950]
+    band_note: "the written record, approximate: from the Manchu
+                script's adoption under Nurhaci (1599) through the Qing
+                chancery tradition's end; the start was 1600 until the
+                stages were minted 2026-12-23"
     note: "the Qing dynastic language — vertical script adapted from
            Mongolian; the empire's bilingual chancery left an enormous
-           documentary corpus, almost all still image-only. Consumers:
-           kaikki extract (3,207 senses) now; the annotated 滿文老檔
-           and the curated e-text collections are ask-gated (censused
-           2026-09-28)"
+           documentary corpus, almost all still image-only. Parent
+           re-wired 2026-12-23 from tuw to tuw-jrc (Manchu-Jurchen),
+           minted with Jurchen (juc), and the written ladder minted as
+           two stages: Old Manchu, in the undotted script, and Classical
+           Manchu after Dahai's reform; the spoken Manchu of the last
+           villages (Sanjiazi) and Xibe (ISO sjo) stay unminted.
+           Consumers: kaikki extract (3,207 senses) now; the annotated
+           滿文老檔 and the curated e-text collections are ask-gated
+           (censused 2026-09-28)"
+    stages:
+      old: {name: Old Manchu, band: [1599, 1632], ord: 10,
+            band_note: "from the script's adoption (1599, Erdeni and Gagai
+                        under Nurhaci) to Dahai's reform adding dots and
+                        circles (1632); approximate — the reformed
+                        spelling spread over the following years",
+            note: "the Manchu of the 'script without dots and circles'
+                   (tongki fuka akū hergen), which wrote the Mongolian
+                   letters without distinguishing several Manchu
+                   sounds: the language of the archives of Nurhaci's
+                   and Hong Taiji's state, kept as the Old Manchu
+                   Archives (滿文原檔, 1607–1636), whose 18th-c. recopies
+                   in both scripts are the 滿文老檔. Consumers: the queued
+                   transcriptions of both archives (MANROTO; the
+                   Old Manchu Archives' Markdown transcription)"}
+      cls: {name: Classical Manchu, band: [1632, 1912], ord: 20,
+            band_note: "from Dahai's reform (1632) to the fall of the
+                        Qing (1912), approximate — the written norm of
+                        the dynasty's chancery, translation bureau and
+                        printing",
+            note: "the written language of the Qing state: the
+                   chancery's memorials and edicts, the translation of
+                   the Chinese classics and the Buddhist canon (the
+                   Manchu Kanjur, 1773–1790), the imperial
+                   dictionaries (Han-i araha manju gisun-i buleku
+                   bithe, 1708; the Pentaglot), and the court's
+                   multilingual inscriptions"}
 
   non:
     name: Old Norse
@@ -6709,10 +7102,243 @@ anchors:
            (xpm), Assan. External proposals stay claims, no parent edge:
            Starostin's Sino-Caucasian (with North Caucasian and Sino-Tibetan)
            and Vajda's Dene-Yeniseian (2010). Corpus: starling-yenet (1,059
-           Starostin 1995 reconstructions, Russian glosses)."
+           Starostin 1995 reconstructions, Russian glosses). Members
+           minted 2026-12-23: ket, yug, zko, xrn, xpm. Yugh's ISO code
+           is yug, as above: the duplicate yuu was retired into it in
+           2014, and the codemap folds yuu onto yug. Assan is now
+           inside ISO zko."
     stages:
       pro: {name: Proto-Yeniseian, mode: reconstructed, ord: 5,
             wikt: qfa-yen-pro}
+
+  # ── Yeniseian languages, Yukaghir, Nivkh, Ainu, Chukchi, and the
+  # Himalayan isolates (2026-12-23). Minted for the modern documentation
+  # of language isolates and small families that the consuming library
+  # takes in for comparative breadth (glossed fieldwork texts,
+  # dictionaries, Lexibank sets, Wiktionary shelves, the first records
+  # in public-domain scans). ISO 639-3 facts read on the SIL code tables
+  # and Glottolog classifications on glottolog.org, both 2026-12-23;
+  # Wiktionary codes against Module:languages and Module:families of the
+  # same day. An isolate is an anchor with no parent: no family is
+  # invented for it ────────────────────────────────────────────────────
+
+  ket:
+    name: Ket
+    parent: qfa-yen
+    glottocode: kett1243
+    note: "ISO 639-3 ket; Glottolog kett1243 (Northern, Central and
+           Southern Ket dialects) under Northern Yeniseian (nort2746),
+           the Ket–Yugh branch that Wiktionary codes qfa-yke 'Ketic' —
+           no ISO 639-5 or minted node, so the edge runs to the family.
+           The last living Yeniseian language, spoken along the middle
+           Yenisei and its tributaries (Krasnoyarsk Krai) by a few dozen
+           elderly speakers. Documented from Castrén's grammar and word
+           lists (fieldwork of the 1840s, published by Schiefner 1858);
+           the modern description is Krejnovič's and Dul'zon's, then
+           Werner's (Die ketische Sprache, 1997; Vergleichendes
+           Wörterbuch der Jenissej-Sprachen, 2002), Georg (A
+           Descriptive Grammar of Ket, 2007) and Vajda. Word tone and
+           a polysynthetic verb set it apart in Siberia.
+           Consumers: the Ket lexicon of WOLD (held), Starostin's
+           Yeniseian base (held), a queued Wiktionary shelf (743 words)
+           and the queued scan of Castrén 1858"
+
+  yug:
+    name: Yugh
+    parent: qfa-yen
+    glottocode: yugh1239
+    note: "ISO 639-3 yug, reference name Yug (type extinct since 2021);
+           the code yuu 'Yugh' was retired into it on 2014-02-03 as a
+           duplicate (change request 2013-031) — Glottolog keeps yuu
+           on its retired bookkeeping node yugh1240 and files the
+           language as yugh1239. Also Sym-Ket: the closest relative of
+           Ket, spoken on the Sym and upper Ket rivers and on the
+           Yenisei near Vorogovo; its last speakers were recorded by
+           Werner in the 1970s–80s (Verner 1997, grammar) and it died
+           out at the end of the 20th c. Corpus: none held; the
+           Yeniseian comparative data held under qfa-yen:pro cite it"
+
+  zko:
+    name: Kott
+    parent: qfa-yen
+    glottocode: kott1239
+    note: "ISO 639-3 zko, expanded in 2023 to include Assan (change
+           request 2022-010; Assan's own code xss was retired into zko,
+           and the codemap folds it here), so its
+           Glottolog crosswalk is the Kott-Assan node kott1239 over
+           Kott (kott1240) and Assan (assa1266). Southern Yeniseian,
+           spoken on the Kan and Agul rivers east of Krasnoyarsk; the
+           Kott were recorded in 18th-c. word lists (Messerschmidt,
+           Müller, Pallas) and, from the last speakers, by Castrén in
+           the 1840s, whose Kott grammar and dictionary (published
+           1858) are the main source. Extinct by the mid-19th c.
+           Consumer: the queued scan of Castrén 1858"
+
+  xrn:
+    name: Arin
+    parent: qfa-yen
+    glottocode: arin1243
+    note: "ISO 639-3 xrn (extinct). A Yeniseian language of the
+           Yenisei near Krasnoyarsk, known only from 18th-c. word lists
+           (Messerschmidt in the 1720s, then Müller and Pallas); extinct by the end of that century. Glottolog files
+           it directly under Yeniseian. Consumer: the queued scan of
+           Klaproth's Asia Polyglotta (1823), which republishes the lists"
+
+  xpm:
+    name: Pumpokol
+    parent: qfa-yen
+    glottocode: pump1237
+    note: "ISO 639-3 xpm (extinct). The Yeniseian language of the upper
+           Ket river, recorded only in 18th-c. word lists (Messerschmidt,
+           Müller); extinct in that century. Its place in the family is
+           debated (directly under Yeniseian in Glottolog; close to
+           Arin in older classifications), so the edge runs to the family.
+           Consumer: the queued scan of Klaproth's Asia Polyglotta (1823)"
+
+  qfa-yuk:
+    name: Yukaghir
+    kind: family
+    glottocode: yuka1259
+    note: "Wiktionary family code (Module:families: qfa-yuk); no ISO
+           639-5 code. Two living languages of northeastern Siberia,
+           Kolyma (Southern) and Tundra (Northern) Yukaghir, not
+           mutually intelligible, the remnant of a family that once
+           ranged from the Lena to the Anadyr — Omok and Chuvan are
+           known only from 18th–19th-c. lists. Glottolog files Kolyma
+           under a Kolymic node (koly1247), which carries no standard
+           code and stays prose. A Uralic–Yukaghir relationship
+           (Collinder; Nikolaeva's dictionary, 2006, argues for it) is
+           a claim, no edge: the family is a root. Proto-Yukaghir
+           (Wiktionary qfa-yuk-pro) is not minted — no reconstruction
+           corpus is held"
+
+  yux:
+    name: Kolyma Yukaghir
+    parent: qfa-yuk
+    glottocode: sout2750
+    note: "ISO 639-3 yux, reference name Southern Yukaghir; Glottolog
+           sout2750 under Yukaghir > Kolymic. Spoken on the upper Kolyma
+           (Nelemnoe, Zyryanka) in Yakutia by a few dozen people.
+           Recorded by Jochelson in the 1890s (texts and grammar,
+           1898–1900; The Yukaghir and the Yukaghirized Tungus, 1926);
+           described by Krejnovič, Maslova (A Grammar of Kolyma
+           Yukaghir, 2003) and Nikolaeva. Consumers: the queued Kolyma
+           Yukaghir Texts (35 glossed narratives recorded 1997–2007)
+           and the queued scan of Jochelson's materials (1900)"
+
+  ykg:
+    name: Tundra Yukaghir
+    parent: qfa-yuk
+    glottocode: nort2745
+    note: "ISO 639-3 ykg, reference name Northern Yukaghir; Glottolog
+           nort2745. Spoken in the tundra of the lower Kolyma and
+           Indigirka (Andryushkino, Kolymskoe) by some tens to a hundred
+           people; a written form in Cyrillic since the 1970s (Kurilov's
+           work). Described by Krejnovič and Kurilov (dictionary 2001).
+           Consumer: a queued Wiktionary shelf (2,831 words)"
+
+  niv:
+    name: Nivkh
+    glottocode: nivk1234
+    note: "ISO 639-3 niv, reference name Gilyak; Wiktionary niv
+           (isolate). Language isolate of the lower Amur and northern
+           Sakhalin. The ISO code covers the whole language, which
+           Glottolog splits in two — Amur Nivkh (gily1242, the languoid
+           that carries niv: Amur and West and North Sakhalin) and
+           Sakhalin Nivkh (Nighvng, sakh1247: East and South Sakhalin)
+           — so the crosswalk is the node above both, Nivkh
+           (nivk1234). Recorded by Schrenck and Grube (1892), Piłsudski
+           and Krejnovič; described by Panfilov (1962–65) and
+           Gruzdeva (1998). Written in a Latin alphabet from 1932 and in
+           Cyrillic since 1953; some tens of speakers remain. Connections to Chukotko-Kamchatkan
+           or Amerind languages are claims, no edge. Consumers: the
+           queued Nivkh corpus of Moscow State University (34 texts,
+           1,941 sentences, glossed) and a queued Wiktionary shelf (696
+           words)"
+
+  ain:
+    name: Ainu
+    glottocode: ainu1252
+    note: "ISO 639-2/3 ain, reference name Ainu (Japan); Wiktionary ain
+           (family qfa-ain 'Ainuic', with Hokkaido, Sakhalin and Kuril
+           Ainu as etymology-only varieties). Language isolate of
+           Hokkaido, southern Sakhalin and the Kurils. The anchor names
+           the whole language, so its crosswalk is Glottolog's Ainu
+           node ainu1252 over Hokkaido Ainu (ainu1240, the languoid
+           that carries the ISO code), Sakhalin Ainu (sakh1245) and the
+           Kuril varieties. Recorded in Japanese-script glossaries from
+           the 17th c. and in European word lists (Dobrotvorsky 1875;
+           Batchelor's dictionary, 1889, 1905); its oral epics
+           (yukar) were written down by Chiri Yukie (Ainu Shin'yōshū,
+           1923) and Kindaichi. Hokkaido Ainu is the bulk of the record;
+           it has very few native speakers and is being revived
+           (recognized by the Ainu Promotion Act, 2019). Relations to
+           other families are claims, no edge. Consumers: the queued
+           Lexibank Ainu dialect set (19 varieties, 3,980 lexemes), a
+           queued Wiktionary shelf (1,982 words) and the queued scans
+           of Batchelor (1905) and Dobrotvorsky (1875)"
+    varieties:
+      sak: {name: Sakhalin Ainu, kind: dialect, wikt: ain-sak,
+            note: "Glottolog sakh1245, beside Hokkaido Ainu under the
+                   Ainu node; the Ainu of southern Sakhalin
+                   (Karafuto), different enough from Hokkaido Ainu in
+                   phonology (final consonants weakened, vowel length)
+                   and grammar to be counted a separate language by
+                   Glottolog and many Ainu specialists; ISO codes no
+                   variety. Recorded by Dobrotvorsky (Ainu–Russian
+                   dictionary, 1875) and by Bronisław Piłsudski, whose
+                   27 East Sakhalin texts (recorded 1903–05) appeared
+                   in 1912; Murasaki's later fieldwork. The last
+                   speakers, resettled in Hokkaido after 1945, died in
+                   the 1990s. Consumers: the queued scan of Dobrotvorsky
+                   and the six Sakhalin varieties of the Lexibank Ainu
+                   set"}
+
+  ckt:
+    name: Chukchi
+    parent: qfa-chk
+    glottocode: chuk1273
+    note: "ISO 639-3 ckt, reference name Chukot; Wiktionary ckt (under
+           qfa-ckn 'Chukotkan'); Glottolog chuk1273 under
+           Chukotko-Kamchatkan > Chukotian (the registry's qfa-chk) >
+           R-Koryakic (rkor1234, no standard code, prose). Spoken in
+           Chukotka by about 5,000 people; recorded by Bogoras (Chukchee
+           texts and grammar, 1900–1922); written in Latin script from
+           1931 and in Cyrillic from 1937; described by Skorik
+           (1961–77) and Dunn (A Grammar of Chukchi, 1999).
+           Polysynthetic, with incorporation and vowel harmony.
+           Consumers: the Chukotkan comparative base held under
+           qfa-chk:pro, which cites it; the Chuklang corpus of glossed
+           texts is parked"
+
+  bsk:
+    name: Burushaski
+    glottocode: buru1296
+    note: "ISO 639-3 bsk; Wiktionary bsk (isolate). Language isolate of
+           Hunza, Nagar and Yasin in Gilgit-Baltistan, with a community
+           in Srinagar; the Yasin variety (Werchikwar) is the most
+           divergent. Unwritten until modern experiments; recorded by
+           Biddulph (1880) and Leitner (1889), then described by
+           Lorimer (The Burushaski Language, 1935–38) and Berger (Die
+           Burushaski-Sprache von Hunza und Nager, 1998). Proposed
+           relations (Yeniseian, Indo-European, North Caucasian) are
+           claims, no edge. Consumers: the queued scans of Leitner
+           (1889) and Biddulph (1880); Starostin's online Burushaski
+           base is not held"
+
+  kgg:
+    name: Kusunda
+    glottocode: kusu1250
+    note: "ISO 639-3 kgg (type living since 2009); Wiktionary kgg
+           (isolate). Language isolate of central and western Nepal,
+           spoken by a few individuals of a formerly forest-dwelling
+           people; once thought extinct, re-found in 2004. Recorded by
+           Hodgson (1848, 1857) and Reinhard and Toba (1970);
+           described by Watters (2006) from its last fluent speakers.
+           The Indo-Pacific link once proposed (Whitehouse et al.
+           2004) is a claim, no edge. Consumer: the queued Lexibank
+           Kusunda set (662 lexemes, Aaley and Bodt 2020), the only
+           open Kusunda data"
 
   # ── The Americas (2026-10-11) ─────────────────────────────────────────
   # The registry's first American nodes, forced by the consuming
@@ -6829,6 +7455,174 @@ anchors:
                    notaries. Corpus: ticha (93 documents — the printed
                    works plus the Valley manuscripts, dated 1633–1832 in
                    the consuming lane's census)"}
+
+  # ── American isolates and small families (2026-12-23) ───────────────────
+  # Minted for the colonial and early-20th-c. records of American
+  # languages with no relatives or with one (the catechisms, grammars
+  # and text collections in public-domain scans, and the Wiktionary
+  # shelves). ISO 639-3 facts read on the SIL code tables, Glottolog
+  # classifications on glottolog.org and Wiktionary codes on
+  # Module:languages / Module:families, all 2026-12-23. Wiktionary files
+  # each of these as an isolate (qfa-iso) except Mapudungun (sai-ara).
+
+  tjm:
+    name: Timucua
+    glottocode: timu1245
+    note: "ISO 639-3 tjm (extinct); Glottolog timu1245, an isolate.
+           The language of the Timucua chiefdoms of northern Florida and
+           southeastern Georgia, with several dialects (Mocama, Potano,
+           Itafi and others named by the missionaries). Its record is
+           the Franciscan mission literature: Francisco Pareja's
+           bilingual Spanish–Timucua catechisms (1612, 1627), his
+           Confessionario (1613) and grammar (1614), and Gregorio de
+           Movilla's devotional works (1635) — the earliest substantial
+           texts printed in any native language of what is now the
+           United States. The speakers died out in the 18th c. after
+           the missions' destruction and the removal to Cuba (1763).
+           Granberry's grammar and dictionary (1993) is the modern
+           description. Relations to Arawakan or Muskogean are claims,
+           no edge. Consumer: the queued scans of Pareja's Confessionario
+           and Catecismo"
+
+  tsz:
+    name: Purépecha
+    glottocode: pure1242
+    note: "ISO 639-3 tsz, reference name Purepecha; Glottolog pure1242
+           under the Tarascan family (tara1323) beside Western Highland
+           Purepecha (ISO pua). Wiktionary instead uses pua for the
+           whole language as an isolate, so no codemap row folds pua
+           here — a pua tag names either. Tarascan has no ISO 639-5 or
+           Wiktionary family code and is effectively an isolate of two
+           close varieties; the edge is omitted, not invented. The
+           language of the Tarascan (Purépecha) state of Michoacán, the
+           rival of the Aztec empire. Its colonial record is large:
+           Maturino Gilberti's Arte (1558), Vocabulario (1559) and
+           Diálogo de doctrina cristiana (1559), Juan Bautista de
+           Lagunas's Arte y dictionario (1574), and native notarial
+           documents; the Relación de Michoacán (c. 1540) records its
+           history in Spanish. About 140,000 speakers today.
+           Consumer: the queued scans of Gilberti's grammar and
+           dialogues"
+
+  sai-ara:
+    name: Araucanian
+    kind: family
+    glottocode: arau1255
+    note: "Wiktionary family code (Module:families: sai-ara); no ISO
+           639-5 code; Glottolog arau1255. Two languages: Mapudungun
+           (arn) and Huilliche (ISO huh, unminted). Wider groupings
+           (with Panoan or the Andean languages) are claims; the family
+           is a root"
+
+  arn:
+    name: Mapudungun
+    parent: sai-ara
+    glottocode: mapu1245
+    note: "ISO 639-2/3 arn, reference name Mapudungun (Mapuche);
+           Glottolog mapu1245 (Moluche, Pehuenche, Picunche) under
+           Araucanian. The language of the Mapuche of south-central
+           Chile and the neighbouring Argentine pampa. The colonial record is Jesuit: Luis de Valdivia's
+           Arte y gramática with vocabulary and catechism (Lima 1606),
+           Andrés Febrés's Arte (Lima 1765) and Bernhard Havestadt's
+           Chilidúgú (1777). Several modern alphabets compete
+           (Unificado, Ragileo, Azümchefe). Consumers: the Mapudungun
+           lexicon of WOLD (held), a queued Wiktionary shelf (876 words)
+           and the queued scans of Valdivia and Febrés"
+
+  hai:
+    name: Haida
+    glottocode: haid1248
+    note: "ISO 639-2/3 hai, a MACROLANGUAGE of two individual languages
+           (SIL 2026-12-23): Northern Haida (hdn) and Southern Haida
+           (hax) — the shape of the gn anchor: the bare anchor names
+           the whole Haida language complex, and the two members hang
+           from it. Glottolog's crosswalk is its Haida family node
+           haid1248 over the same two. Haida is now generally treated
+           as an isolate: its inclusion in Na-Dene (Sapir 1915) was
+           rejected by Levine (1979), and Enrico's work keeps it apart;
+           the claim stays prose. Spoken on Haida Gwaii (British
+           Columbia) and, by the Kaigani, on Prince of Wales Island
+           (Alaska); a handful of first-language speakers and an
+           active revival. Recorded by Swanton (Haida Texts and Myths,
+           1905; the Masset texts, 1908); described by Enrico (Haida
+           Syntax, 2003; Haida Dictionary, 2005). Consumer: the queued
+           scan of Swanton 1905, in the Skidegate dialect"
+
+  hdn:
+    name: Northern Haida
+    parent: hai
+    glottocode: nort2938
+    note: "ISO 639-3 hdn, member of the macrolanguage hai; Glottolog
+           nort2938. The Haida of Masset on Graham Island and of the
+           Kaigani in Alaska (Hydaburg). Swanton's Masset texts (1908)
+           and Enrico's dictionary record it"
+
+  hax:
+    name: Southern Haida
+    parent: hai
+    glottocode: sout2956
+    note: "ISO 639-3 hax, member of the macrolanguage hai; Glottolog
+           sout2956. The Haida of Skidegate, the dialect of Swanton's
+           Haida Texts and Myths (1905). Consumer: the queued scan of
+           that book"
+
+  kut:
+    name: Ktunaxa (Kutenai)
+    glottocode: kute1249
+    note: "ISO 639-2/3 kut; its reference name became Ktunaxa on
+           2026-04-15 (change request 2025-002, with Kutenai and Ksanka
+           as additional names); Wiktionary 'Ktunaxa' (isolate);
+           Glottolog kute1249. Language isolate of the Kootenay region
+           of British Columbia, Idaho and Montana, with Upper and Lower
+           dialects; a few dozen first-language speakers. Recorded by
+           Boas (Kutenai Tales, 1918, with texts collected by
+           Chamberlain); described by Garvin and Morgan.
+           Links to Algic or Salishan are claims, no edge. Consumer: the
+           queued scan of Boas 1918"
+
+  aqp:
+    name: Atakapa
+    glottocode: atak1252
+    note: "ISO 639-3 aqp (extinct); Glottolog atak1252, an isolate. The
+           language of the Atakapa of southwestern Louisiana and
+           southeastern Texas, with an eastern and a western dialect
+           (the Akokisa list of 1721 is the western). Recorded by
+           Gatschet in 1885 from the last speakers at Lake Charles;
+           published by Gatschet and Swanton as A Dictionary of the
+           Atakapa Language (1932, with texts); extinct early in the
+           20th c. Haas's Gulf grouping with Tunica and Chitimacha is
+           a claim, no edge. Consumer: the queued scan of Swanton's
+           comparison of Tunica, Chitimacha and Atakapa (1919)"
+
+  tun:
+    name: Tunica
+    glottocode: tuni1252
+    note: "ISO 639-3 tun (type living since 2017, for the revival);
+           Glottolog tuni1252, an isolate. The language of the Tunica
+           of the lower Mississippi (later of Marksville, Louisiana).
+           Recorded by Gatschet (1886) and Swanton (1921), then by Mary
+           Haas with Sesostrie Youchigant, its last speaker (A Grammar
+           of the Tunica Language, 1941; Tunica Texts, 1950; Tunica
+           Dictionary, 1953); dormant from his death (1948) until the
+           Tunica-Biloxi Tribe's revival in this century. The Gulf
+           hypothesis is a claim, no edge. Consumer: the queued scan of
+           Swanton's comparison of Tunica, Chitimacha and Atakapa (1919)"
+
+  ctm:
+    name: Chitimacha
+    glottocode: chit1248
+    note: "ISO 639-3 ctm (extinct); Glottolog chit1248, an isolate.
+           The language of the Chitimacha of the Atchafalaya basin and
+           Charenton, Louisiana. Recorded by Gatschet (1881), Swanton
+           (1907–20) and Morris Swadesh (1930s), whose notes from the
+           last two speakers, Benjamin Paul and Delphine Ducloux, are
+           the basis of the modern revival materials; the last speaker
+           died in 1940. Proposed links (Gulf; Totozoquean, with
+           Totonacan and Mixe-Zoquean of Mexico, Brown, Wichmann and
+           Beck 2014) are
+           claims, no edge. Consumer: the queued scan of Swanton's
+           comparison of Tunica, Chitimacha and Atakapa (1919), the
+           only open record"
 
   # ── Mayan ───────────────────────────────────────────────────────────────
   # Tree verified 2026-12-11 against Glottolog (maya1287 and its newick
@@ -7212,6 +8006,18 @@ anchors:
     note: "ISO 639-5 bnt; Glottolog Narrow Bantu. The Benue–Congo
            intermediates between Atlantic–Congo and Bantu carry no
            ISO 639-5 rungs and stay prose"
+    stages:
+      pro: {name: Proto-Bantu, mode: reconstructed, ord: 5, wikt: bnt-pro,
+            note: "the comparative reconstruction of the ancestor of the
+                   Narrow Bantu languages, whose homeland is placed in
+                   the Grassfields of the Cameroon–Nigeria borderland
+                   before the expansion of the last millennia BCE:
+                   Meeussen's Bantu Grammatical Reconstructions (1967)
+                   and Guthrie's Comparative Bantu (1967–71), then the
+                   Tervuren Bantu Lexical Reconstructions (BLR3, Bastin,
+                   Coupez, Mumba and Schadeberg, 2002). Minted
+                   2026-12-23 for a queued Wiktionary reconstruction
+                   shelf (Proto-Bantu, 649 words)"}
 
   cdc:
     name: Chadic
