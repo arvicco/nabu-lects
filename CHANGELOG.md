@@ -2,6 +2,47 @@
 
 ## Unreleased
 
+- 2026-12-23, the Uralic family at branch grain, and the historic
+  ladders of Finnish, Estonian and Hungarian. Text, dictionary and
+  treebank collections for some thirty Uralic languages with no node
+  (folk poetry, field-recording corpora, the 1821 Erzya New Testament,
+  the Old Permic records, the Old Hungarian letters and Middle
+  Hungarian Bibles) need codes before they are loaded. Every ISO 639-3
+  code and Glottocode was read on iso639-3.sil.org and glottolog.org
+  on 2026-12-23. Finnic: olo Livvi, lud Ludian, vep Veps, izh Ingrian,
+  vot Votic, liv Livonian (all from urj-fin, the flat reading), fit
+  Meänkieli and fkv Kven (from fi — Wiktionary's ancestor, Glottolog's
+  Nuclear Finnish), and South Estonian as the variety et/vro (iso vro;
+  ISO's est macrolanguage = ekk + vro; the shape et's note had fixed —
+  Glottolog's primary-branch reading is recorded in the note). Sámi:
+  smn Inari, sms Skolt, sjd Kildin, sje Pite, sju Ume, sia Akkala, sjk
+  Kemi, sjt Ter, each from smi (Glottolog's West/East grouping as
+  prose). Mordvin: the family urj-mdv (mord1256) with myv Erzya and mdf
+  Moksha. Mari: chm, ISO's macrolanguage, as the anchor over mhr Meadow
+  and mrj Hill Mari (the no/nb/nn shape). Permic: the family urj-prm
+  (perm1256) with the stage urj-prm:pro Proto-Permic (wikt
+  urj-prm-pro); udm Udmurt; kv Komi (639-2/3 kom aliases here) over kpv
+  Komi-Zyrian and koi Komi-Permyak, with the stage kv:old Old Permic
+  (Old Komi), band [1372, 1700] from Stephen of Perm's alphabet, wikt
+  urj-koo. Ob-Ugric: kca Khanty and mns Mansi from urj directly like
+  hu, each the ISO language for its whole cluster with Wiktionary's
+  members as varieties (kca/nor, kca/eas, kca/sou; mns/nor, mns/cen,
+  mns/sou) and the cluster Glottocode (khan1279, mans1269). Samoyedic:
+  the family syd (ISO 639-5, samo1298) with syd:pro Proto-Samoyedic
+  (wikt syd-pro); yrk Nenets with the varieties yrk/tun Tundra and
+  yrk/for Forest Nenets (Glottolog fore1274; no ISO code); the family
+  syd-ene Enets with enf Forest and enh Tundra Enets; nio Nganasan; sel
+  Selkup with sel/nor, sel/cen, sel/sou; xas Kamas; mtm Mator. Stages:
+  fi:early Early Finnish (varhaissuomi, before 1540) and fi:emod Early
+  Modern Finnish [1810, 1880]; et:early Old Estonian, the pre-literary
+  13th-c. record [1200, 1520]; hu:mid Middle Hungarian [1526, 1772] and
+  hu:new New Hungarian [1772, 1920]; hu:old gains iso ohu. Codemap: kom
+  → kv, vro → et/vro, urj-koo → kv:old, fiu → urj, the ten Wiktionary
+  member codes onto their varieties, urj-prm-pro and syd-pro onto their
+  stages. Left unminted, each named in its note: the Proto-Mordvinic,
+  Proto-Mari, Proto-Khanty and Proto-Mansi rungs, Komi-Yazva, Yurats,
+  and any Finno-Ugric, Ugric or Northern/Southern Samoyedic node.
+
 - 2026-12-21, ties from ISO 639-3 historical codes to held nodes, Old
   Serbian, and Malay's Glottocode. A consumer measuring its holdings
   against ISO 639-3's 215 historical languages read several of them as
