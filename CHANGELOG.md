@@ -2,6 +2,23 @@
 
 ## Unreleased
 
+- 2026-12-23, Baltic German. Five German newspapers of Riga and Libau
+  (1802–1939; 56,999 issues, about 1.2 million passages, all coded
+  de) are the German of the Baltic provinces, not German at large,
+  and need a node that tells them apart. Variety: de/balt Baltic
+  German (Baltendeutsch), kind dialect — the High German of the
+  German-speaking population of Estland, Livland and Kurland from
+  the 16th–17th-c. shift off Middle Low German to the resettlement
+  of 1939–41, with its Latvian, Estonian, Swedish, Polish and Russian
+  contact vocabulary; Kiparsky's reading (1936) of a regional
+  colloquial High German rather than a dialect is recorded in the
+  note, as are the Low German substrate (prose, the single-parent
+  rule) and the reference works (Hupel, Gutzeit, Mitzka, Kiparsky,
+  Masing). It composes with the stages (de:new/balt). No Glottocode
+  and no ISO 639 code exist; Wiktionary's etymology-only de-bal
+  (parent de) is the crosswalk, read on 2026-12-23. Codemap: de-bal →
+  de/balt.
+
 - 2026-12-23, the missing rungs of staged ladders. A held language that
   the registry stages now carries its whole historic ladder, each rung
   with its band, its periodization and its crosswalks, ahead of any
