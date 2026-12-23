@@ -2,6 +2,139 @@
 
 ## Unreleased
 
+- 2026-12-23, the missing rungs of staged ladders. A held language that
+  the registry stages now carries its whole historic ladder, each rung
+  with its band, its periodization and its crosswalks, ahead of any
+  consumer; an audit of the ladders against Glottolog's period nodes
+  and the registry's own notes named the gaps. Codes and Glottocodes
+  read on iso639-3.sil.org, glottolog.org and Wiktionary's language
+  modules on 2026-12-23. Stages: egy:arc Archaic Egyptian [-3200,
+  -2600] (Allen 2013; Glottolog arch1248); cop:old Old Coptic [100,
+  400] (Orlandi 1986; Glottolog oldc1247, wikt cop-old), struck from
+  the cop note's unminted list; ban:old Old Balinese [882, 1050], the
+  inscriptions of Goris's Prasasti Bali; te:mid Middle Telugu [1100,
+  1600] (Krishnamurti); sga:arch Archaic Irish [600, 700] (McCone
+  1996, Stifter 2006; Glottolog arch1247), with a note on sga naming
+  Glottolog's Early Irish ladder; mr:mid Middle Marathi [1350, 1800];
+  ca:old Old Catalan [1080, 1500] (wikt roa-oca, Glottolog oldc1251);
+  os:old Old Ossetic (Alanic) [100, 1300], iso oos, Glottolog
+  oldo1234 — Glottolog's Ossetic holds exactly Old and Modern
+  Ossetic, so the period is a stage of os, not an anchor; zho:lhan
+  Late Han Chinese [25, 220] (Coblin 1983, Schuessler 2009; Glottolog
+  late1251); ota:mid Middle Ottoman [1500, 1839] and ota:new New
+  Ottoman [1839, 1928] (Kerslake; the Tanzimat seam). Anchor: fia
+  Nobiin (nobi1240) from onw, the descent Old Nubian's note and
+  Wiktionary state; Glottolog's sister reading is recorded in the
+  note. The notes of ban, te, mr, ca, os, ota and onw that called
+  these rungs deliberately unminted are rewritten. Codemap: oos, xln,
+  oos-ear, oos-lat → os:old; cop-old → cop:old; roa-oca → ca:old.
+  Already minted the same day: ghc Classical Gaelic, nwx Middle Newar,
+  fi:emod Early Modern Finnish. Not minted, as not periods of the
+  language: Old East and Old West Norse (dialect divisions of non),
+  Runiform Old Turkic (Glottolog's node for what otk already is),
+  Ancient Gaulish (Glottolog's split of xtg from a modern revival),
+  Early Goidelic (the unattested pre-ogham reach of Goidelic) and Old
+  Sabellic (Glottolog's group of Sabine, South Picene and
+  Pre-Samnite, sisters of Oscan and Umbrian; its qhr is a local-use
+  code, not an ISO 639-3 language).
+
+- 2026-12-23, the Uralic family at branch grain, and the historic
+  ladders of Finnish, Estonian and Hungarian. Text, dictionary and
+  treebank collections for some thirty Uralic languages with no node
+  (folk poetry, field-recording corpora, the 1821 Erzya New Testament,
+  the Old Permic records, the Old Hungarian letters and Middle
+  Hungarian Bibles) need codes before they are loaded. Every ISO 639-3
+  code and Glottocode was read on iso639-3.sil.org and glottolog.org
+  on 2026-12-23. Finnic: olo Livvi, lud Ludian, vep Veps, izh Ingrian,
+  vot Votic, liv Livonian (all from urj-fin, the flat reading), fit
+  Meänkieli and fkv Kven (from fi — Wiktionary's ancestor, Glottolog's
+  Nuclear Finnish), and South Estonian as the variety et/vro (iso vro;
+  ISO's est macrolanguage = ekk + vro; the shape et's note had fixed —
+  Glottolog's primary-branch reading is recorded in the note). Sámi:
+  smn Inari, sms Skolt, sjd Kildin, sje Pite, sju Ume, sia Akkala, sjk
+  Kemi, sjt Ter, each from smi (Glottolog's West/East grouping as
+  prose). Mordvin: the family urj-mdv (mord1256) with myv Erzya and mdf
+  Moksha. Mari: chm, ISO's macrolanguage, as the anchor over mhr Meadow
+  and mrj Hill Mari (the no/nb/nn shape). Permic: the family urj-prm
+  (perm1256) with the stage urj-prm:pro Proto-Permic (wikt
+  urj-prm-pro); udm Udmurt; kv Komi (639-2/3 kom aliases here) over kpv
+  Komi-Zyrian and koi Komi-Permyak, with the stage kv:old Old Permic
+  (Old Komi), band [1372, 1700] from Stephen of Perm's alphabet, wikt
+  urj-koo. Ob-Ugric: kca Khanty and mns Mansi from urj directly like
+  hu, each the ISO language for its whole cluster with Wiktionary's
+  members as varieties (kca/nor, kca/eas, kca/sou; mns/nor, mns/cen,
+  mns/sou) and the cluster Glottocode (khan1279, mans1269). Samoyedic:
+  the family syd (ISO 639-5, samo1298) with syd:pro Proto-Samoyedic
+  (wikt syd-pro); yrk Nenets with the varieties yrk/tun Tundra and
+  yrk/for Forest Nenets (Glottolog fore1274; no ISO code); the family
+  syd-ene Enets with enf Forest and enh Tundra Enets; nio Nganasan; sel
+  Selkup with sel/nor, sel/cen, sel/sou; xas Kamas; mtm Mator. Stages:
+  fi:early Early Finnish (varhaissuomi, before 1540) and fi:emod Early
+  Modern Finnish [1810, 1880]; et:early Old Estonian, the pre-literary
+  13th-c. record [1200, 1520]; hu:mid Middle Hungarian [1526, 1772] and
+  hu:new New Hungarian [1772, 1920]; hu:old gains iso ohu. Codemap: kom
+  → kv, vro → et/vro, urj-koo → kv:old, fiu → urj, the ten Wiktionary
+  member codes onto their varieties, urj-prm-pro and syd-pro onto their
+  stages. Left unminted, each named in its note: the Proto-Mordvinic,
+  Proto-Mari, Proto-Khanty and Proto-Mansi rungs, Komi-Yazva, Yurats,
+  and any Finno-Ugric, Ugric or Northern/Southern Samoyedic node.
+
+- 2026-12-23, language isolates and small families, the Ryukyuan,
+  Khitan and Jurchen nodes, and the historical ladders of Gaelic,
+  Newar, Croatian and Manchu. Codes verified that day on the SIL code
+  tables, glottolog.org and Wiktionary's language and family modules.
+  Isolates and small families (an isolate is a parentless anchor):
+  Yeniseian members ket Ket, yug Yugh, zko Kott (now with Assan),
+  xrn Arin, xpm Pumpokol under qfa-yen; the family qfa-yuk Yukaghir
+  (yuka1259) with yux Kolyma and ykg Tundra Yukaghir; niv Nivkh
+  (crosswalk nivk1234, the node over ISO niv's whole scope); ain Ainu
+  (ainu1252) with the variety ain/sak Sakhalin Ainu; ckt Chukchi under
+  qfa-chk; bsk Burushaski; kgg Kusunda; tjm Timucua; tsz Purépecha;
+  the family sai-ara Araucanian with arn Mapudungun; hai Haida (the
+  macrolanguage, the gn shape) with hdn Northern and hax Southern
+  Haida; kut Ktunaxa (Kutenai; ISO's reference name since 2026-04-15);
+  aqp Atakapa; tun Tunica; ctm Chitimacha. Yugh's code stays yug, as
+  the Yeniseian note already wrote it: ISO 639-3 retired yuu into yug
+  in 2014. Ryukyuan: the families jpx-ryu Ryukyuan (with jpx-ryu:pro
+  Proto-Ryukyuan) and jpx-nry Northern Ryukyuan, and ryu Okinawan
+  with the stage ryu:old Old Okinawan [1500, 1700], the language of
+  the Omoro Sōshi. Khitan: zkt [920, 1200] under the new family
+  qfa-xgs Serbi-Mongolic (Glottolog's Mongolic-Khitan), which also
+  takes xgn Mongolic, a root until now. Jurchen: juc [1119, 1526] under
+  the new family tuw-jrc Jurchenic (Manchu-Jurchen); mnc Manchu moves
+  from tuw to tuw-jrc, gains its Glottocode (manc1252) and the stages
+  mnc:old Old Manchu [1599, 1632] (the undotted script) and mnc:cls
+  Classical Manchu [1632, 1912]; its band opens at 1599. Gaelic: ghc
+  Classical Gaelic (Early Modern Irish; ISO's Hiberno-Scottish Gaelic)
+  [1200, 1700] between mga and the modern languages; ga and gd are
+  re-wired from mga to ghc, gv stays on mga. Newar: nwx Middle Newar
+  [1500, 1769] between nwc and new, the ISO and Wiktionary chain; nwc
+  narrows to [1100, 1500] (Old or Early Classical Newar), new is
+  re-wired to nwx and gains its Glottocode (newa1246). Croatian: the
+  stage hr:old Old Croatian (no band) and the variety hr/kaj, the
+  Kajkavian literary language (ISO kjv). Middle Persian: the variety
+  pal/pazand, Pazand, Middle Persian in Avestan letters (spelled out
+  because paz is ISO's Pankararú; no codemap row). Bantu: bnt:pro
+  Proto-Bantu. Codemap: kjv → hr/kaj, yuu → yug, xss → zko, ain-sak →
+  ain/sak, bnt-pro → bnt:pro, jpx-ryu-pro → jpx-ryu:pro. Proto-Semitic,
+  Proto-Afroasiatic, Proto-Austroasiatic and an Algonquian family node
+  are left for a consumer that holds their data. Consumers: the held
+  Gaelic books (three Scottish prints of 1631–1659 and Bedell's Irish
+  Bible, 43,410 passages on gla and iri, which a consumer reassigns to
+  ghc by date); the Diachronic Annotated Corpus of Newar (four texts of
+  the 12th–19th c., 977 passages on nwc, assigned to nwc and nwx by
+  their dates); the Pazand blocks of the CAB Linguistic Corpus (held
+  on pal); the Khitan small-script texts and the Omoro Sōshi on
+  multilingual Wikisource; the Jurchen glossary of the Huayi yiyu;
+  two transcriptions of the Old Manchu archives; glossed texts of
+  Kolyma Yukaghir and Nivkh; Lexibank sets for Ainu and Kusunda;
+  Wiktionary shelves for Ket, Tundra Yukaghir, Ainu, Mapudungun, Nivkh
+  and Proto-Bantu and Proto-Ryukyuan; and the first records of these
+  languages in public-domain scans (Castrén's Ket and Kott, Jochelson's
+  Yukaghir, Batchelor's and Dobrotvorsky's Ainu, Leitner's
+  Burushaski, Pareja's Timucua, Gilberti's Purépecha, Valdivia's
+  Mapudungun, Swanton's Haida and Gulf texts, Boas's Kutenai).
+
 - 2026-12-21, ties from ISO 639-3 historical codes to held nodes, Old
   Serbian, and Malay's Glottocode. A consumer measuring its holdings
   against ISO 639-3's 215 historical languages read several of them as
