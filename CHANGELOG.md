@@ -2,6 +2,65 @@
 
 ## Unreleased
 
+- 2026-12-24, held codes without nodes: Late Cornish, Turkish, the
+  Lechitic remnants, Koryak, the Nivkh dialects, four proto-languages,
+  Algic, Warao, and the small families and isolates of northern Peru.
+  Each node is needed by text, wordlists or etymology lines held or
+  queued today; the counts are the consumers' own census of that day.
+  ISO 639-3 codes read on the SIL tables, Glottolog classifications on
+  glottolog.org and Wiktionary codes on Module:languages,
+  Module:families and Module:etymology_languages, all 2026-12-24.
+  Cornish: kw:late Late Cornish [1575, 1800] (George 1993; Wmffre
+  1998), for the Late Cornish pieces of a Cornish Wikisource cone
+  (Lhuyd, John of Chyannor, Bodinar, Pryce); oco, cnx and kw, bare
+  until now, gain bands, Glottocodes (oldc1252, midd1380, corn1251)
+  and notes on their records. Turkish: tr (parent ota, Glottolog
+  nucl1301), the language after the 1928 alphabet law — 21,715
+  Wiktionary etymology lines and the Turkish and Turkish Garshuni
+  items of a Syriac manuscript catalogue, Ottoman-period Garshuni
+  staying ota with the script on the ~ axis. Lechitic: pox Polabian
+  (pola1255) and the Wiktionary family zlw-pom Pomeranian with csb
+  Kashubian (kash1274) and zlw-slv Slovincian (slov1270, which ISO
+  folds into csb and Glottolog files as a Kashubian dialect) — two
+  queued Wiktionary shelves and 6,185 reflex lines; the zlw-lch note
+  that left Pomeranian unminted is rewritten. Chukotkan: kpy Koryak
+  (kory1246) under qfa-chk, 1,414 reflexes in the Chukchee-Koryak
+  base. Nivkh: the varieties niv/amur Amur (amur1242), niv/sakh East
+  Sakhalin (east2373) and niv/schm Schmidt, the North Sakhalin dialect
+  (nort2750), the three dialects a glossed Nivkh corpus names (Amur
+  21 texts, Sakhalin 11, Schmidt 2); South Sakhalin stays prose.
+  Proto stages: afa:pro Proto-Afroasiatic, sem:pro Proto-Semitic and
+  aav:pro Proto-Austroasiatic, with notes and Glottocodes on the three
+  family nodes (afro1255, semi1276, aust1305) — 1,064 Proto-Semitic,
+  483 Proto-Austroasiatic and Proto-Mon-Khmer and 65
+  Proto-Afroasiatic etymology lines. Algic: aql Algic (algi1248) and
+  alg Algonquian (algo1257) with alg:pro Proto-Algonquian. wba Warao
+  (wara1303), an isolate, for 67 descendant lines of its Dutch loans.
+  Northern Peru (a comparative wordlist of 34 doculects, Ugarte et
+  al.): the families awd Arawakan (with awd:pro) and, on Wiktionary's
+  family codes, sai-bor Boran (with sai-bor:pro, Seifart and
+  Echeverri's Proto Bora-Muinane), sai-cah Cahuapanan, sai-jiv
+  Chicham, sai-wit Huitotoan, sai-pey Peba-Yaguan, sai-tyu Ticuna-Yuri
+  and sai-zap Zaparoan; their members ame, rgr, boa, bmr, jeb, cbt,
+  acu, hub, jiv, agr, oca, hto, huu, hux, sai-coe, sai-and, yad, yme,
+  sai-peb, tca, sai-yri, anb, zro, iqu, arl; and the isolates ura
+  Urarina, omu Omurano, ash Aewa (Tequiraca), caz Canichana, auc
+  Waorani, cbu Candoshi-Shapra, myr Muniche, trr Taushiro and hib
+  Hibito, every proposed wider link prose. Purépecha: the tsz anchor
+  is re-read as the whole language (ISO's tsz and pua, Wiktionary's
+  pua), its crosswalk re-pointed from pure1242 to Tarascan tara1323.
+  Codemap: tur → tr; se → sme; pua → tsz; de-ear → de:early; afa-pro,
+  sem-pro, aav-pro, alg-pro, awd-pro, sai-bor-pro onto their stages,
+  and mkh-pro → aav:pro (Mon-Khmer is not a clade; Wiktionary is
+  merging the two codes). Not minted, no consumer: Zuni, Natchez,
+  Cholón, Alutor, South Sakhalin Nivkh, the Oghuz family node, a
+  Western Highland Purépecha variety, Proto-Algic, a Proto-West-Semitic
+  node and ISO 639-5 sai, which is a geographic collection, not a
+  clade. Not minted on the evidence: a Quranic Arabic node — the held
+  Quran texts are the canonical readings, whose vocalization is the
+  Classical Arabic of the reading traditions (van Putten 2022), so
+  ara:cla is their lect.
+
 - 2026-12-23, Baltic German. Five German newspapers of Riga and Libau
   (1802–1939; 56,999 issues, about 1.2 million passages, all coded
   de) are the German of the Baltic provinces, not German at large,
