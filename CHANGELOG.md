@@ -2,6 +2,45 @@
 
 ## Unreleased
 
+- 2026-12-25, nodes held sources need, and two corrections. Each
+  node carries its classification, attestation and sources; codes read
+  on the SIL tables, Glottolog and Wiktionary on 2026-12-25.
+  Kanbun: zho/kanbun, Literary Chinese as written in Japan, kind
+  recension (the Church Slavonic shape: a regional written tradition of
+  the lit register, which it entails) — for the critical text of the
+  Engishiki (927); junkanbun and hentai kanbun fold here, kundoku
+  readings and senmyōgaki text are Japanese. Church Slavonic: chu/cze,
+  the Czech (Bohemian) recension (ISO 639-2/B spelling, beside cro) —
+  for the Prague Glagolitic Fragments; the Kiev Folia stay canonical.
+  Old Khmer: okz:pre Pre-Angkorian [611, 802] and okz:ang Angkorian
+  [802, 1431], the split of Jenner's two dictionaries (Pacific
+  Linguistics 597–598, 2009; 4,420 and 5,011 entries held) and of the
+  DHARMA Khmer inscriptions. Gāndhārī: pgd (Glottolog gand1259,
+  Wiktionary pgd) under the Prakrit collective, band [-250, 400] — for
+  235 Gāndhārī source words in a Late Han transcription dataset; the pra
+  note that left it unminted is rewritten. Bavarian: gmh/bair and
+  de/bair, the Bavarian-Austrian dialect of Middle High German and of
+  Early New High German (continuing goh/bair; composing de:early/bair) —
+  for the Bavarian manuscripts of a medieval transcription set; ISO bar
+  stays the modern dialect group, no codemap row. Middle Hungarian
+  (hu:mid, minted 2026-12-23): its corpus line now names the two
+  collections that stage onto it. Codemap: ota-Syrc → ota~syrc and
+  tr-Syrc → tr~syrc, Turkish Garshuni before and after the 1928
+  alphabet law (the ara-Syrc shape). Corrections: (1) the Old/Middle
+  French seam moves from 1400 to 1330 — fro [842, 1330], frm [1330,
+  1600] — on the Dictionnaire du Moyen Français's 1330–1500,
+  Marchello-Nizia (1979, 1997), Zink (1990) and Guiraud (1972); the
+  1400 was the ISO 639-2 reference name's gloss, which no periodization
+  of the language uses, so Froissart, Machaut's Prise d'Alexandrie and
+  the Perceforest now date into frm; frm gains a note. (2) The Iranian
+  anchors ave, peo, xpr, kho, xtq, sog, xbc and xco are re-parented
+  from iir:pro to ira:pro: they were wired before the Iranian family
+  node existed and skipped its common ancestor; the xpr, xco and ira
+  notes are corrected. Not done: Indo-Aryan's san still hangs from
+  iir:pro beside the inc node — the same shape, left for a review of
+  the Indic edges; Korean hanmun and Vietnamese Hán văn stay on zho/lit
+  (no consumer separates them).
+
 - 2026-12-24, held codes without nodes: Late Cornish, Turkish, the
   Lechitic remnants, Koryak, the Nivkh dialects, four proto-languages,
   Algic, Warao, and the small families and isolates of northern Peru.
