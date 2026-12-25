@@ -128,4 +128,5 @@ reading environment built on top.
 Contributions and corrections: issues and pull requests on
 [github.com/arvicco/nabu-lects](https://github.com/arvicco/nabu-lects) —
 every change passes `bin/validate`, and band or genealogy corrections are
-welcome with a source note.
+welcome with a source note. Additions follow the
+[editorial rules](schema.md#editorial-rules).

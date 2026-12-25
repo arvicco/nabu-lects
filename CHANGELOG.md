@@ -2,6 +2,54 @@
 
 ## Unreleased
 
+- 2026-12-25, whole ladders for the languages of newly held colonial
+  American, Punic, Libyan, Venetian and Burmese texts, and the
+  whole-ladder rule. The rule joins docs/schema.md as its editorial
+  rules: a language carried at any stage carries its whole historic
+  ladder, each rung banded, noted and parented. Codes read on the SIL
+  tables, Glottolog and Wiktionary's language, family and etymology
+  modules on 2026-12-25. Quechuan: qwe (quec1387) with qwe:pro
+  Proto-Quechua; qwc Classical Quechua (clas1251) [1560, 1824], the
+  colonial written language of the Third Council norm, for a
+  colonial-documents edition's 31 Quechua records (Huarochirí
+  manuscript, sermons, vocabularies, independence proclamations); quz
+  Cusco Quechua (cusc1236) from qwc, the modern rung on Mannheim's
+  (1991) reading of the Cuzco-based norm's descent — Glottolog's flat
+  placement is recorded. Mayan: quc K'iche' (kich1262), cak Kaqchikel
+  (kaqc1270) and yua Yucatec Maya (yuca1254), each with a colonial
+  stage (quc:col [1540, 1821], cak:col [1540, 1821], yua:col [1545,
+  1821]) and the modern language as the bare anchor's open end — for
+  the Popol Wuj, the Annals of the Kaqchikels and the Maya Chronicles.
+  Punic: xpu:cla Classical Punic [-600, -146] and xpu:neo Neo-Punic
+  [-146, 450], the Friedrich–Röllig and Jongeling division at the fall
+  of Carthage, for Jongeling's Neo-Punic inscriptions and the
+  Tripolitanian Neo-Punic textparts; Latino-Punic composes as
+  xpu:neo~latn (the existing xpu-Latn row), not a rung; phn and xpu
+  gain bands, Glottocodes and notes. Berber: ber (berb1260) with
+  ber:pro, and nxm Numidian (numi1241) [-200, 300] under it for the
+  Libyan lines of the bilinguals — Glottolog's unclassified and
+  Wiktionary's bare-afa readings recorded. Venetian: vec (vene1258)
+  with vec:old Old Venetian [1200, 1500] (Stussi; Tomasin), for two
+  medieval Venetian manuscripts of a handwritten-text-recognition
+  set. Burmese: obr gains its band [1035, 1555]; my gains my:mid
+  Middle Burmese [1555, 1752] and my:mod Modern Burmese [1752, open]
+  — Herbert & Milner's and Wheatley's three periods, seams on the
+  fall of Ava and the founding of Konbaung, the split the Burmese
+  Wikisource's period categories follow. Tupi-Guarani: gug Paraguayan
+  Guaraní (para1311) from gn:old, the descent gn's notes named; yrl
+  Nheengatu (nhen1239) from tpn with yrl:lga Língua Geral Amazônica
+  [1616, 1850]; the variety tpn/lgp Língua Geral Paulista. Nahuatl:
+  nci's note now states why its ladder is one rung (no single modern
+  continuation; Lockhart's stages are contact stages). Codemap:
+  qwe-pro, ber-pro, vec-old, tpw-lga, tpw-lgp onto their nodes.
+  Not minted: modern Nahuatl languages as nci's continuation; Ayacucho
+  Quechua, Achi, Tz'utujil, Lacandon and the other sisters; Phoenician
+  period stages (its divisions are dialects); Lockhart's stages;
+  separate Old/Classical sub-periods of qwc; qu/que rows (ISO's
+  macrolanguage and Wiktionary's merged qu name different things).
+  Census: anchors 505 → 516, stages 241 → 252, varieties 74 → 75,
+  codemap rows 362 → 367.
+
 - 2026-12-25, nodes held sources need, and two corrections. Each
   node carries its classification, attestation and sources; codes read
   on the SIL tables, Glottolog and Wiktionary on 2026-12-25.

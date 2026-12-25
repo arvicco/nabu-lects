@@ -140,6 +140,12 @@ because a family anchor is identified with its root lineage —
 - **Single-parent tree**: contact, creolization, and disputed
   subgroupings get `note:` prose and the Glottolog crosswalk, not edges.
 
+## Editorial rules
+
+The rules every addition to `lects.yml` follows.
+
+**Ladders are whole.** When the registry carries any stage of a language — an anchor, a stage or a variety, historic or modern — it carries that language's whole historic ladder: every attested stage the field names, from the earliest record to the modern language, each with its band and band_note, a researched note (classification, descent, attestation, the periodization followed and whose it is) and its parent edge, whether or not any consumer yet holds text of that stage. A stage nobody holds is an empty rung, not a gap. Stages are minted at the grain the field names them — as separate anchors where ISO 639 codes them (ang → enm → en), as `stages:` of one anchor otherwise (egy:old … egy:dem); a code aliased onto a neighbouring anchor in codemap.yml does not count as a rung. Where the handbooks disagree on the periodization, the note names the convention followed. A dialect group, regional standard or literary koine that is not a period is a variety, not a rung.
+
 ## codemap.yml
 
 Top level: one `map:` mapping from standard codes (ISO 639, Wiktionary —
