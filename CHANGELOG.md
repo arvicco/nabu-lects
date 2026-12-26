@@ -2,6 +2,46 @@
 
 ## Unreleased
 
+- 2026-12-26, reconstruction nodes for twelve Wiktionary proto-language
+  dictionaries, and the ladders of Portuguese, Aramaic, Mon, Odia,
+  Tagalog, Dhivehi and Cherokee. Codes read on Wiktionary's
+  Module:families/data, Module:languages/data and
+  Module:etymology_languages/data on 2026-12-26; every node carries its
+  classification, its reconstruction basis or attestation and its
+  sources. Proto stages on existing families: grk:pro Proto-Hellenic,
+  tai:pro Proto-Tai, tup-gua:pro Proto-Tupi-Guarani and kca:pro
+  Proto-Khanty (the tup-gua and kca notes that left them unminted are
+  rewritten). New families, each with its pro stage: ine-toc Tocharian
+  (xto and txb re-parented from ine onto it), sit-bdi Bodish (otb
+  re-parented from tbq onto it) and sit-nas Naish, both under tbq with
+  Burmo-Qiangic and Naic in prose (the tbq-lob precedent); poz-mly
+  Malayic (omy and ms re-parented from poz onto it; Malayo-Chamic and
+  Malayo-Sumbawan in prose); bnt-sab Sabaki (sw re-parented from bnt
+  onto it); omq-mxt Mixtec under omq; xnd Na-Dene (a root; Dene-Yeniseian
+  in prose) with ath Athabaskan under it; nai-mus Muskogean; iro
+  Iroquoian with iro:pro and chr Cherokee (cher1273), one rung, the
+  written record beginning with Sequoyah's syllabary. gmy Mycenaean
+  Greek is re-parented from ine onto grk. Ladders: pt:mid Middle
+  Portuguese [1400, 1550] and pt:cls Classical Portuguese [1550, 1800]
+  on Cintra's periodization as Castro gives it, the 1400 seam with
+  roa-opt kept; arc:late Late Aramaic [200, 700] on Fitzmyer's
+  periodization, the period of jpa, sam, syc and tmr (Glottolog's Late
+  Palestinian Aramaic is its western half); mnw Mon (monn1252) under
+  omx, with mnw:mid Middle Mon [1250, 1600] (omx gains oldm1242); or
+  Odia (oriy1255) under inc with or:old Old Odia [900, 1300] and or:mid
+  Middle Odia [1300, 1850]; phi Philippine under poz and tl Tagalog
+  (taga1270) with tl:old Old Tagalog [900, 1571] and tl:cls Classical
+  Tagalog [1571, 1898]; dv:old Old Dhivehi [1100, 1700], the language of
+  the lōmāfānu. Codemap: the thirteen Wiktionary -pro codes onto the new
+  pro stages; mkh-mmn → mnw:mid, inc-oor → or:old, inc-mor → or:mid,
+  tl-old → tl:old, tl-cls → tl:cls, dv-old → dv:old; ory, ori → or and
+  tgl → tl. Not minted: Proto-Philippine (phi-pro), the intermediate
+  families Wiktionary places above the new ones (Naic, Burmo-Qiangic,
+  Malayo-Chamic, Malayo-Sumbawan, Northeast Coast Bantu, Mixtecan, Be-Tai,
+  Kra-Dai, Eastern Indo-Aryan), the Early and Late Middle sub-phases of
+  Odia, Filipino (fil). Census: anchors 516 → 531, stages 252 → 274,
+  codemap rows 367 → 389.
+
 - 2026-12-25, whole ladders for the languages of newly held colonial
   American, Punic, Libyan, Venetian and Burmese texts, and the
   whole-ladder rule. The rule joins docs/schema.md as its editorial
