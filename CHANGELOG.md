@@ -2,6 +2,32 @@
 
 ## Unreleased
 
+- 2026-12-26, nodes for Wiktionary dictionary shelves of ancient and
+  medieval languages, two Semitic family nodes, the Phrygian ladder,
+  Zhang-Zhung and the Indo-Aryan edge of Sanskrit. Codes read on
+  Wiktionary's Module:languages/data/exceptional,
+  Module:etymology_languages/data and Module:families/data and on
+  Glottolog on 2026-12-26. New anchors: mxi Mozarabic (moza1249) under
+  roa [900, 1300]; xld Lydian (lydi1241) under ine-ana [-700, -200];
+  cel-gau Gaulish under cel [-300, 500], the common node of xtg
+  Transalpine and xcg Cisalpine Gaulish (both re-parented from cel onto
+  it; Wiktionary carries them as etymology-only varieties of cel-gau,
+  Glottolog keeps no Gaulish node and is recorded); sem-can Canaanite
+  (cana1267, kind family) under sem, with phn, hbo and obm re-parented
+  from sem onto it; sem-amm Ammonite under sem-can [-850, -550];
+  sem-osa Old South Arabian (sayh1236, kind family) under sem, with xsa
+  and inm re-parented from sem onto it; xzh Zhang-Zhung (zhan1239)
+  under tbq [700, 1000]. Stages: xpg:old Old Phrygian [-800, -330],
+  xpg:mid Middle Phrygian [-330, -100] and xpg:neo New Phrygian
+  [50, 300], on Obrador-Cursach (2020). san re-parented from iir:pro
+  onto inc:pro, the Indo-Aryan common ancestor. Codemap: sem-srb →
+  sem-osa (Wiktionary's single Old South Arabian language code does
+  not separate its four languages, so it claims the family, not
+  Sabaic). Not minted: Qatabanic (xqt) and Hadramitic (xhd), Edomite,
+  the Wiktionary intermediate families sem-wes, sem-cen and sem-nwe,
+  bands for the Sanskrit stages. Census: anchors 531 → 538, stages
+  274 → 277, codemap rows 389 → 390.
+
 - 2026-12-26, reconstruction nodes for twelve Wiktionary proto-language
   dictionaries, and the ladders of Portuguese, Aramaic, Mon, Odia,
   Tagalog, Dhivehi and Cherokee. Codes read on Wiktionary's
