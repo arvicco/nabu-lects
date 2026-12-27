@@ -2,6 +2,24 @@
 
 ## Unreleased
 
+- 2026-12-27, Classical Mandaic completed, the Neo-Mandaic rung, and
+  the Occitan ladder's notes. Codes read on Glottolog (Macro-Mandaic
+  mand1468, Occitanic occi1240) on 2026-12-27. Completed: myz Classical
+  Mandaic gains its glottocode (clas1253), band [300, null] and a note
+  on the lead rolls, incantation bowls, canonical books and the
+  manuscripts from 1560 on; pro Old Occitan gains its glottocode
+  (oldp1253) and a note on its attestation from the 10th-c. charters to
+  the 15th c. (its band unchanged); oc Occitan gains its glottocode
+  (occi1239), band [1500, null] and a note recording that the field
+  names no middle stage, so the ladder runs pro → oc. New anchor: mid
+  Neo-Mandaic (nucl1706) under myz [1650, null], the spoken Mandaic of
+  Ahvaz and Khorramshahr (Glottolog sets the two side by side under
+  Macro-Mandaic; the edge is the ladder's, stated in the note). Checked
+  and left as they stand: the Newar ladder nwc → nwx → new, ca:old Old
+  Catalan, ta:old and ta:mid, xcl → axm → hy. No codemap row for
+  Mandaic in Latin transliteration: no consumer emits a myz-Latn code.
+  Census: anchors 538 → 539, stages 277, codemap rows 390.
+
 - 2026-12-26, nodes for Wiktionary dictionary shelves of ancient and
   medieval languages, two Semitic family nodes, the Phrygian ladder,
   Zhang-Zhung and the Indo-Aryan edge of Sanskrit. Codes read on
