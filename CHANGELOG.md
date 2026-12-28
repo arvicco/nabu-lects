@@ -2,6 +2,49 @@
 
 ## Unreleased
 
+- 2026-12-28, reconstruction nodes for thirty Wiktionary proto codes,
+  the Wiktionary Occitan dialect codes, Jain Māhārāṣṭrī, the Hittite
+  stage bands and the Egyptian ladder's notes. Codes read on
+  Wiktionary's Module:families/data, Module:languages/data and
+  Module:etymology_languages/data and on Glottolog 5.4 on 2026-12-28;
+  each reconstruction note names the source Wiktionary's entries cite.
+  Proto stages on existing anchors: sel:pro Proto-Selkup, urj-mdv:pro
+  Proto-Mordvinic, chm:pro Proto-Mari, mns:pro Proto-Mansi, ine-ana:pro
+  Proto-Anatolian (ine-ana gains anat1257), phi:pro Proto-Philippine,
+  cmc:pro Proto-Chamic (cmc gains cham1330 and a note). New families,
+  each with its pro stage: hyx Armenian (arme1241; xcl re-parented
+  from ine), iir-nur Nuristani (nuri1243), trk-cmn Common Turkic
+  (comm1245; otk and trk-kip re-parented from trk) and trk-ogz Oghuz
+  (oghu1243; ota re-parented from trk), xsc Scythian, xsc-skw
+  Saka-Wakhi (saka1303) and xsc-sak Saka (saka1298; kho and xtq
+  re-parented from ira:pro), xsc-sar Sarmatian (os re-parented from
+  ira), map-ata Atayalic (atay1246), poz-mcm Malayo-Chamic (mala1554;
+  poz-mly and cmc re-parented from poz), poz-msa Malayo-Sumbawan,
+  poz-cet Central-Eastern Malayo-Polynesian, bnt-ngu Nguni (ngun1276),
+  mkh-ban Bahnaric (bahn1264), mkh-kat Katuic (katu1271), mkh-pal
+  Palaungic (pala1352), tbq-kuk Kuki-Chin (kuki1246), iro-nor North
+  Iroquoian (nort2947), dra-sdo South Dravidian I (sout3138; ta, ml,
+  kn and dra-tkt re-parented from dra-sou), hmx Hmong-Mien (hmon1336,
+  a root), alv-yrd Yoruboid (yoru1244), tai-swe Southwestern Tai
+  (sout3184; th re-parented from tai); new anchor dru Rukai (ruka1240)
+  with dru:pro. Disputed groupings get a node for their reconstruction
+  and no member edges: xsc (Saka-Wakhi and Sarmatian parent ira),
+  poz-msa (poz-mcm parents poz) and poz-cet (pqe keeps poz). dra-sou is
+  read in Krishnamurti's wide sense, SD I and SD II, the scope of its
+  own crosswalk dra-sou-pro and of Glottolog sout3133; dra-tel and
+  dra-gki re-parented from dra onto it. Variety: pmh/jain Jain
+  Māhārāṣṭrī, a register. Bands: hit:old [-1650, -1500], hit:mid
+  [-1500, -1350], hit:neo [-1350, -1180] (hit gains hitt1242);
+  egy:late closes at -650 to share its seam with egy:dem. Notes: egy
+  (egyp1246) and its old, mid, late and dem stages. Codemap: the thirty
+  -pro codes onto the new pro stages; oc-pro (Provençal, not a
+  reconstruction), oc-gas, oc-lan, oc-auv, oc-lim, oc-viv and oc-ara
+  onto the Occitan varieties; pmh-Latn → pmh~latn. Not minted: egy-Egyd
+  stays out of the codemap (an artifact-script tag, the standing rule);
+  Pazand needs nothing (pal/pazand exists; paz is Pankararú). Census:
+  anchors 539 → 562, stages 277 → 307, varieties 75 → 76, codemap rows
+  390 → 428.
+
 - 2026-12-27, Classical Mandaic completed, the Neo-Mandaic rung, and
   the Occitan ladder's notes. Codes read on Glottolog (Macro-Mandaic
   mand1468, Occitanic occi1240) on 2026-12-27. Completed: myz Classical
