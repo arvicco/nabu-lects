@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- 2026-12-28, codemap ukr → uk: the 639-2/3 spelling of the
+  two-letter Ukrainian anchor (the rus → ru shape), for Ukrainian
+  translations held under ukr. Census: codemap rows 428 → 429.
+
 - 2026-12-28, reconstruction nodes for thirty Wiktionary proto codes,
   the Wiktionary Occitan dialect codes, Jain Māhārāṣṭrī, the Hittite
   stage bands and the Egyptian ladder's notes. Codes read on
