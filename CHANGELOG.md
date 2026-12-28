@@ -43,7 +43,9 @@
   stays out of the codemap (an artifact-script tag, the standing rule);
   Pazand needs nothing (pal/pazand exists; paz is Pankararú). Census:
   anchors 539 → 562, stages 277 → 307, varieties 75 → 76, codemap rows
-  390 → 428.
+  390 → 428. Then: codemap ukr → uk, the 639-2/3 spelling of the
+  two-letter Ukrainian anchor (the rus → ru shape), for Ukrainian
+  translations held under ukr; codemap rows 428 → 429.
 
 - 2026-12-27, Classical Mandaic completed, the Neo-Mandaic rung, and
   the Occitan ladder's notes. Codes read on Glottolog (Macro-Mandaic
