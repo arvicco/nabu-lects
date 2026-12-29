@@ -2,6 +2,28 @@
 
 ## Unreleased
 
+- 2026-12-28, the Telugu ladder's band overlap mended, Second Temple
+  Hebrew, and Law French. Telugu: te:cls Classical Telugu, a stage
+  banded [1000, 1850] that overlapped both te:old [575, 1100] and
+  te:mid [1100, 1600], becomes the register variety te/cls with no
+  band (the egy/trad, akk/lit and zho/lit shape: a literary register
+  beside a chronological ladder), so the period stages run
+  consecutively on Krishnamurti's grid and a dated kāvya text
+  composes both axes as te:mid/cls. BREAKING for consumers that claim
+  te:cls: the id is now te/cls. Notes on te, te:old, te:mid and
+  te/cls rewritten to match. Hebrew: new stage heb:sec Second Temple
+  Hebrew [-539, 135], ord 5 (Ben Sira, the non-biblical Dead Sea
+  Scrolls, coin legends, ossuaries and the Judean Desert documents;
+  the late biblical books stay on hbo), after Sáenz-Badillos (1993)
+  and Qimron (1986); heb gains an anchor note naming the ladder, and
+  heb:rab and heb:med gain notes saying why they stay unbanded.
+  Anglo-Norman: new stage xno:law Law French [1485, 1733], ord 10,
+  the technical language of English law from the printed Year Books
+  to the Proceedings in Courts of Justice Act (in force 1733), after
+  Baker, Manual of Law French; the xno band widens from [1066, 1500]
+  to [1066, 1733] to contain it. Census: stages 307 → 308, varieties
+  76 → 77.
+
 - 2026-12-28, codemap ukr → uk: the 639-2/3 spelling of the
   two-letter Ukrainian anchor (the rus → ru shape), for Ukrainian
   translations held under ukr. Census: codemap rows 428 → 429.
