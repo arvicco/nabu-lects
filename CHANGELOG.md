@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- 2026-12-30, cher Cherokee added to the scripts table: ISO 15924
+  Cher (445), Unicode U+13A0–13FF with the small letters of Unicode
+  8.0 (U+AB70–ABBF, U+13F8–13FD). Minted for the Cherokee New
+  Testament of 1860, the first text held in the syllabary; the chr
+  anchor already names the script.
+
 - 2026-12-28, the Telugu ladder's band overlap mended, Second Temple
   Hebrew, and Law French. Telugu: te:cls Classical Telugu, a stage
   banded [1000, 1850] that overlapped both te:old [575, 1100] and
