@@ -57,6 +57,8 @@ map:
   oss:     os
   hau:     ha
   tur:     tr   # 2026-12-24, with the tr anchor
+  hin:     hi   # 2027-01-02, with the Hindustani anchors
+  urd:     ur
   # North Sámi is the one anchor the registry keys on its 639-3 code
   # (sme, carrying wikt: se); the 639-1 spelling, which Wiktionary uses
   # as its language code, folds onto it (2026-12-24)
@@ -594,6 +596,11 @@ map:
   fur-old: fur:old    # Old Friulian (2027-01-02)
   lmo-old: lmo:old    # Old Lombard
   lij-old: lij:old    # Old Ligurian, alias Old Genoese
+  # Wiktionary's Old Hindi (a full language code, the proto-language of
+  # the Western Hindi family) and its etymology-only Middle Hindi (the
+  # proto-language of Hindustani, inc-hnd) — read 2027-01-02
+  inc-ohi: "inc-hiw:old"
+  hi-mid:  inc-hnd
   tpw-lga: yrl:lga    # Língua Geral Amazônica, Nheengatu's colonial stage
   tpw-lgp: tpn/lgp    # Língua Geral Paulista, a variety of Old Tupi
   # The 2026-12-26 package: Wiktionary codes onto the nodes minted for the

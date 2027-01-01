@@ -6876,6 +6876,68 @@ anchors:
     stages:
       pro: {name: Proto-Indo-Aryan, mode: reconstructed, ord: 5, wikt: inc-pro}
 
+  inc-cen:
+    name: Central Indo-Aryan
+    kind: family
+    parent: inc
+    note: "Wiktionary family inc-cen (Central Indo-Aryan, parent inc;
+           Module:families/data read 2027-01-02), the Central
+           (Madhya, Hindi) zone of the New Indo-Aryan languages in the
+           zonal grouping that follows Masica (The Indo-Aryan
+           Languages, 1991): Western Hindi and, in Wiktionary's tree,
+           Eastern Hindi and the Bhil languages. The zones are areal-genealogical
+           groupings rather than settled clades, and the trees differ
+           on the membership: Glottolog 5.4 keeps a Central zone
+           (indo1322) that holds Western Hindi with Romani and Domari,
+           and files Eastern Hindi (east2726) outside it under
+           Shaurasenic — so no Glottocode is claimed, and Awadhi (awa)
+           keeps its edge to inc. Wiktionary names Śaurasenī
+           Apabhraṃśa (inc-asa) as the group's ancestor; no Apabhraṃśa
+           node is minted here (the psu note keeps the Śaurasenī
+           descent in prose), so the edge is inc. Members here:
+           inc-hiw"
+
+  inc-hiw:
+    name: Western Hindi
+    kind: family
+    parent: inc-cen
+    glottocode: west2812
+    note: "Wiktionary family inc-hiw (Western Hindi, parent inc-cen,
+           proto-language inc-ohi Old Hindi); Glottolog west2812, with
+           Braj, Bundeli, Haryanvi, Kanauji and Hindustani (Glottolog
+           5.4, read 2027-01-02). The Indo-Aryan languages of the
+           western Hindi belt around Delhi and Agra, whose Delhi-region
+           member, Khari Boli, is the base of Hindustani. Old Hindi, the attested common stage the
+           Wiktionary tree sets at the head of the group, is the stage
+           below. Members here: inc-hnd (from the stage) and bra"
+    stages:
+      old: {name: Old Hindi, band: [1200, 1500], ord: 10, wikt: inc-ohi,
+            band_note: "the registry's approximate seams for the 13th to
+                        the 15th c., the Hindavi of the Delhi Sultanate;
+                        no outside scheme fixes them, and the record's
+                        lower edge is blurred by later transmission",
+            note: "Hindavi (Hindui), the vernacular of Delhi and the
+                   Doab under the Sultanate, before Braj, Hindustani and
+                   the other members part: phrases and verses cited
+                   in Persian Sufi writings, the Hindavi
+                   verse attributed to Amir Khusrau (1253–1325), most
+                   of it transmitted only in much later sources, and
+                   the early bhakti and Nath verse, likewise known from
+                   later manuscripts. Written in Perso-Arabic and in
+                   Devanagari (Wiktionary's inc-ohi takes both).
+                   Attested, not reconstructed: it is the stage under
+                   which Wiktionary files the Old Hindi etymons of
+                   Hindi, Urdu and Braj words. Its record is thin and
+                   disputed in attribution — the names Hindi and Hindvi
+                   are what Rai (A House Divided: The Origin and
+                   Development of Hindi/Hindavi, 1984) and Faruqi
+                   (Early Urdu Literary Culture and History, 2001) both
+                   find the language called by — and the stage is
+                   minted as the ladder's lowest attested rung, ahead
+                   of a consumer that dates a text into it. Old Awadhi
+                   (Wiktionary inc-oaw: Maulana Daud's Candāyan) is
+                   Eastern Hindi and outside it"}
+
   # ── The Indo-Iranian comparative wing (StarLing LEXSTAT, 2026-10-01) ──
   # The IE package's dardet/indet/iranet etymology shelves key their
   # proto-entries to inc-dar-pro / inc-pro / ira-pro; the ira and
@@ -7138,15 +7200,168 @@ anchors:
 
   bra:
     name: Braj
-    parent: inc
+    parent: inc-hiw
     note: "Western Hindi; the dominant literary language of early modern
-           North India (Krishna bhakti poetry, 15th-19th c.)"
+           North India (Krishna bhakti poetry, 15th-19th c.). Parent
+           inc-hiw Western Hindi since 2027-01-02 (Wiktionary's family
+           for bra; Glottolog west2812); until then inc directly"
 
   awa:
     name: Awadhi
     parent: inc
     note: "Eastern Hindi; the language of Tulsidas's Ramcaritmanas and
            Jayasi's Padmavat (16th c.)"
+
+  inc-hnd:
+    name: Hindustani
+    kind: family
+    parent: "inc-hiw:old"
+    glottocode: hind1270
+    note: "Hindustani (Hindi–Urdu): Wiktionary family inc-hnd (aliases
+           Hindi-Urdu; parent inc-hiw; proto-language hi-mid, 'Middle
+           Hindi', whose ancestor is inc-ohi); Glottolog hind1270, the
+           node holding Hindi and Urdu. No ISO 639 code names the whole
+           (hin and urd are individual languages). One language on its
+           Khari Boli base with two written standards — Hindi in
+           Devanagari drawing on Sanskrit for its learned vocabulary,
+           Urdu in Perso-Arabic script drawing on Persian and Arabic —
+           mutually intelligible in speech and sharing grammar and
+           everyday vocabulary. Whether they are one language or two is
+           itself contested and political: Rai (1984) traces a common
+           Hindi/Hindavi that the Persianized literary register of the
+           18th c. and the politics of the 19th divided; Faruqi (2001) reads the same early
+           record as the history of Urdu, under the older names Hindi,
+           Hindvi, Dehlavi, Gujri, Dakani and Rekhta (the name Urdu for
+           the language is not met before the last quarter of the 18th
+           c.); Shackle and Snell (Hindi and Urdu since 1800: A Common
+           Reader, 1990) treat the two as one reading field. The
+           registry takes the pluricentric shape of no → nb/nn, not
+           that of sr/hr: the premodern record here is one lineage
+           under shared names, so the common node carries it and the
+           standards hang from it as the anchors hi and ur, the
+           division recorded in prose, never as a claim that one
+           descends from the other. Kept as a family, the two trees'
+           reading, and read as its root lineage (the README): a text
+           claiming inc-hnd claims the undivided language — the
+           Hindavi of the 16th and 17th c. that neither standard
+           owns. Descent: from the attested Old Hindi stage of Western
+           Hindi (inc-hiw:old, the non → gmq:run rule), as Wiktionary's
+           hi-mid → inc-ohi states. Members: hi, ur, dcc"
+
+  hi:
+    name: Hindi
+    parent: inc-hnd
+    glottocode: hind1269
+    band: [1800, null]
+    band_note: "opened by the Khari Boli prose written for Fort William
+                College, Calcutta (founded 1800) — Lallū Lāl's Prem
+                Sāgar its Hindi monument — the conventional start of the
+                modern standard and of Shackle and Snell's reader; open —
+                a living standard. Hindi writing before 1800 is Old
+                Hindi (inc-hiw:old), the undivided language (inc-hnd) or
+                Braj and Awadhi"
+    note: "ISO 639-1 hi / 639-2/3 hin (individual, living); Wiktionary
+           hi (family inc-hnd); Glottolog hind1269, whose dialect nodes
+           include Khari Boli, Literary Hindi, Rekhta and Dakhini.
+           Modern Standard Hindi: the Khari Boli of the Delhi region
+           written in Devanagari, its learned vocabulary from Sanskrit.
+           It became the prose standard in the 19th c. — the Fort
+           William College texts, then Bhāratendu Hariścandra's
+           generation — and displaced Braj as the language of Hindi
+           verse in the early 20th; the 1900 order admitting Devanagari
+           beside the Persian script in the courts of the North-Western
+           Provinces and Oudh marks the public side of its separation
+           from Urdu; the Constitution of India (1950, art. 343) makes
+           Hindi in Devanagari the official language of the Union.
+           Stages: none minted — the field names no closed period
+           inside the modern standard; the earlier Hindi literary
+           languages are the separate anchors bra and awa, whose
+           literatures Hindi literary history counts as its own. See
+           inc-hnd for the Hindi–Urdu question. Consumer: none held
+           under hin yet; Platts's dictionary (see ur) gives the
+           Devanagari spelling of its entries but is held as Urdu"
+
+  ur:
+    name: Urdu
+    parent: inc-hnd
+    glottocode: urdu1245
+    band: [1700, null]
+    band_note: "opened by the Rekhta poetry of Delhi that followed
+                Wali's ghazals there (his visit traditionally 1700); the
+                Dakhini literature before it is dcc; open — a living
+                standard"
+    note: "ISO 639-1 ur / 639-2/3 urd (individual, living); Wiktionary
+           ur (family inc-hnd); Glottolog urdu1245. The Perso-Arabic-
+           script standard of Hindustani, its learned vocabulary from
+           Persian and Arabic; the literary line of the ghazal and the
+           masnavi from the Rekhta poets of 18th-c. Delhi and Lucknow
+           (the stage below), then the prose of Fort William College
+           (Mir Amman's Bāgh o Bahār) and of the reformers of the later
+           19th c. Urdu replaced Persian as a language of the courts in
+           the North-West in 1837; it is the national language of
+           Pakistan (Constitution of 1973, art. 251) and one of the
+           scheduled languages of India. The name: not met for the
+           language before the last quarter of the 18th c.; it first
+           names the city and the court (Faruqi 2001). See inc-hnd for
+           the Hindi–Urdu question. Consumer: Platts, A Dictionary of
+           Urdū, Classical Hindī, and English (London, 1884), the
+           standard historical dictionary of the language, previously
+           on the bare code urd"
+    stages:
+      cls: {name: Classical Urdu (Rekhta), band: [1700, 1900], ord: 10,
+            band_note: "approximate — the 18th and 19th c.: from Wali's
+                        Delhi ghazals to the close of the classical
+                        ghazal, before the modernist criticism of Hali's
+                        Muqaddama-e Shi'r-o-Shā'irī (1893) and the
+                        print standard of the 20th c.",
+            note: "the literary language the poets themselves called
+                   rekhta ('mixed'), the Persian-patterned poetry of
+                   the later Mughal capital and of the courts of
+                   Lucknow and Rampur: Wali (d. 1707), whose Dakhini-
+                   rooted ghazals made the vernacular a medium of
+                   poetry in Delhi, then Mir Taqi Mir, Sauda, Dard,
+                   Mushafi, Nasikh, Zauq, Momin and Ghalib, whose verse
+                   still names its language rekhta. Faruqi (2001) gives
+                   its history as Urdu's; Rai (1984) reads the same
+                   Persianization as the point where Urdu parts from a
+                   common Hindi/Hindavi — the stage sits on ur, the
+                   standard that claims it, either way. No ISO 639-3 or
+                   Wiktionary code (Glottolog's Rekhta, rekh1239, is a
+                   dialect node under Hindi). Consumer: the classical
+                   Urdu vocabulary of Platts (1884), which a consumer
+                   may stage per entry"}
+
+  dcc:
+    name: Dakhini
+    parent: inc-hnd
+    band: [1350, null]
+    band_note: "approximate: from the Delhi speech the Sultanate's
+                campaigns and Muhammad bin Tughluq's move of the capital
+                to Daulatabad (1327) brought south, written from the
+                Bahmani era (the Sultanate founded 1347); open — the
+                spoken Dakhini of the Deccan is living"
+    note: "ISO 639-3 dcc 'Deccan' (individual, living); Wiktionary dcc
+           'Deccani', family inc-hnd (Wiktionary gives ur as its
+           ancestor — not followed: the Dakhini record is older than
+           the Urdu standard); Glottolog keeps two dialect nodes, Dakhini
+           under Hindi (dakh1243) and Dakhini under Urdu (dakh1244), so
+           no Glottocode is claimed. The southern line of Hindustani,
+           carried from Delhi to the Deccan in the 14th c.: a literary
+           language of the Deccan sultanates — Fakhruddin Nizami's
+           masnavi Kadam Rao Padam Rao of the Bahmani era, the oldest
+           surviving manuscript of the language; at Golconda Muhammad
+           Quli Qutb Shah's kulliyat and Wajhi's Sab Ras; at Bijapur
+           Hashmi and Nusrati — whose patronage ended with Aurangzeb's
+           conquest of Bijapur (1686) and Golconda (1687), after which
+           the Rekhta of the north took over its poetry while the
+           spoken language lived on. An anchor, not a stage of ur: a
+           regional line that runs beside the northern Hindavi and
+           Rekhta (the hr/kaj reasoning, here with an individual ISO
+           code and a living speech community behind it). Stages: none
+           minted — the literary Dakhini of the sultanates is the
+           anchor's record until a consumer dates a Dakhini text. Candidate
+           consumer: the Dakhini-labelled words of Platts (1884), which
+           stay on ur as usage marks"
 
   # ── The Southeast Asian wing (v1.6.0) ──────────────────────────────────
   # Seven language anchors from one consuming wave — the DHARMA epigraphic

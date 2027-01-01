@@ -2,6 +2,32 @@
 
 ## Unreleased
 
+- 2027-01-02, Hindi and Urdu with the Hindustani ladder. New
+  families inc-cen Central Indo-Aryan (under inc; no Glottocode, the
+  trees' scopes differ) and inc-hiw Western Hindi (west2812) with the
+  attested stage inc-hiw:old Old Hindi [1200, 1500], the Hindavi of
+  the Delhi Sultanate (Wiktionary inc-ohi). New family inc-hnd
+  Hindustani (hind1270; Wiktionary inc-hnd) from inc-hiw:old, the
+  common lineage whose two written standards are the new anchors hi
+  Hindi (hind1269) [1800, open] and ur Urdu (urdu1245) [1700, open]
+  — the no → nb/nn shape, not sr/hr, because the premodern record is
+  one lineage under shared names. ur gains ur:cls Classical Urdu
+  (Rekhta) [1700, 1900]. New anchor dcc Dakhini [1350, open] from
+  inc-hnd, the literary language of the Deccan sultanates and the
+  living speech of the Deccan. Notes rest on Masica (1991), Rai, A
+  House Divided (1984), Faruqi, Early Urdu Literary Culture and
+  History (2001), and Shackle and Snell, Hindi and Urdu since 1800
+  (1990), and state the Hindi–Urdu division as contested. bra is
+  re-parented from inc onto inc-hiw. Minted for Platts's Dictionary
+  of Urdū, Classical Hindī, and English (1884), which carried a bare
+  urd. Codemap: hin → hi, urd → ur, inc-ohi → inc-hiw:old, hi-mid →
+  inc-hnd (Wiktionary modules read 2027-01-02). Not minted: an
+  Apabhraṃśa node (Wiktionary inc-apa, inc-asa); Eastern Hindi and
+  Old Awadhi (awa keeps its inc edge: Glottolog files Eastern Hindi
+  outside its Central zone); stages inside modern Hindi or Urdu;
+  Bundeli, Haryanvi and Kanauji. Census: anchors 566 → 572, stages
+  314 → 316, codemap rows 432 → 436.
+
 - 2027-01-02, Friulian, Lombard and Ligurian with their medieval
   stages, and the Gallo-Italic family. New family roa-git Gallo-Italic
   (gall1279; Wiktionary roa-git) under roa, the flat Romance edge. New
