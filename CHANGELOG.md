@@ -2,6 +2,23 @@
 
 ## Unreleased
 
+- 2027-01-02, the Danish ladder completed. New stage da:early Early
+  Modern Danish [1525, 1700], ord 20: ældre nydansk, the written
+  Danish of the Reformation and of the Danish–Norwegian union's
+  chancery (Christiern Pedersen; the Bible of Christian III, 1550),
+  opened at Brøndum-Nielsen's 1525 close of Old Danish so that it
+  meets da:old with no gap and closed at the conventional 1700 start
+  of yngre nydansk, the bare anchor's open end. Minted for the
+  Diplomatarium Norvegicum, whose letters dated wholly after 1525
+  (some 4,900 of 19,113) include the Danish letters of Norway, and
+  for Kalkar's dictionary of Danish 1300–1700. New stage da:run
+  Runic Danish [800, 1100], ord 5: runedansk, Brøndum-Nielsen's
+  first sub-period, the sv:run shape — the ladder's missing lowest
+  rung, minted ahead of a consumer that tags Danish inscriptions
+  apart from non. da gains its Glottocode (dani1285) and an anchor
+  note naming the ladder; the da:old band note points to da:run.
+  Census: stages 309 → 311.
+
 - 2027-01-01, the Karaim ladder and varieties. New stage kdr:mid
   Middle Karaim [1648, 1917], ord 20: the Hebrew-script Karaim of the
   manuscript age, above all the Bible translations, from the oldest

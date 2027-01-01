@@ -5877,16 +5877,72 @@ anchors:
   da:
     name: Danish
     parent: non
-    note: "parent is the undivided Old Norse anchor (the isl/sv
-           precedent; the East Norse fork stays unsplit per the sv
-           note). Modern Danish (from ~1525) is the bare anchor's
-           open end."
+    glottocode: dani1285
+    note: "ISO 639-1 da (639-2/3 dan aliases here); Glottolog dani1285
+           (South Scandinavian); Wiktionary da, family gmq-eas East
+           Scandinavian, ancestor gmq-oda Old Danish. Parent is the
+           undivided Old Norse anchor (the isl/sv precedent; the East
+           Norse fork stays unsplit per the sv note). The ladder follows
+           Danish philology's periods: runedansk (800–1100, da:run),
+           gammeldansk (1100–1525, da:old — Brøndum-Nielsen's Early and
+           Late Middle Danish, whose close at 1525 is also his opening
+           of Modern Danish), ældre nydansk (the early 16th c. to about
+           1700, da:early) and yngre nydansk from 1700, the bare
+           anchor's open end (the nydansk division as da.wikipedia's
+           'Dansk (sprog)' gives it). Danish was also the written language of Norway
+           from the Reformation to 1814 (see no and nb): a Danish
+           letter written in Norway in those centuries is da, not no"
     stages:
+      run: {name: Runic Danish, band: [800, 1100], ord: 5,
+            band_note: "runedansk by Danish philological convention —
+                        Brøndum-Nielsen's first sub-period of Old Danish,
+                        800–1100; approximate; adjacent to da:old with
+                        no gap",
+            note: "the Younger Futhark inscriptional language of the
+                   Danish realm — the rune stones of Jutland, the
+                   islands and Scania, the two Jelling stones of Gorm
+                   and Harald (10th c.) among them — edited as a corpus
+                   in Danmarks Runeindskrifter (Jacobsen and Moltke,
+                   1941–42), whose DR numbers are the signa the runic
+                   databases still use. Taken as da's earliest attested
+                   stage, the sv:run shape: it bands the inscriptions
+                   by date without re-parenting, and gmq:run keeps the
+                   Elder Futhark span below 800. No ISO 639-3 or
+                   Wiktionary code of its own (Wiktionary's gmq-oda
+                   takes runic script as well as Latin). Candidate
+                   consumer: the Danish-signum inscriptions of a held
+                   runic-text database, which carry non today"}
       old: {name: Old Danish, band: [1100, 1525], ord: 10, wikt: gmq-oda,
             band_note: "Brøndum-Nielsen's gammeldansk — Early and Late
                         Middle Danish (1100–1350–1525) folded into one
                         stage, the sv:old mold; the runic-Danish record
-                        (800–1100) stays under non/gmq:run"}
+                        (800–1100) is da:run"}
+      early: {name: Early Modern Danish, band: [1525, 1700], ord: 20,
+              band_note: "ældre nydansk by Danish philological
+                          convention, from the early 16th c. to about
+                          1700, where yngre nydansk begins; opened at
+                          1525, Brøndum-Nielsen's close of Old Danish
+                          and the registry's seam with da:old, so the
+                          two stages meet with no gap; approximate",
+              note: "the written Danish of the Reformation and the
+                     absolutist state: Christiern Pedersen's
+                     translations and the Bible of Christian III
+                     (1550), whose spelling became the working norm of
+                     printed Danish; the chancery language of the
+                     Danish–Norwegian union, in which Norway's letters,
+                     charters and court records were written after the
+                     Reformation (the no:mid note). The stage
+                     corresponds to ældre nydansk, which later writing
+                     on Danish dates from the beginning of the 16th c.
+                     to c. 1700. No
+                     ISO 639-3 or Wiktionary code. Consumers: the
+                     Diplomatarium Norvegicum, whose letters dated
+                     wholly after 1525 (some 4,900 of the 19,113
+                     listed, in all languages) include the Danish
+                     letters of Norway, previously on bare da; and
+                     Kalkar's Ordbog til det ældre danske Sprog, whose
+                     stated span (1300–1700) this stage and da:old
+                     together cover"}
 
   ara:
     name: Arabic
