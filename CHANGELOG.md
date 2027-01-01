@@ -2,6 +2,21 @@
 
 ## Unreleased
 
+- 2027-01-01, the Karaim ladder and varieties. New stage kdr:mid
+  Middle Karaim [1648, 1917], ord 20: the Hebrew-script Karaim of the
+  manuscript age, above all the Bible translations, from the oldest
+  known manuscript (JSul.III.02, 1648–1687) to the 1917 close the
+  Uppsala Middle Turkic database sets for Middle Turkic under Russian
+  control, after Németh, Middle Western Karaim (2020); the upper seam
+  is the database's and stays approximate. New varieties kdr/east,
+  kdr/nw and kdr/sw (Eastern, North-Western and South-Western
+  Karaim), the labels the same database gives each text; no IANA
+  variant subtags exist for them, so the tags are the registry's own.
+  The kdr anchor note, which held the stage and the varieties back
+  until a consumer tagged them, now names both. Minted for the
+  database's twelve Karaim Bible texts of 1648–c. 1900. Census:
+  stages 308 → 309, varieties 77 → 80.
+
 - 2026-12-30, cher Cherokee added to the scripts table: ISO 15924
   Cher (445), Unicode U+13A0–13FF with the small letters of Unicode
   8.0 (U+AB70–ABBF, U+13F8–13FD). Minted for the Cherokee New
