@@ -2,6 +2,30 @@
 
 ## Unreleased
 
+- 2027-01-02, Friulian, Lombard and Ligurian with their medieval
+  stages, and the Gallo-Italic family. New family roa-git Gallo-Italic
+  (gall1279; Wiktionary roa-git) under roa, the flat Romance edge. New
+  anchors lmo Lombard (lomb1257) and lij Ligurian (ligu1248) under
+  roa-git, with lmo:old Old Lombard [1200, 1500] (Bonvesin da la Riva;
+  Barsegapè's Sermone, 1274; Contini's editions) and lij:old Old
+  Ligurian [1190, 1500] (Raimbaut de Vaqueiras's contrasto, before
+  1194; the Anonimo Genovese, 1283–84 to after 1311; Toso 1999). New
+  anchor fur Friulian (friu1240) under roa with fur:old Old Friulian
+  [1150, 1500] (the 13th–15th-c. records of Cividale, Udine and
+  Gemona; Piruç myò doç inculurit, c. 1380; Joppi 1878; Vicario's
+  Documenti friulani delle origini). Rhaeto-Romance is not minted:
+  Ascoli's unity (1873) has been disputed since Battisti, Glottolog
+  5.4 files Friulian under Italian Romance, and no held source
+  reconstructs the group; the fur note records both readings. Minted
+  for Italian Wikisource's medieval pages in the three languages
+  (29 Friulian, 14 Lombard, 94 Genoese), which carry bare codes
+  today; the etymology desk already holds all three. Codemap:
+  Wiktionary's etymology-only fur-old, lmo-old and lij-old onto the
+  new stages (Module:etymology_languages/data, read 2027-01-02). Not
+  minted: Piedmontese and Emilian-Romagnol (no consumer); a stage of
+  Italian after it:old. Census: anchors 562 → 566, stages 311 → 314,
+  codemap rows 429 → 432.
+
 - 2027-01-02, the Danish ladder completed. New stage da:early Early
   Modern Danish [1525, 1700], ord 20: ældre nydansk, the written
   Danish of the Reformation and of the Danish–Norwegian union's

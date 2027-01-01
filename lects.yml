@@ -821,6 +821,160 @@ anchors:
                    (z, ç, and x for the voiced one). Reference: Stussi
                    (1965); Ferguson (2007)"}
 
+  roa-git:
+    name: Gallo-Italic
+    kind: family
+    parent: roa
+    glottocode: gall1279
+    note: "Wiktionary family roa-git (Gallo-Italic; aliases
+           Gallo-Italian, Cisalpine), under Gallo-Romance in Wiktionary's
+           tree; Glottolog Gallo-Italian (gall1279), under Northwestern
+           Shifted Romance, Western Romance and Italo-Western Romance
+           (Glottolog 5.4, read 2027-01-02). The Romance languages of
+           northern Italy west and south of the Venetian area —
+           Piedmontese, Lombard, Ligurian and Emilian-Romagnol — which
+           both trees group together and set apart from Venetian (see
+           vec, which stays on roa). None of the intermediates above
+           the group is coded here, so the edge is the flat roa the
+           other Romance anchors take. No proto stage: no held source
+           reconstructs a Gallo-Italic ancestor. Members here: lmo,
+           lij; Piedmontese (pms) and Emilian-Romagnol stay unminted
+           until a consumer holds them"
+
+  lmo:
+    name: Lombard
+    parent: roa-git
+    glottocode: lomb1257
+    band: [1200, null]
+    band_note: "the written record: the Lombard verse of the 13th c.
+                (Pietro da Barsegapè's Sermone, begun 1274; Bonvesin da
+                la Riva) opens it; approximate; the language is living"
+    note: "ISO 639-3 lmo (individual, living); Wiktionary lmo, family
+           roa-git, ancestor lmo-old; Glottolog lomb1257, under
+           Piemontese-Lombard in Gallo-Italian. The Gallo-Italic
+           language of Lombardy and of Italian Switzerland (Ticino),
+           Milanese its best-known literary variety. Periodization: the
+           lombardo antico of the 13th–15th-c. texts, staged below, then
+           the dialect literature of Milan from the 17th c. (Carlo Maria
+           Maggi) and the 19th (Carlo Porta), the bare anchor's open
+           end. Consumers: Italian Wikisource's medieval Lombard pages
+           (14, Bonvesin's verse among them), previously on bare lmo,
+           and the etymology desk's reflex edges"
+    stages:
+      old: {name: Old Lombard, band: [1200, 1500], ord: 10, wikt: lmo-old,
+            band_note: "lombardo antico as the editors of the early
+                        texts delimit it: the 13th c. to the end of the
+                        15th, the Old Venetian (vec:old) grid;
+                        approximate",
+            note: "the Lombard of the 13th–15th-c. texts: Bonvesin da la
+                   Riva (Milan, before 1250–1313/15) — the Libro delle
+                   Tre Scritture (1274, the one firm date of his
+                   vernacular works), the De quinquaginta curialitatibus
+                   ad mensam and the disputationes (of the months, of
+                   the rose and the violet, of the fly and the ant) —
+                   and Pietro da Barsegapè's Sermone (begun 1274).
+                   Whether this is a Lombard literary koine or Milanese
+                   with a predominant local component is debated:
+                   Contini, who edited both (Le opere volgari di
+                   Bonvesin da la Riva, 1941; Poeti del Duecento, 1960),
+                   took the second view. Consumer: Italian Wikisource's
+                   Bonvesin pages, which a consumer dates into it"}
+
+  lij:
+    name: Ligurian
+    parent: roa-git
+    glottocode: ligu1248
+    band: [1190, null]
+    band_note: "the written record: the Genoese woman's stanzas in
+                Raimbaut de Vaqueiras's bilingual contrasto 'Domna, tant
+                vos ai preiada' (c. 1185–1190, before 1194), the
+                earliest written Ligurian, open it; approximate; the
+                language is living"
+    note: "ISO 639-3 lij (individual, living); Wiktionary lij, family
+           roa-git, ancestor lij-old (Old Ligurian, alias Old Genoese);
+           Glottolog ligu1248, in Gallo-Italian. The Gallo-Italic
+           language of Liguria, the Genoese of the city its written
+           koine; outliers in Monaco (Monégasque), in Carloforte and
+           Calasetta on Sardinia (Tabarchino) and at Bonifacio in
+           Corsica. Periodization: genovese antico, staged below — the
+           Anonimo Genovese's verse, the religious prose of the 14th
+           and 15th c. — then the literary language of the 16th and
+           17th c. (Paolo Foglietta, Gian Giacomo Cavalli), the bare
+           anchor's open end. Reference: Toso, La letteratura in
+           genovese, vol. 1 (Recco, 1999). Consumers: Italian
+           Wikisource's medieval Genoese pages (94), previously on bare
+           lij, and the etymology desk's reflex edges"
+    stages:
+      old: {name: Old Ligurian, band: [1190, 1500], ord: 10, wikt: lij-old,
+            band_note: "genovese antico as the editors of the early
+                        texts delimit it: from the first Genoese lines
+                        (c. 1190) to the end of the 15th c.;
+                        approximate",
+            note: "the Genoese of the medieval texts: the Anonimo
+                   Genovese, whose oldest dated poem is of 1283–84 and
+                   who wrote until after 1311 (the Codice Molfino,
+                   found 1821, in the Archivio Storico del Comune di
+                   Genova); the religious prose of the 14th c., the
+                   Vita de san Zoane Batesto among it; and the
+                   15th-c. biblical compendium in Genoese (1465).
+                   Wiktionary calls the stage Old Ligurian, alias Old
+                   Genoese. Reference: Toso (1999). Consumer: Italian
+                   Wikisource's Genoese pages of the 12th–15th c., which
+                   a consumer dates into it; Raimbaut's contrasto is
+                   filed there as Italian and stays on it"}
+
+  fur:
+    name: Friulian
+    parent: roa
+    glottocode: friu1240
+    band: [1150, null]
+    band_note: "the written record, approximate: the first Friulian
+                texts are 13th-c. administrative and commercial acts,
+                written beside Latin; the band opens at 1150 to hold
+                the one Friulian page a consumer dates to the 12th c.;
+                the language is living"
+    note: "ISO 639-3 fur (individual, living); Wiktionary fur, family
+           roa-rhe Rhaeto-Romance, ancestor fur-old; Glottolog
+           friu1240. The Romance language of Friuli in north-eastern
+           Italy. Classification is the open question of the family:
+           Ascoli's Saggi ladini (1873) joined Friulian, Dolomitic Ladin
+           and Romansh as one 'ladino' unity, the Rhaeto-Romance of
+           Gartner (1883) and of Wiktionary's roa-rhe; the unity has
+           been disputed since Battisti (1906–1910) — the questione
+           ladina — and Glottolog 5.4 files Friulian instead under
+           Italian Romance in Italo-Dalmatian (ital1287), with no
+           Rhaeto-Romance node. A disputed grouping with no
+           reconstruction held gets no node here, so the edge is the
+           flat roa (the vec shape). Periodization: the friulano antico
+           of the 13th–15th-c. records, staged below, Cividale their
+           first centre and Udine the later one; then the literary
+           language of the 16th and 17th c. (Ermes di Colloredo,
+           1622–1692), the bare anchor's open end. Reference: Joppi,
+           Testi inediti friulani dei secoli XIV al XIX (Archivio
+           glottologico italiano 4, 1878); Vicario's editions in the
+           series Documenti friulani delle origini (the Quaderni
+           gemonesi del Trecento, 2007–2013). Consumers: Italian
+           Wikisource's Friulian pages of the 12th–15th c. (29),
+           previously on bare fur, and the etymology desk's reflex
+           edges"
+    stages:
+      old: {name: Old Friulian, band: [1150, 1500], ord: 10, wikt: fur-old,
+            band_note: "friulano antico as the editors of the early
+                        texts delimit it, to the end of the 15th c.,
+                        the vec:old grid; opened at the anchor's 1150;
+                        approximate",
+            note: "the Friulian of the medieval records — accounts of
+                   the hospital of Udine (1363) and of the Udine
+                   shoemakers' confraternity (1380–81), administrative notes of a Cividale family
+                   (1413–22), the 14th-c. account books of Gemona's
+                   parish church of Santa Maria, translation exercises
+                   of 1440 — and the first lyric, the ballata
+                   Piruç myò doç inculurit, by an anonymous poet of
+                   Cividale, probably of 1380. Reference: Joppi (1878);
+                   Vicario, Documenti friulani delle origini. Consumer:
+                   Italian Wikisource's medieval Friulian pages, which
+                   a consumer dates into it"}
+
   # ── Greek ──────────────────────────────────────────────────────────────────
 
   grk:
