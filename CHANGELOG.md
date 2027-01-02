@@ -2,6 +2,73 @@
 
 ## Unreleased
 
+- 2027-01-02, Hindi and Urdu with the Hindustani ladder. New
+  families inc-cen Central Indo-Aryan (under inc; no Glottocode, the
+  trees' scopes differ) and inc-hiw Western Hindi (west2812) with the
+  attested stage inc-hiw:old Old Hindi [1200, 1500], the Hindavi of
+  the Delhi Sultanate (Wiktionary inc-ohi). New family inc-hnd
+  Hindustani (hind1270; Wiktionary inc-hnd) from inc-hiw:old, the
+  common lineage whose two written standards are the new anchors hi
+  Hindi (hind1269) [1800, open] and ur Urdu (urdu1245) [1700, open]
+  — the no → nb/nn shape, not sr/hr, because the premodern record is
+  one lineage under shared names. ur gains ur:cls Classical Urdu
+  (Rekhta) [1700, 1900]. New anchor dcc Dakhini [1350, open] from
+  inc-hnd, the literary language of the Deccan sultanates and the
+  living speech of the Deccan. Notes rest on Masica (1991), Rai, A
+  House Divided (1984), Faruqi, Early Urdu Literary Culture and
+  History (2001), and Shackle and Snell, Hindi and Urdu since 1800
+  (1990), and state the Hindi–Urdu division as contested. bra is
+  re-parented from inc onto inc-hiw. Minted for Platts's Dictionary
+  of Urdū, Classical Hindī, and English (1884), which carried a bare
+  urd. Codemap: hin → hi, urd → ur, inc-ohi → inc-hiw:old, hi-mid →
+  inc-hnd (Wiktionary modules read 2027-01-02). Not minted: an
+  Apabhraṃśa node (Wiktionary inc-apa, inc-asa); Eastern Hindi and
+  Old Awadhi (awa keeps its inc edge: Glottolog files Eastern Hindi
+  outside its Central zone); stages inside modern Hindi or Urdu;
+  Bundeli, Haryanvi and Kanauji. Census: anchors 566 → 572, stages
+  314 → 316, codemap rows 432 → 436.
+
+- 2027-01-02, Friulian, Lombard and Ligurian with their medieval
+  stages, and the Gallo-Italic family. New family roa-git Gallo-Italic
+  (gall1279; Wiktionary roa-git) under roa, the flat Romance edge. New
+  anchors lmo Lombard (lomb1257) and lij Ligurian (ligu1248) under
+  roa-git, with lmo:old Old Lombard [1200, 1500] (Bonvesin da la Riva;
+  Barsegapè's Sermone, 1274; Contini's editions) and lij:old Old
+  Ligurian [1190, 1500] (Raimbaut de Vaqueiras's contrasto, before
+  1194; the Anonimo Genovese, 1283–84 to after 1311; Toso 1999). New
+  anchor fur Friulian (friu1240) under roa with fur:old Old Friulian
+  [1150, 1500] (the 13th–15th-c. records of Cividale, Udine and
+  Gemona; Piruç myò doç inculurit, c. 1380; Joppi 1878; Vicario's
+  Documenti friulani delle origini). Rhaeto-Romance is not minted:
+  Ascoli's unity (1873) has been disputed since Battisti, Glottolog
+  5.4 files Friulian under Italian Romance, and no held source
+  reconstructs the group; the fur note records both readings. Minted
+  for Italian Wikisource's medieval pages in the three languages
+  (29 Friulian, 14 Lombard, 94 Genoese), which carry bare codes
+  today; the etymology desk already holds all three. Codemap:
+  Wiktionary's etymology-only fur-old, lmo-old and lij-old onto the
+  new stages (Module:etymology_languages/data, read 2027-01-02). Not
+  minted: Piedmontese and Emilian-Romagnol (no consumer); a stage of
+  Italian after it:old. Census: anchors 562 → 566, stages 311 → 314,
+  codemap rows 429 → 432.
+
+- 2027-01-02, the Danish ladder completed. New stage da:early Early
+  Modern Danish [1525, 1700], ord 20: ældre nydansk, the written
+  Danish of the Reformation and of the Danish–Norwegian union's
+  chancery (Christiern Pedersen; the Bible of Christian III, 1550),
+  opened at Brøndum-Nielsen's 1525 close of Old Danish so that it
+  meets da:old with no gap and closed at the conventional 1700 start
+  of yngre nydansk, the bare anchor's open end. Minted for the
+  Diplomatarium Norvegicum, whose letters dated wholly after 1525
+  (some 4,900 of 19,113) include the Danish letters of Norway, and
+  for Kalkar's dictionary of Danish 1300–1700. New stage da:run
+  Runic Danish [800, 1100], ord 5: runedansk, Brøndum-Nielsen's
+  first sub-period, the sv:run shape — the ladder's missing lowest
+  rung, minted ahead of a consumer that tags Danish inscriptions
+  apart from non. da gains its Glottocode (dani1285) and an anchor
+  note naming the ladder; the da:old band note points to da:run.
+  Census: stages 309 → 311.
+
 - 2027-01-01, the Karaim ladder and varieties. New stage kdr:mid
   Middle Karaim [1648, 1917], ord 20: the Hebrew-script Karaim of the
   manuscript age, above all the Bible translations, from the oldest

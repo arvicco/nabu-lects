@@ -821,6 +821,160 @@ anchors:
                    (z, ç, and x for the voiced one). Reference: Stussi
                    (1965); Ferguson (2007)"}
 
+  roa-git:
+    name: Gallo-Italic
+    kind: family
+    parent: roa
+    glottocode: gall1279
+    note: "Wiktionary family roa-git (Gallo-Italic; aliases
+           Gallo-Italian, Cisalpine), under Gallo-Romance in Wiktionary's
+           tree; Glottolog Gallo-Italian (gall1279), under Northwestern
+           Shifted Romance, Western Romance and Italo-Western Romance
+           (Glottolog 5.4, read 2027-01-02). The Romance languages of
+           northern Italy west and south of the Venetian area —
+           Piedmontese, Lombard, Ligurian and Emilian-Romagnol — which
+           both trees group together and set apart from Venetian (see
+           vec, which stays on roa). None of the intermediates above
+           the group is coded here, so the edge is the flat roa the
+           other Romance anchors take. No proto stage: no held source
+           reconstructs a Gallo-Italic ancestor. Members here: lmo,
+           lij; Piedmontese (pms) and Emilian-Romagnol stay unminted
+           until a consumer holds them"
+
+  lmo:
+    name: Lombard
+    parent: roa-git
+    glottocode: lomb1257
+    band: [1200, null]
+    band_note: "the written record: the Lombard verse of the 13th c.
+                (Pietro da Barsegapè's Sermone, begun 1274; Bonvesin da
+                la Riva) opens it; approximate; the language is living"
+    note: "ISO 639-3 lmo (individual, living); Wiktionary lmo, family
+           roa-git, ancestor lmo-old; Glottolog lomb1257, under
+           Piemontese-Lombard in Gallo-Italian. The Gallo-Italic
+           language of Lombardy and of Italian Switzerland (Ticino),
+           Milanese its best-known literary variety. Periodization: the
+           lombardo antico of the 13th–15th-c. texts, staged below, then
+           the dialect literature of Milan from the 17th c. (Carlo Maria
+           Maggi) and the 19th (Carlo Porta), the bare anchor's open
+           end. Consumers: Italian Wikisource's medieval Lombard pages
+           (14, Bonvesin's verse among them), previously on bare lmo,
+           and the etymology desk's reflex edges"
+    stages:
+      old: {name: Old Lombard, band: [1200, 1500], ord: 10, wikt: lmo-old,
+            band_note: "lombardo antico as the editors of the early
+                        texts delimit it: the 13th c. to the end of the
+                        15th, the Old Venetian (vec:old) grid;
+                        approximate",
+            note: "the Lombard of the 13th–15th-c. texts: Bonvesin da la
+                   Riva (Milan, before 1250–1313/15) — the Libro delle
+                   Tre Scritture (1274, the one firm date of his
+                   vernacular works), the De quinquaginta curialitatibus
+                   ad mensam and the disputationes (of the months, of
+                   the rose and the violet, of the fly and the ant) —
+                   and Pietro da Barsegapè's Sermone (begun 1274).
+                   Whether this is a Lombard literary koine or Milanese
+                   with a predominant local component is debated:
+                   Contini, who edited both (Le opere volgari di
+                   Bonvesin da la Riva, 1941; Poeti del Duecento, 1960),
+                   took the second view. Consumer: Italian Wikisource's
+                   Bonvesin pages, which a consumer dates into it"}
+
+  lij:
+    name: Ligurian
+    parent: roa-git
+    glottocode: ligu1248
+    band: [1190, null]
+    band_note: "the written record: the Genoese woman's stanzas in
+                Raimbaut de Vaqueiras's bilingual contrasto 'Domna, tant
+                vos ai preiada' (c. 1185–1190, before 1194), the
+                earliest written Ligurian, open it; approximate; the
+                language is living"
+    note: "ISO 639-3 lij (individual, living); Wiktionary lij, family
+           roa-git, ancestor lij-old (Old Ligurian, alias Old Genoese);
+           Glottolog ligu1248, in Gallo-Italian. The Gallo-Italic
+           language of Liguria, the Genoese of the city its written
+           koine; outliers in Monaco (Monégasque), in Carloforte and
+           Calasetta on Sardinia (Tabarchino) and at Bonifacio in
+           Corsica. Periodization: genovese antico, staged below — the
+           Anonimo Genovese's verse, the religious prose of the 14th
+           and 15th c. — then the literary language of the 16th and
+           17th c. (Paolo Foglietta, Gian Giacomo Cavalli), the bare
+           anchor's open end. Reference: Toso, La letteratura in
+           genovese, vol. 1 (Recco, 1999). Consumers: Italian
+           Wikisource's medieval Genoese pages (94), previously on bare
+           lij, and the etymology desk's reflex edges"
+    stages:
+      old: {name: Old Ligurian, band: [1190, 1500], ord: 10, wikt: lij-old,
+            band_note: "genovese antico as the editors of the early
+                        texts delimit it: from the first Genoese lines
+                        (c. 1190) to the end of the 15th c.;
+                        approximate",
+            note: "the Genoese of the medieval texts: the Anonimo
+                   Genovese, whose oldest dated poem is of 1283–84 and
+                   who wrote until after 1311 (the Codice Molfino,
+                   found 1821, in the Archivio Storico del Comune di
+                   Genova); the religious prose of the 14th c., the
+                   Vita de san Zoane Batesto among it; and the
+                   15th-c. biblical compendium in Genoese (1465).
+                   Wiktionary calls the stage Old Ligurian, alias Old
+                   Genoese. Reference: Toso (1999). Consumer: Italian
+                   Wikisource's Genoese pages of the 12th–15th c., which
+                   a consumer dates into it; Raimbaut's contrasto is
+                   filed there as Italian and stays on it"}
+
+  fur:
+    name: Friulian
+    parent: roa
+    glottocode: friu1240
+    band: [1150, null]
+    band_note: "the written record, approximate: the first Friulian
+                texts are 13th-c. administrative and commercial acts,
+                written beside Latin; the band opens at 1150 to hold
+                the one Friulian page a consumer dates to the 12th c.;
+                the language is living"
+    note: "ISO 639-3 fur (individual, living); Wiktionary fur, family
+           roa-rhe Rhaeto-Romance, ancestor fur-old; Glottolog
+           friu1240. The Romance language of Friuli in north-eastern
+           Italy. Classification is the open question of the family:
+           Ascoli's Saggi ladini (1873) joined Friulian, Dolomitic Ladin
+           and Romansh as one 'ladino' unity, the Rhaeto-Romance of
+           Gartner (1883) and of Wiktionary's roa-rhe; the unity has
+           been disputed since Battisti (1906–1910) — the questione
+           ladina — and Glottolog 5.4 files Friulian instead under
+           Italian Romance in Italo-Dalmatian (ital1287), with no
+           Rhaeto-Romance node. A disputed grouping with no
+           reconstruction held gets no node here, so the edge is the
+           flat roa (the vec shape). Periodization: the friulano antico
+           of the 13th–15th-c. records, staged below, Cividale their
+           first centre and Udine the later one; then the literary
+           language of the 16th and 17th c. (Ermes di Colloredo,
+           1622–1692), the bare anchor's open end. Reference: Joppi,
+           Testi inediti friulani dei secoli XIV al XIX (Archivio
+           glottologico italiano 4, 1878); Vicario's editions in the
+           series Documenti friulani delle origini (the Quaderni
+           gemonesi del Trecento, 2007–2013). Consumers: Italian
+           Wikisource's Friulian pages of the 12th–15th c. (29),
+           previously on bare fur, and the etymology desk's reflex
+           edges"
+    stages:
+      old: {name: Old Friulian, band: [1150, 1500], ord: 10, wikt: fur-old,
+            band_note: "friulano antico as the editors of the early
+                        texts delimit it, to the end of the 15th c.,
+                        the vec:old grid; opened at the anchor's 1150;
+                        approximate",
+            note: "the Friulian of the medieval records — accounts of
+                   the hospital of Udine (1363) and of the Udine
+                   shoemakers' confraternity (1380–81), administrative notes of a Cividale family
+                   (1413–22), the 14th-c. account books of Gemona's
+                   parish church of Santa Maria, translation exercises
+                   of 1440 — and the first lyric, the ballata
+                   Piruç myò doç inculurit, by an anonymous poet of
+                   Cividale, probably of 1380. Reference: Joppi (1878);
+                   Vicario, Documenti friulani delle origini. Consumer:
+                   Italian Wikisource's medieval Friulian pages, which
+                   a consumer dates into it"}
+
   # ── Greek ──────────────────────────────────────────────────────────────────
 
   grk:
@@ -5877,16 +6031,72 @@ anchors:
   da:
     name: Danish
     parent: non
-    note: "parent is the undivided Old Norse anchor (the isl/sv
-           precedent; the East Norse fork stays unsplit per the sv
-           note). Modern Danish (from ~1525) is the bare anchor's
-           open end."
+    glottocode: dani1285
+    note: "ISO 639-1 da (639-2/3 dan aliases here); Glottolog dani1285
+           (South Scandinavian); Wiktionary da, family gmq-eas East
+           Scandinavian, ancestor gmq-oda Old Danish. Parent is the
+           undivided Old Norse anchor (the isl/sv precedent; the East
+           Norse fork stays unsplit per the sv note). The ladder follows
+           Danish philology's periods: runedansk (800–1100, da:run),
+           gammeldansk (1100–1525, da:old — Brøndum-Nielsen's Early and
+           Late Middle Danish, whose close at 1525 is also his opening
+           of Modern Danish), ældre nydansk (the early 16th c. to about
+           1700, da:early) and yngre nydansk from 1700, the bare
+           anchor's open end (the nydansk division as da.wikipedia's
+           'Dansk (sprog)' gives it). Danish was also the written language of Norway
+           from the Reformation to 1814 (see no and nb): a Danish
+           letter written in Norway in those centuries is da, not no"
     stages:
+      run: {name: Runic Danish, band: [800, 1100], ord: 5,
+            band_note: "runedansk by Danish philological convention —
+                        Brøndum-Nielsen's first sub-period of Old Danish,
+                        800–1100; approximate; adjacent to da:old with
+                        no gap",
+            note: "the Younger Futhark inscriptional language of the
+                   Danish realm — the rune stones of Jutland, the
+                   islands and Scania, the two Jelling stones of Gorm
+                   and Harald (10th c.) among them — edited as a corpus
+                   in Danmarks Runeindskrifter (Jacobsen and Moltke,
+                   1941–42), whose DR numbers are the signa the runic
+                   databases still use. Taken as da's earliest attested
+                   stage, the sv:run shape: it bands the inscriptions
+                   by date without re-parenting, and gmq:run keeps the
+                   Elder Futhark span below 800. No ISO 639-3 or
+                   Wiktionary code of its own (Wiktionary's gmq-oda
+                   takes runic script as well as Latin). Candidate
+                   consumer: the Danish-signum inscriptions of a held
+                   runic-text database, which carry non today"}
       old: {name: Old Danish, band: [1100, 1525], ord: 10, wikt: gmq-oda,
             band_note: "Brøndum-Nielsen's gammeldansk — Early and Late
                         Middle Danish (1100–1350–1525) folded into one
                         stage, the sv:old mold; the runic-Danish record
-                        (800–1100) stays under non/gmq:run"}
+                        (800–1100) is da:run"}
+      early: {name: Early Modern Danish, band: [1525, 1700], ord: 20,
+              band_note: "ældre nydansk by Danish philological
+                          convention, from the early 16th c. to about
+                          1700, where yngre nydansk begins; opened at
+                          1525, Brøndum-Nielsen's close of Old Danish
+                          and the registry's seam with da:old, so the
+                          two stages meet with no gap; approximate",
+              note: "the written Danish of the Reformation and the
+                     absolutist state: Christiern Pedersen's
+                     translations and the Bible of Christian III
+                     (1550), whose spelling became the working norm of
+                     printed Danish; the chancery language of the
+                     Danish–Norwegian union, in which Norway's letters,
+                     charters and court records were written after the
+                     Reformation (the no:mid note). The stage
+                     corresponds to ældre nydansk, which later writing
+                     on Danish dates from the beginning of the 16th c.
+                     to c. 1700. No
+                     ISO 639-3 or Wiktionary code. Consumers: the
+                     Diplomatarium Norvegicum, whose letters dated
+                     wholly after 1525 (some 4,900 of the 19,113
+                     listed, in all languages) include the Danish
+                     letters of Norway, previously on bare da; and
+                     Kalkar's Ordbog til det ældre danske Sprog, whose
+                     stated span (1300–1700) this stage and da:old
+                     together cover"}
 
   ara:
     name: Arabic
@@ -6666,6 +6876,68 @@ anchors:
     stages:
       pro: {name: Proto-Indo-Aryan, mode: reconstructed, ord: 5, wikt: inc-pro}
 
+  inc-cen:
+    name: Central Indo-Aryan
+    kind: family
+    parent: inc
+    note: "Wiktionary family inc-cen (Central Indo-Aryan, parent inc;
+           Module:families/data read 2027-01-02), the Central
+           (Madhya, Hindi) zone of the New Indo-Aryan languages in the
+           zonal grouping that follows Masica (The Indo-Aryan
+           Languages, 1991): Western Hindi and, in Wiktionary's tree,
+           Eastern Hindi and the Bhil languages. The zones are areal-genealogical
+           groupings rather than settled clades, and the trees differ
+           on the membership: Glottolog 5.4 keeps a Central zone
+           (indo1322) that holds Western Hindi with Romani and Domari,
+           and files Eastern Hindi (east2726) outside it under
+           Shaurasenic — so no Glottocode is claimed, and Awadhi (awa)
+           keeps its edge to inc. Wiktionary names Śaurasenī
+           Apabhraṃśa (inc-asa) as the group's ancestor; no Apabhraṃśa
+           node is minted here (the psu note keeps the Śaurasenī
+           descent in prose), so the edge is inc. Members here:
+           inc-hiw"
+
+  inc-hiw:
+    name: Western Hindi
+    kind: family
+    parent: inc-cen
+    glottocode: west2812
+    note: "Wiktionary family inc-hiw (Western Hindi, parent inc-cen,
+           proto-language inc-ohi Old Hindi); Glottolog west2812, with
+           Braj, Bundeli, Haryanvi, Kanauji and Hindustani (Glottolog
+           5.4, read 2027-01-02). The Indo-Aryan languages of the
+           western Hindi belt around Delhi and Agra, whose Delhi-region
+           member, Khari Boli, is the base of Hindustani. Old Hindi, the attested common stage the
+           Wiktionary tree sets at the head of the group, is the stage
+           below. Members here: inc-hnd (from the stage) and bra"
+    stages:
+      old: {name: Old Hindi, band: [1200, 1500], ord: 10, wikt: inc-ohi,
+            band_note: "the registry's approximate seams for the 13th to
+                        the 15th c., the Hindavi of the Delhi Sultanate;
+                        no outside scheme fixes them, and the record's
+                        lower edge is blurred by later transmission",
+            note: "Hindavi (Hindui), the vernacular of Delhi and the
+                   Doab under the Sultanate, before Braj, Hindustani and
+                   the other members part: phrases and verses cited
+                   in Persian Sufi writings, the Hindavi
+                   verse attributed to Amir Khusrau (1253–1325), most
+                   of it transmitted only in much later sources, and
+                   the early bhakti and Nath verse, likewise known from
+                   later manuscripts. Written in Perso-Arabic and in
+                   Devanagari (Wiktionary's inc-ohi takes both).
+                   Attested, not reconstructed: it is the stage under
+                   which Wiktionary files the Old Hindi etymons of
+                   Hindi, Urdu and Braj words. Its record is thin and
+                   disputed in attribution — the names Hindi and Hindvi
+                   are what Rai (A House Divided: The Origin and
+                   Development of Hindi/Hindavi, 1984) and Faruqi
+                   (Early Urdu Literary Culture and History, 2001) both
+                   find the language called by — and the stage is
+                   minted as the ladder's lowest attested rung, ahead
+                   of a consumer that dates a text into it. Old Awadhi
+                   (Wiktionary inc-oaw: Maulana Daud's Candāyan) is
+                   Eastern Hindi and outside it"}
+
   # ── The Indo-Iranian comparative wing (StarLing LEXSTAT, 2026-10-01) ──
   # The IE package's dardet/indet/iranet etymology shelves key their
   # proto-entries to inc-dar-pro / inc-pro / ira-pro; the ira and
@@ -6928,15 +7200,168 @@ anchors:
 
   bra:
     name: Braj
-    parent: inc
+    parent: inc-hiw
     note: "Western Hindi; the dominant literary language of early modern
-           North India (Krishna bhakti poetry, 15th-19th c.)"
+           North India (Krishna bhakti poetry, 15th-19th c.). Parent
+           inc-hiw Western Hindi since 2027-01-02 (Wiktionary's family
+           for bra; Glottolog west2812); until then inc directly"
 
   awa:
     name: Awadhi
     parent: inc
     note: "Eastern Hindi; the language of Tulsidas's Ramcaritmanas and
            Jayasi's Padmavat (16th c.)"
+
+  inc-hnd:
+    name: Hindustani
+    kind: family
+    parent: "inc-hiw:old"
+    glottocode: hind1270
+    note: "Hindustani (Hindi–Urdu): Wiktionary family inc-hnd (aliases
+           Hindi-Urdu; parent inc-hiw; proto-language hi-mid, 'Middle
+           Hindi', whose ancestor is inc-ohi); Glottolog hind1270, the
+           node holding Hindi and Urdu. No ISO 639 code names the whole
+           (hin and urd are individual languages). One language on its
+           Khari Boli base with two written standards — Hindi in
+           Devanagari drawing on Sanskrit for its learned vocabulary,
+           Urdu in Perso-Arabic script drawing on Persian and Arabic —
+           mutually intelligible in speech and sharing grammar and
+           everyday vocabulary. Whether they are one language or two is
+           itself contested and political: Rai (1984) traces a common
+           Hindi/Hindavi that the Persianized literary register of the
+           18th c. and the politics of the 19th divided; Faruqi (2001) reads the same early
+           record as the history of Urdu, under the older names Hindi,
+           Hindvi, Dehlavi, Gujri, Dakani and Rekhta (the name Urdu for
+           the language is not met before the last quarter of the 18th
+           c.); Shackle and Snell (Hindi and Urdu since 1800: A Common
+           Reader, 1990) treat the two as one reading field. The
+           registry takes the pluricentric shape of no → nb/nn, not
+           that of sr/hr: the premodern record here is one lineage
+           under shared names, so the common node carries it and the
+           standards hang from it as the anchors hi and ur, the
+           division recorded in prose, never as a claim that one
+           descends from the other. Kept as a family, the two trees'
+           reading, and read as its root lineage (the README): a text
+           claiming inc-hnd claims the undivided language — the
+           Hindavi of the 16th and 17th c. that neither standard
+           owns. Descent: from the attested Old Hindi stage of Western
+           Hindi (inc-hiw:old, the non → gmq:run rule), as Wiktionary's
+           hi-mid → inc-ohi states. Members: hi, ur, dcc"
+
+  hi:
+    name: Hindi
+    parent: inc-hnd
+    glottocode: hind1269
+    band: [1800, null]
+    band_note: "opened by the Khari Boli prose written for Fort William
+                College, Calcutta (founded 1800) — Lallū Lāl's Prem
+                Sāgar its Hindi monument — the conventional start of the
+                modern standard and of Shackle and Snell's reader; open —
+                a living standard. Hindi writing before 1800 is Old
+                Hindi (inc-hiw:old), the undivided language (inc-hnd) or
+                Braj and Awadhi"
+    note: "ISO 639-1 hi / 639-2/3 hin (individual, living); Wiktionary
+           hi (family inc-hnd); Glottolog hind1269, whose dialect nodes
+           include Khari Boli, Literary Hindi, Rekhta and Dakhini.
+           Modern Standard Hindi: the Khari Boli of the Delhi region
+           written in Devanagari, its learned vocabulary from Sanskrit.
+           It became the prose standard in the 19th c. — the Fort
+           William College texts, then Bhāratendu Hariścandra's
+           generation — and displaced Braj as the language of Hindi
+           verse in the early 20th; the 1900 order admitting Devanagari
+           beside the Persian script in the courts of the North-Western
+           Provinces and Oudh marks the public side of its separation
+           from Urdu; the Constitution of India (1950, art. 343) makes
+           Hindi in Devanagari the official language of the Union.
+           Stages: none minted — the field names no closed period
+           inside the modern standard; the earlier Hindi literary
+           languages are the separate anchors bra and awa, whose
+           literatures Hindi literary history counts as its own. See
+           inc-hnd for the Hindi–Urdu question. Consumer: none held
+           under hin yet; Platts's dictionary (see ur) gives the
+           Devanagari spelling of its entries but is held as Urdu"
+
+  ur:
+    name: Urdu
+    parent: inc-hnd
+    glottocode: urdu1245
+    band: [1700, null]
+    band_note: "opened by the Rekhta poetry of Delhi that followed
+                Wali's ghazals there (his visit traditionally 1700); the
+                Dakhini literature before it is dcc; open — a living
+                standard"
+    note: "ISO 639-1 ur / 639-2/3 urd (individual, living); Wiktionary
+           ur (family inc-hnd); Glottolog urdu1245. The Perso-Arabic-
+           script standard of Hindustani, its learned vocabulary from
+           Persian and Arabic; the literary line of the ghazal and the
+           masnavi from the Rekhta poets of 18th-c. Delhi and Lucknow
+           (the stage below), then the prose of Fort William College
+           (Mir Amman's Bāgh o Bahār) and of the reformers of the later
+           19th c. Urdu replaced Persian as a language of the courts in
+           the North-West in 1837; it is the national language of
+           Pakistan (Constitution of 1973, art. 251) and one of the
+           scheduled languages of India. The name: not met for the
+           language before the last quarter of the 18th c.; it first
+           names the city and the court (Faruqi 2001). See inc-hnd for
+           the Hindi–Urdu question. Consumer: Platts, A Dictionary of
+           Urdū, Classical Hindī, and English (London, 1884), the
+           standard historical dictionary of the language, previously
+           on the bare code urd"
+    stages:
+      cls: {name: Classical Urdu (Rekhta), band: [1700, 1900], ord: 10,
+            band_note: "approximate — the 18th and 19th c.: from Wali's
+                        Delhi ghazals to the close of the classical
+                        ghazal, before the modernist criticism of Hali's
+                        Muqaddama-e Shi'r-o-Shā'irī (1893) and the
+                        print standard of the 20th c.",
+            note: "the literary language the poets themselves called
+                   rekhta ('mixed'), the Persian-patterned poetry of
+                   the later Mughal capital and of the courts of
+                   Lucknow and Rampur: Wali (d. 1707), whose Dakhini-
+                   rooted ghazals made the vernacular a medium of
+                   poetry in Delhi, then Mir Taqi Mir, Sauda, Dard,
+                   Mushafi, Nasikh, Zauq, Momin and Ghalib, whose verse
+                   still names its language rekhta. Faruqi (2001) gives
+                   its history as Urdu's; Rai (1984) reads the same
+                   Persianization as the point where Urdu parts from a
+                   common Hindi/Hindavi — the stage sits on ur, the
+                   standard that claims it, either way. No ISO 639-3 or
+                   Wiktionary code (Glottolog's Rekhta, rekh1239, is a
+                   dialect node under Hindi). Consumer: the classical
+                   Urdu vocabulary of Platts (1884), which a consumer
+                   may stage per entry"}
+
+  dcc:
+    name: Dakhini
+    parent: inc-hnd
+    band: [1350, null]
+    band_note: "approximate: from the Delhi speech the Sultanate's
+                campaigns and Muhammad bin Tughluq's move of the capital
+                to Daulatabad (1327) brought south, written from the
+                Bahmani era (the Sultanate founded 1347); open — the
+                spoken Dakhini of the Deccan is living"
+    note: "ISO 639-3 dcc 'Deccan' (individual, living); Wiktionary dcc
+           'Deccani', family inc-hnd (Wiktionary gives ur as its
+           ancestor — not followed: the Dakhini record is older than
+           the Urdu standard); Glottolog keeps two dialect nodes, Dakhini
+           under Hindi (dakh1243) and Dakhini under Urdu (dakh1244), so
+           no Glottocode is claimed. The southern line of Hindustani,
+           carried from Delhi to the Deccan in the 14th c.: a literary
+           language of the Deccan sultanates — Fakhruddin Nizami's
+           masnavi Kadam Rao Padam Rao of the Bahmani era, the oldest
+           surviving manuscript of the language; at Golconda Muhammad
+           Quli Qutb Shah's kulliyat and Wajhi's Sab Ras; at Bijapur
+           Hashmi and Nusrati — whose patronage ended with Aurangzeb's
+           conquest of Bijapur (1686) and Golconda (1687), after which
+           the Rekhta of the north took over its poetry while the
+           spoken language lived on. An anchor, not a stage of ur: a
+           regional line that runs beside the northern Hindavi and
+           Rekhta (the hr/kaj reasoning, here with an individual ISO
+           code and a living speech community behind it). Stages: none
+           minted — the literary Dakhini of the sultanates is the
+           anchor's record until a consumer dates a Dakhini text. Candidate
+           consumer: the Dakhini-labelled words of Platts (1884), which
+           stay on ur as usage marks"
 
   # ── The Southeast Asian wing (v1.6.0) ──────────────────────────────────
   # Seven language anchors from one consuming wave — the DHARMA epigraphic
