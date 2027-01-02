@@ -2,6 +2,29 @@
 
 ## Unreleased
 
+(nothing yet)
+
+## v1.8.0 — 2027-01-02
+
+Fifty-six dated waves cut as one release, from the Africa package
+(2026-10-13) through Hindi and Urdu with the Hindustani ladder
+(2027-01-02): the epigraphic, Aegean, Italic, Iron Age Hebrew and
+Palaeohispanic anchors; the Baltic, Finnic, Uralic, Sámi, Turkic,
+Nordic, Albanian, Pacific, Mayan, Quechuan and Uto-Aztecan nodes;
+the language isolates and small families; reconstruction nodes for
+the Wiktionary proto-language dictionaries; the whole-ladder rule
+(docs/schema.md) and the rungs it called for; and thirteen scripts.
+Census against v1.7.0: anchors 228 → 572 (92 of the new ones
+families), stages 125 → 316 (78 of the new ones reconstructed),
+varieties 22 → 80, orthographies 2 → 3, scripts 28 → 41, codemap
+rows 154 → 436, parent edges 199 → 492. Additive under the v1.0.0
+contract: no identifier removed or renamed, no `mode` changed, no
+codemap row retargeted; thirty-six parent edges refined onto newly
+minted intermediate nodes with every earlier ancestor still in the
+chain, and xgn given its first parent. The stage te:cls, minted and
+recast as the variety te/cls inside this span, was never in a tagged
+release.
+
 - 2027-01-02, Hindi and Urdu with the Hindustani ladder. New
   families inc-cen Central Indo-Aryan (under inc; no Glottocode, the
   trees' scopes differ) and inc-hiw Western Hindi (west2812) with the

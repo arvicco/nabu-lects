@@ -12,6 +12,45 @@ every release is archived on the
 
 ---
 
+## v1.8.0 *(2 January 2027)*
+
+Fifty-six waves cut as one release, and the registry more than
+doubled: 228 anchors became 572, 125 stages became 316, 22 varieties
+became 80, and the codemap grew from 154 rows to 436. Most waves were
+driven by text a consumer held or was about to load. **Africa and
+the Nile** arrived with the Ajami manuscripts (Hausa, Wolof, Pular,
+Mandinka, Swahili on their family spines) and Old Nubian; the
+**ancient epigraphic languages** with Raetic, Messapic, Meroitic,
+Carian, Lycian, Phrygian, Linear A, the Palaeohispanic languages,
+Moabite and the Deir ʿAlla plaster, and the Italic minor languages
+for a lexicon collection. **Northern and eastern Europe** gained the
+Baltic, Finnic and Sámi languages, the Uralic family at branch grain
+with the historic ladders of Finnish, Estonian and Hungarian, the
+Nordic languages and the two Norwegian standards, Albanian, Romanian,
+Old Novgorodian for the birchbark letters, and Baltic German for a
+run of Riga newspapers. **Asia and the Americas** gained the Korean
+ladder, Tangut, Khitan and Jurchen, the Ryukyuan languages, the
+Turkic Kipchak branch with Ottoman Turkish, the Mayan family with
+Epigraphic Mayan and the colonial K'iche', Kaqchikel and Yucatec
+stages, Classical Quechua, the Pacific languages, and Hindi and Urdu
+on a shared Hindustani ladder.
+
+Beneath the anchors, the registry took on a rule: **a language held
+at any stage carries its whole historic ladder**, each rung banded,
+noted and parented, whether or not its text is held yet. The rungs
+that rule called for fill this release — from Archaic Egyptian and
+Old Coptic to Early Modern Danish, Law French and Second Temple
+Hebrew — beside the Middle English sub-periods of the Helsinki
+Corpus, the oldest West Germanic stages for the Old High German
+and Old English annotated corpora, the Coptic dialects,
+reconstruction nodes for some forty Wiktionary proto-language
+dictionaries, and thirteen new scripts from Javanese and Balinese to
+Rongorongo and Cherokee. The release is additive
+under the v1.0.0 contract: no identifier was removed, renamed or
+re-meant; where an intermediate family was minted, the languages
+beneath it were re-hung on it with their old ancestors still in the
+chain.
+
 ## v1.7.0 — the autumn arc *(13 October 2026)*
 
 Eleven waves cut as one release, the registry's largest growth span.
